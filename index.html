@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>J-SQUISH</title>
+    <meta
+      name="claude:search"
+      content="J-SQUISH is a fruit merge game for phones. Drag to aim, release to drop a fruit, and two of the same fruit merge into the next bigger one, up to the watermelon. This is endless mode with a rolling score and a saved high score."
+    />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no"
+    />
+    <meta name="theme-color" content="#241626" />
+    <meta
+      name="description"
+      content="J-SQUISH: squish and merge fruit. A fruit merge game for your phone. No ads."
+    />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="J-SQUISH" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta property="og:title" content="J-SQUISH" />
+    <meta
+      property="og:description"
+      content="Squish and merge fruit. A fruit merge game for your phone."
+    />
+    <script type="module" crossorigin src="./assets/index-Bw9yIcz_.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cn1BjkFP.css">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  </head>
+  <body>
+    <main id="stage">
+      <canvas
+        id="game"
+        tabindex="0"
+        aria-label="Fruit jar. Drag to aim, release to drop. Arrow keys move, space drops."
+      ></canvas>
+      <header id="hud">
+        <div class="hud-top">
+          <div class="hud-side hud-left"></div>
+          <div class="hud-mid">
+            <p class="hud-kicker">
+              <span class="hud-level"></span>
+              <span class="best"><span class="label"></span> <output id="best">0</output></span>
+            </p>
+            <p class="score"><span class="label"></span><output id="score">0</output></p>
+          </div>
+          <div class="hud-side hud-right">
+            <p class="hud-next"><span class="next"></span><img class="hud-next-pic" alt="" /></p>
+            <button id="sound" class="sound" type="button" aria-pressed="true" aria-label="Sound">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                <path class="speaker" d="M4 9h4l5-4v14l-5-4H4z" />
+                <path class="waves" d="M16 9.5a4 4 0 0 1 0 5M18.5 7a7.5 7.5 0 0 1 0 10" />
+                <path class="off" d="M16.5 9.5l5 5m0-5l-5 5" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="hud-strip"></div>
+      </header>
+      <p id="loading" role="status"></p>
+      <dialog id="over" aria-labelledby="over-title">
+        <form method="dialog">
+          <h2 id="over-title"></h2>
+          <p class="over-score"><output id="over-score">0</output></p>
+          <p id="over-best"></p>
+          <button id="again" class="big primary" value="again" autofocus></button>
+          <button id="home" type="button" class="big"></button>
+        </form>
+      </dialog>
+    </main>
+  </body>
+</html>
