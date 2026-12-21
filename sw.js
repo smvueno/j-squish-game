@@ -1,7 +1,7 @@
 // Generated at build time. Do not edit.
 const PREFIX = 'j-squish-';
-const CACHE = PREFIX + "73d11dbaf2";
-const FILES = [["assets/browserAll-BsTQNzxe.js","03e41dc5575edee8"],["assets/CanvasRenderer-BZyZCVoS.js","c0cbe4fd5580ba8d"],["assets/Filter-BFCF0pTa.js","6f9db4297ed57349"],["assets/getTexelRangeBoxes-X8v_e3sa.js","d876ad8057c83d96"],["assets/index-BCLWH6zK.js","42917ebd9d1d76e1"],["assets/index-BEj1TVAa.css","1db4b6003275ed19"],["assets/init-B2T6wUXH.js","80380d9babc947be"],["assets/RenderTargetSystem-G5kexntl.js","589cb857f5fb36bb"],["assets/WebGLRenderer-DmCc--uH.js","e9624939615a2a8a"],["assets/WebGPURenderer-BzIrOfHJ.js","d430aa94490516fe"],["assets/webworkerAll-CW1BONZo.js","93a84fac81709b0c"],["icons/apple-touch-icon.png","49f0c0efe7d3f144"],["icons/icon-192.png","bbb640e36ea25ea9"],["icons/icon-512.png","5a96489d768ccd53"],["icons/icon-maskable-512.png","1b200c86de02ebdf"],["icons/icon.svg","f2fccf0116be2c94"],["index.html","ba7f5ac44ae90b67"],["manifest.webmanifest","23dafe58c21d55e1"]];
+const CACHE = PREFIX + "977afe91a4";
+const FILES = [["assets/browserAll-DDFKFtyW.js","34ba104b5f31ef84"],["assets/CanvasRenderer-saVttSdb.js","ab5c6a1c07627553"],["assets/Filter-D65TRaeD.js","fc62b8e4c767052d"],["assets/getTexelRangeBoxes-FcZ4u6D0.js","51673572ff5146cb"],["assets/index-BDWatBK-.css","1f73c9f3729c829a"],["assets/index-DprECVp5.js","81969f6a0be58fff"],["assets/init-DRZ3GZfE.js","0c56f02c0fe57a13"],["assets/RenderTargetSystem-DNKWPDlQ.js","026c546d7993900d"],["assets/WebGLRenderer-Dm8PyoVr.js","f098a9cd3468ac77"],["assets/WebGPURenderer-CIITfJYe.js","a96da3e49e7840cf"],["assets/webworkerAll-B_nd_a9c.js","4d1b8da11d3c96e3"],["icons/apple-touch-icon.png","49f0c0efe7d3f144"],["icons/icon-192.png","bbb640e36ea25ea9"],["icons/icon-512.png","5a96489d768ccd53"],["icons/icon-maskable-512.png","1b200c86de02ebdf"],["icons/icon.svg","f2fccf0116be2c94"],["index.html","d91509caf11f0a68"],["manifest.webmanifest","23dafe58c21d55e1"]];
 const BASE = self.registration.scope;
 const url = (file) => new URL(file, BASE).href;
 
@@ -20,10 +20,20 @@ async function fetchOne(cache, [file, hash]) {
   if (file === 'index.html') await cache.put(url('./'), copy);
 }
 
+async function tell(done) {
+  try {
+    const all = await self.clients.matchAll({ includeUncontrolled: true });
+    for (const c of all) c.postMessage({ type: 'progress', done, total: FILES.length });
+  } catch {
+    // Progress is only for the bar; the download goes on without it.
+  }
+}
+
 async function precache() {
   const cache = await caches.open(CACHE);
+  let done = 0;
   try {
-    await Promise.all(FILES.map((entry) => fetchOne(cache, entry)));
+    await Promise.all(FILES.map((entry) => fetchOne(cache, entry).then(() => tell(++done))));
   } catch (error) {
     await caches.delete(CACHE);
     throw error;
