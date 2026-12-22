@@ -21,8 +21,8 @@
       property="og:description"
       content="Squish and merge fruit. A fruit merge game for your phone."
     />
-    <script type="module" crossorigin src="./assets/index-BvYL-GrO.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Cj0zjM8V.css">
+    <script type="module" crossorigin src="./assets/index-CUltM-jC.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BX4uD-34.css">
     <link rel="canonical" href="https://smvueno.github.io/j-squish-game/play/">
     <link rel="manifest" href="./manifest.webmanifest">
     <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
@@ -37,7 +37,15 @@
       ></canvas>
       <header id="hud">
         <div class="hud-top">
-          <div class="hud-side hud-left"></div>
+          <div class="hud-side hud-left">
+            <button id="sound" class="sound" type="button" aria-pressed="true" aria-label="Sound">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                <path class="speaker" d="M4 9h4l5-4v14l-5-4H4z" />
+                <path class="waves" d="M16 9.5a4 4 0 0 1 0 5M18.5 7a7.5 7.5 0 0 1 0 10" />
+                <path class="off" d="M16.5 9.5l5 5m0-5l-5 5" />
+              </svg>
+            </button>
+          </div>
           <div class="hud-mid">
             <p class="hud-kicker">
               <span class="hud-level"></span>
@@ -47,13 +55,6 @@
           </div>
           <div class="hud-side hud-right">
             <p class="hud-next"><span class="next"></span><img class="hud-next-pic" alt="" /></p>
-            <button id="sound" class="sound" type="button" aria-pressed="true" aria-label="Sound">
-              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-                <path class="speaker" d="M4 9h4l5-4v14l-5-4H4z" />
-                <path class="waves" d="M16 9.5a4 4 0 0 1 0 5M18.5 7a7.5 7.5 0 0 1 0 10" />
-                <path class="off" d="M16.5 9.5l5 5m0-5l-5 5" />
-              </svg>
-            </button>
           </div>
         </div>
         <div class="hud-strip"></div>
