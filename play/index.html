@@ -21,8 +21,8 @@
       property="og:description"
       content="Squish and merge fruit. A fruit merge game for your phone."
     />
-    <script type="module" crossorigin src="./assets/index-h1sz1u_B.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-RqtFs3fG.css">
+    <script type="module" crossorigin src="./assets/index-Calr6ACn.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CfU_wBAE.css">
     <link rel="canonical" href="https://smvueno.github.io/j-squish-game/play/">
     <link rel="manifest" href="./manifest.webmanifest">
     <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
@@ -30,46 +30,34 @@
   </head>
   <body>
     <main id="stage">
-      <div class="room room-play">
-        <div class="room-inside">
-          <canvas
-            id="game"
-            tabindex="0"
-            aria-label="Fruit jar. Drag to aim, release to drop. Arrow keys move, space drops."
-          ></canvas>
-          <header id="hud">
-            <div class="hud-top">
-              <div class="hud-side hud-left"></div>
-              <div class="hud-mid">
-                <p class="hud-kicker">
-                  <span class="hud-level"></span>
-                  <span class="best"><span class="label"></span> <output id="best">0</output></span>
-                </p>
-                <p class="score"><span class="label"></span><output id="score">0</output></p>
-              </div>
-              <div class="hud-side hud-right">
-                <p class="hud-next">
-                  <span class="next"></span><img class="hud-next-pic" alt="" />
-                </p>
-                <button
-                  id="sound"
-                  class="sound"
-                  type="button"
-                  aria-pressed="true"
-                  aria-label="Sound"
-                >
-                  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-                    <path class="speaker" d="M4 9h4l5-4v14l-5-4H4z" />
-                    <path class="waves" d="M16 9.5a4 4 0 0 1 0 5M18.5 7a7.5 7.5 0 0 1 0 10" />
-                    <path class="off" d="M16.5 9.5l5 5m0-5l-5 5" />
-                  </svg>
-                </button>
-              </div>
-            </div>
-            <div class="hud-strip"></div>
-          </header>
+      <canvas
+        id="game"
+        tabindex="0"
+        aria-label="Fruit jar. Drag to aim, release to drop. Arrow keys move, space drops."
+      ></canvas>
+      <header id="hud">
+        <div class="hud-top">
+          <div class="hud-side hud-left"></div>
+          <div class="hud-mid">
+            <p class="hud-kicker">
+              <span class="hud-level"></span>
+              <span class="best"><span class="label"></span> <output id="best">0</output></span>
+            </p>
+            <p class="score"><span class="label"></span><output id="score">0</output></p>
+          </div>
+          <div class="hud-side hud-right">
+            <p class="hud-next"><span class="next"></span><img class="hud-next-pic" alt="" /></p>
+            <button id="sound" class="sound" type="button" aria-pressed="true" aria-label="Sound">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                <path class="speaker" d="M4 9h4l5-4v14l-5-4H4z" />
+                <path class="waves" d="M16 9.5a4 4 0 0 1 0 5M18.5 7a7.5 7.5 0 0 1 0 10" />
+                <path class="off" d="M16.5 9.5l5 5m0-5l-5 5" />
+              </svg>
+            </button>
+          </div>
         </div>
-      </div>
+        <div class="hud-strip"></div>
+      </header>
       <p id="loading" role="status"></p>
       <dialog id="over" aria-labelledby="over-title">
         <form method="dialog">
