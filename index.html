@@ -447,6 +447,34 @@
       .vegs p {
         line-height: 1.35;
       }
+      /* The fruit in full colour and as red-green colour-blind players see them. */
+      .sight {
+        margin-top: 16px;
+        padding: 12px;
+        border: 2px solid rgb(247 232 210 / 0.5);
+        border-radius: 18px;
+      }
+      h2 + p + .sight {
+        margin-top: 24px;
+      }
+      .sight figcaption {
+        font-size: 1rem;
+        font-weight: 600;
+        text-align: center;
+      }
+      .sight ul {
+        --per-row: 11;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 4px;
+        margin-top: 4px;
+        padding: 0;
+        list-style: none;
+      }
+      .sight li {
+        width: calc((100% - (var(--per-row) - 1) * 4px) / var(--per-row));
+      }
       .blocks {
         display: flex;
         gap: 12px;
@@ -529,6 +557,9 @@
         }
         .ladder {
           --unit: 32px;
+        }
+        .sight ul {
+          --per-row: 6;
         }
         .split .shots {
           margin-bottom: 28px;
@@ -729,6 +760,45 @@
 <li><img src="./assets/art/veg-potato.svg" width="228" height="232" loading="lazy" alt="" /><p><b>Potato</b><br />Grows a fruit one size.</p></li>
 <li><img src="./assets/art/veg-onion.svg" width="228" height="232" loading="lazy" alt="" /><p><b>Onion</b><br />Pops all small fruits.</p></li>
           </ul>
+        </div>
+      </section>
+
+      <section class="band beach" aria-labelledby="colour-blind">
+        <div class="wrap">
+          <h2 id="colour-blind">Colour-blind friendly</h2>
+          <p>Every fruit has its own shape and colour.</p>
+          <figure class="sight">
+            <figcaption>Full colour</figcaption>
+            <ul>
+              <li><img src="./assets/art/blueberry.svg" width="224" height="228" loading="lazy" alt="Blueberry" /></li>
+<li><img src="./assets/art/cherry.svg" width="224" height="228" loading="lazy" alt="Cherry" /></li>
+<li><img src="./assets/art/grape.svg" width="224" height="228" loading="lazy" alt="Grape" /></li>
+<li><img src="./assets/art/lemon.svg" width="224" height="228" loading="lazy" alt="Lemon" /></li>
+<li><img src="./assets/art/kiwi.svg" width="224" height="228" loading="lazy" alt="Kiwi" /></li>
+<li><img src="./assets/art/orange.svg" width="224" height="228" loading="lazy" alt="Orange" /></li>
+<li><img src="./assets/art/apple.svg" width="224" height="228" loading="lazy" alt="Apple" /></li>
+<li><img src="./assets/art/peach.svg" width="224" height="228" loading="lazy" alt="Peach" /></li>
+<li><img src="./assets/art/coconut.svg" width="224" height="228" loading="lazy" alt="Coconut" /></li>
+<li><img src="./assets/art/pineapple.svg" width="224" height="228" loading="lazy" alt="Pineapple" /></li>
+<li><img src="./assets/art/watermelon.svg" width="224" height="228" loading="lazy" alt="Watermelon" /></li>
+            </ul>
+          </figure>
+          <figure class="sight">
+            <figcaption>Red-green colour-blind</figcaption>
+            <ul>
+              <li><img src="./assets/art/blueberry-deutan.svg" width="224" height="228" loading="lazy" alt="Blueberry" /></li>
+<li><img src="./assets/art/cherry-deutan.svg" width="224" height="228" loading="lazy" alt="Cherry" /></li>
+<li><img src="./assets/art/grape-deutan.svg" width="224" height="228" loading="lazy" alt="Grape" /></li>
+<li><img src="./assets/art/lemon-deutan.svg" width="224" height="228" loading="lazy" alt="Lemon" /></li>
+<li><img src="./assets/art/kiwi-deutan.svg" width="224" height="228" loading="lazy" alt="Kiwi" /></li>
+<li><img src="./assets/art/orange-deutan.svg" width="224" height="228" loading="lazy" alt="Orange" /></li>
+<li><img src="./assets/art/apple-deutan.svg" width="224" height="228" loading="lazy" alt="Apple" /></li>
+<li><img src="./assets/art/peach-deutan.svg" width="224" height="228" loading="lazy" alt="Peach" /></li>
+<li><img src="./assets/art/coconut-deutan.svg" width="224" height="228" loading="lazy" alt="Coconut" /></li>
+<li><img src="./assets/art/pineapple-deutan.svg" width="224" height="228" loading="lazy" alt="Pineapple" /></li>
+<li><img src="./assets/art/watermelon-deutan.svg" width="224" height="228" loading="lazy" alt="Watermelon" /></li>
+            </ul>
+          </figure>
         </div>
       </section>
 
