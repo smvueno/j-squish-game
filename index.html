@@ -266,6 +266,43 @@
         overflow: hidden;
         box-shadow: 0 14px 0 rgb(0 0 0 / 0.35);
       }
+      .stage video {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 9 / 16;
+      }
+      .vbtn {
+        position: absolute;
+        top: -16px;
+        right: -18px;
+        display: grid;
+        place-items: center;
+        width: 44px;
+        height: 44px;
+        border: 2px solid var(--cream);
+        border-radius: 50%;
+        background: var(--ink);
+        color: var(--cream);
+        cursor: pointer;
+      }
+      .vbtn[hidden] {
+        display: none;
+      }
+      .vbtn::before {
+        content: '';
+        width: 12px;
+        height: 14px;
+        border-inline: 4px solid;
+      }
+      .vbtn[aria-label='Play video']::before {
+        width: 0;
+        height: 0;
+        margin-left: 3px;
+        border: 7px solid transparent;
+        border-left: 12px solid var(--cream);
+        border-right: 0;
+      }
       .mascot {
         position: absolute;
         left: -96px;
@@ -548,12 +585,20 @@
       </div>
       <div class="stage">
         <div class="phone">
-          <img
-            src="./assets/shots/play.webp"
-            width="585"
-            height="1266"
-            alt="A level in play: round fruit with faces piled in the jar, three vegetable power-ups below."
-          />
+          <video
+            poster="./assets/video/gameplay-poster.webp"
+            width="540"
+            height="960"
+            muted
+            loop
+            playsinline
+            preload="none"
+            aria-label="Gameplay: fruit merge in combos, crates break, a radish bomb goes off and a level is won with three stars."
+          >
+            <source src="./assets/video/gameplay.webm" type="video/webm" />
+            <source src="./assets/video/gameplay.mp4" type="video/mp4" />
+          </video>
+          <button class="vbtn" type="button" hidden></button>
         </div>
         <img
           class="mascot"
@@ -740,5 +785,30 @@
       </nav>
       <p class="small" style="margin-left: auto; margin-right: auto">A game by Jens Madsen</p>
     </footer>
+    <script>
+      // The hero video plays only while on screen. With reduced motion the poster stays until asked.
+      (function () {
+        var v = document.querySelector('.stage video'),
+          btn = document.querySelector('.vbtn'),
+          paused = matchMedia('(prefers-reduced-motion: reduce)').matches,
+          seen = true;
+        function sync() {
+          btn.setAttribute('aria-label', paused ? 'Play video' : 'Pause video');
+          if (seen && !paused) v.play().catch(function () {});
+          else v.pause();
+        }
+        btn.hidden = false;
+        btn.onclick = function () {
+          paused = !paused;
+          sync();
+        };
+        if ('IntersectionObserver' in window)
+          new IntersectionObserver(function (entries) {
+            seen = entries[entries.length - 1].isIntersecting;
+            sync();
+          }).observe(v);
+        else sync();
+      })();
+    </script>
   </body>
 </html>
