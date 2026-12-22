@@ -1,0 +1,125 @@
+{
+  "chain": [
+    {
+      "id": "blueberry",
+      "name": "Blueberry",
+      "personality": "hyper troublemaker",
+      "radius": 0.24,
+      "color": "#2459ee",
+      "score": 1,
+      "weight": 1.0,
+      "gravityScale": 0.9,
+      "airDrag": 3.0
+    },
+    {
+      "id": "cherry",
+      "name": "Cherry",
+      "personality": "cheeky joker",
+      "radius": 0.32,
+      "color": "#f51d30",
+      "score": 3,
+      "weight": 1.9,
+      "gravityScale": 0.92,
+      "airDrag": 2.76
+    },
+    {
+      "id": "grape",
+      "name": "Grape",
+      "personality": "shy, nervous",
+      "radius": 0.42,
+      "color": "#924c88",
+      "score": 6,
+      "weight": 3.4,
+      "gravityScale": 0.93,
+      "airDrag": 2.52
+    },
+    {
+      "id": "lemon",
+      "name": "Lemon",
+      "personality": "sour, grumpy",
+      "radius": 0.5,
+      "color": "#fffa40",
+      "score": 10,
+      "weight": 5.0,
+      "gravityScale": 0.95,
+      "airDrag": 2.28
+    },
+    {
+      "id": "kiwi",
+      "name": "Kiwi",
+      "personality": "sleepy, chill",
+      "radius": 0.62,
+      "color": "#658032",
+      "score": 15,
+      "weight": 8.1,
+      "gravityScale": 0.96,
+      "airDrag": 2.04
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "personality": "sunny optimist",
+      "radius": 0.76,
+      "color": "#fb8210",
+      "score": 21,
+      "weight": 12.6,
+      "gravityScale": 0.98,
+      "airDrag": 1.8
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "personality": "confident show-off",
+      "radius": 0.88,
+      "color": "#52b847",
+      "score": 28,
+      "weight": 17.4,
+      "gravityScale": 1.0,
+      "airDrag": 1.56
+    },
+    {
+      "id": "peach",
+      "name": "Peach",
+      "personality": "drama queen",
+      "radius": 1.02,
+      "color": "#f4b78c",
+      "score": 36,
+      "weight": 24.1,
+      "gravityScale": 1.01,
+      "airDrag": 1.32
+    },
+    {
+      "id": "coconut",
+      "name": "Coconut",
+      "personality": "tough guy",
+      "radius": 1.16,
+      "color": "#84410a",
+      "score": 45,
+      "weight": 32.0,
+      "gravityScale": 1.03,
+      "airDrag": 1.08
+    },
+    {
+      "id": "pineapple",
+      "name": "Pineapple",
+      "personality": "cool rocker",
+      "radius": 1.32,
+      "color": "#f6bf23",
+      "score": 55,
+      "weight": 42.5,
+      "gravityScale": 1.04,
+      "airDrag": 0.84
+    },
+    {
+      "id": "watermelon",
+      "name": "Watermelon",
+      "personality": "big gentle king",
+      "radius": 1.52,
+      "color": "#42ab72",
+      "score": 66,
+      "weight": 58.0,
+      "gravityScale": 1.06,
+      "airDrag": 0.6
+    }
+  ]
+}

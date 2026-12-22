@@ -1,0 +1,43 @@
+{
+  "jar": {
+    "width": 6.4,
+    "height": 9.0,
+    "wallThickness": 0.5
+  },
+  "gravity": 18,
+  "dropY": 8.4,
+  "dropPool": 5,
+  "dropCooldownTicks": 24,
+  "gameOver": {
+    "lineY": 7.6,
+    "graceTicks": 120
+  },
+  "merge": {
+    "neighbourImpulse": 0.6,
+    "neighbourRange": 1.5,
+    "chainWindowTicks": 45,
+    "comboMax": 5
+  },
+  "material": {
+    "friction": 0.3,
+    "restitution": 0.1,
+    "density": 1,
+    "linearDamping": 0.05
+  },
+  "impact": {
+    "minSpeed": 1.5
+  },
+  "launch": {
+    "maxSpeed": 20,
+    "maxUp": 4,
+    "reachUp": 0.3,
+    "reachDown": 1.5
+  },
+  "weight": {
+    "spread": 1,
+    "float": 1,
+    "reference": 6,
+    "maxWeight": 120,
+    "impactExponent": 0.25
+  }
+}

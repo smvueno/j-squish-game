@@ -1,0 +1,9 @@
+Power-ups (six vegetables) for levels and endless. Code: src/powerups. Names and texts are in data/text/en.json.
+
+- powerups.json: how many slots the player holds, the award (the next vegetable of the level's seeded order arrives by itself after every `everyMerges` merges), and each power-up's aim (spot or fruit) and tuning. Distances are world units, speeds world units per second, times seconds. `weightExponent` scales the effect by weight: a fruit gets (reference weight / its weight) to this power, so light fruits react more.
+  - radish (bomb, a real explosion): fruits within `radius` get an outward kick of `impulse` that eases off with distance (`falloff` is the curve, 1 = straight line), plus `lift` of it upward, at most `maxSpeed` in all and never thrown above the sim's ceiling; kicked fruit is left out of the game-over line check for `graceSeconds` while it flies
+  - cabbage (gathers one kind, aim: a fruit): every other fruit of the tapped fruit's kind (not trapped) flies to it at `speed` through everything (ghosts: they still meet the walls), each to its own point of a spiral round it (`clump` x its radius x sqrt(n) apart); after all arrived or `seconds` at most they collide again at once, the touching ones merge, and for `settleSeconds` no fruit goes faster than `releaseSpeed`; everything it touched is left out of the game-over check for `graceSeconds`
+  - onion (pops the small fruits, aim: a spot): a ripple runs from the tap at `rippleSpeed`; every fruit of the first `smallKinds` kinds it reaches pops, for no score
+  - tomato (magnet): tapped at a spot; for `seconds`, fruits within `radius` of the spot steer toward the nearest same fruit (also within `radius`) that is within `range` of their edge
+  - pea (pop one fruit) and potato (grow one fruit a size) have no numbers
+

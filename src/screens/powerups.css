@@ -1,0 +1,782 @@
+/* Power-ups: the tray of three slots with its ring, arrivals, fired effects and the aim preview. */
+
+/* Tray: under the jar, in thumb reach. Only while playing. The three slots are centred on the
+   screen as one group; the ring badge sits on the pill's left outline, inside its padding, so it
+   never pushes the slots off centre. */
+.tray {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s2);
+  /* Clear of the foot of the screen (the developer bar lives in that gap): hard to tap by accident. */
+  padding: 0 var(--edge) calc(var(--s5) + var(--safe-bottom));
+  pointer-events: none;
+}
+
+.tray[hidden],
+#stage:not([data-screen='play']) .tray {
+  display: none;
+}
+
+/* The line and the label share one reserved place just above the slots, out of the jar, so the
+   jar above never has to move. */
+.tray-top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: min(360px, 100%);
+  height: 48px;
+}
+
+.tray-card {
+  position: relative;
+  width: 100%;
+  margin: 0;
+  padding: 5px var(--s3);
+  border: var(--line) solid var(--cream);
+  border-radius: var(--r-chip);
+  background: var(--peach);
+  color: var(--plum);
+  font-size: var(--fs-small);
+  font-weight: 800;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.tray-card[hidden] {
+  display: none;
+}
+
+.tray-card p {
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tray-card-name {
+  font-size: var(--fs-body);
+  font-weight: 900;
+}
+
+.tray-card-step {
+  font-weight: 900;
+  opacity: 0.85;
+}
+
+/* The pointer toward the selected slot (--point is its centre, from tray.ts). */
+.tray-card::before,
+.tray-card::after {
+  content: '';
+  position: absolute;
+  left: var(--point, 50%);
+  top: 100%;
+  translate: -50% 0;
+  border: 8px solid transparent;
+  border-top-color: var(--cream);
+}
+
+.tray-card::after {
+  margin-top: -4px;
+  border-width: 6px;
+  border-top-color: var(--peach);
+}
+
+.tray-line {
+  position: relative;
+  max-width: 100%;
+  margin: 0;
+  padding: 6px var(--s4);
+  border: var(--line) solid var(--cream);
+  border-radius: var(--r-chip);
+  background: var(--peach);
+  color: var(--plum);
+  font-size: var(--fs-body);
+  font-weight: 900;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.tray-line.quiet {
+  display: none;
+}
+
+/* First-time hint: points down at the slots. */
+.tray-line.hint::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  translate: -50% 0;
+  border: 7px solid transparent;
+  border-top-color: var(--cream);
+}
+
+.tray-bar {
+  position: relative;
+  pointer-events: auto;
+}
+
+.tray-slots {
+  display: flex;
+  gap: var(--s1);
+  padding: 6px var(--s5) var(--s1);
+  border: var(--line) solid rgb(243 227 207 / 0.25);
+  border-radius: 999px;
+  background: rgb(36 22 38 / 0.85);
+}
+
+.tray-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  width: 62px;
+  padding: 0;
+  background: none;
+  color: var(--cream);
+  font-size: var(--fs-tag);
+  font-weight: 900;
+  line-height: 12px;
+  white-space: nowrap;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.tray-name {
+  height: 12px;
+}
+
+.tray-pic {
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  border: var(--line) solid var(--cream);
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--tint, #34213b) 28%, #fbf3ea);
+  transition:
+    transform var(--t-quick),
+    box-shadow var(--t-quick);
+}
+
+.tray-pic .veg {
+  width: 46px;
+  height: 46px;
+}
+
+/* Empty: a dashed outline, no words. */
+.tray-slot.empty .tray-pic {
+  border: var(--line) dashed rgb(243 227 207 / 0.35);
+  background: transparent;
+}
+
+/* Selected: grows only within its own space and gets a peach ring. */
+.tray-slot.armed .tray-pic {
+  transform: scale(1.06);
+  border-color: var(--plum);
+  box-shadow: 0 0 0 3px var(--peach);
+}
+
+.tray-slot.armed .tray-name {
+  color: var(--peach);
+}
+
+.tray-slot.arrived .tray-pic {
+  animation: slot-arrive 420ms cubic-bezier(0.3, 0.7, 0.3, 1.3);
+}
+
+@keyframes slot-arrive {
+  0%,
+  60% {
+    transform: scale(0.8);
+  }
+  80% {
+    transform: scale(1.18);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Arrival: a new vegetable pops out at the merge, flies down to its slot or bonks the full bar.
+   Everything here lets taps and drags through, so the game never waits for it. */
+.arr,
+.arr-dot {
+  position: fixed;
+  /* Over the play screen, under every overlay (pause, settings, results: 10 and up). */
+  z-index: 8;
+  width: 112px;
+  height: 112px;
+  pointer-events: none;
+  opacity: 0;
+}
+
+.arr-pic {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 4px 0 rgb(36 22 38 / 0.35));
+}
+
+.arr-pic .veg {
+  width: 100%;
+  height: 100%;
+}
+
+/* A soft burst of light behind it while it is shown big. */
+.arr-glow {
+  position: absolute;
+  inset: -22%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--tint, #ffd23f) 55%, #fff6c8) 0%,
+    rgb(255 246 200 / 0) 68%
+  );
+  animation: arr-glow 900ms ease-out both;
+}
+
+@keyframes arr-glow {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  35% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+  100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+}
+
+/* The name, as a small sticker under it. */
+.arr-label {
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  margin: -6px 0 0;
+  padding: 3px 12px;
+  border: 3px solid var(--cream);
+  border-radius: 999px;
+  background: var(--peach);
+  color: var(--plum);
+  font-size: 14px;
+  font-weight: 900;
+  white-space: nowrap;
+  box-shadow: 0 3px 0 rgb(36 22 38 / 0.35);
+  translate: -50% 0;
+  rotate: -3deg;
+  animation: sticker-pop 360ms cubic-bezier(0.34, 1.56, 0.64, 1) 120ms backwards;
+}
+
+.arr-dot {
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff6c8 0%, #ffe28a 45%, rgb(255 226 138 / 0) 72%);
+}
+
+/* Turned away from a full bar: a little dulled, with a tear. */
+.arr.sad .arr-pic {
+  filter: grayscale(0.55) drop-shadow(0 4px 0 rgb(36 22 38 / 0.35));
+}
+
+.arr.sad .arr-pic::after {
+  content: '';
+  position: absolute;
+  left: 58%;
+  top: 46%;
+  width: 11px;
+  height: 16px;
+  border-radius: 50% 50% 50% 50% / 62% 62% 38% 38%;
+  background: #7cc7f2;
+  box-shadow: inset -2px -2px 0 rgb(255 255 255 / 0.5);
+  animation: arr-tear 520ms ease-in infinite;
+}
+
+@keyframes arr-tear {
+  0% {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+}
+
+/* The ring badge: a ring that fills with each merge. Full = the ring turns red and says FULL. */
+.tray-ring {
+  position: absolute;
+  top: 50%;
+  right: calc(100% + 6px);
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--plum);
+  box-shadow: 0 0 0 var(--line) rgb(243 227 207 / 0.25);
+  translate: 0 -50%;
+}
+
+.ring-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  rotate: -90deg;
+}
+
+.ring-svg circle {
+  fill: none;
+  stroke-width: 7;
+}
+
+.ring-track {
+  stroke: rgb(243 227 207 / 0.18);
+}
+
+.tray-ring:not(.started) .ring-fill {
+  opacity: 0;
+}
+
+.ring-fill {
+  stroke: var(--peach);
+  stroke-linecap: round;
+  transition:
+    stroke-dashoffset 260ms ease-out,
+    stroke 200ms;
+}
+
+.tray-ring.tick {
+  animation: ring-tick 300ms ease-out;
+}
+
+@keyframes ring-tick {
+  35% {
+    transform: scale(1.14);
+  }
+}
+
+/* Complete: the next one is about to come out. */
+.tray-ring.ready .ring-fill {
+  stroke: #ffe28a;
+}
+
+.tray-ring.ready {
+  box-shadow: 0 0 0 var(--line) rgb(255 226 138 / 0.7);
+}
+
+/* Full: the progress keeps going round, now in red, with FULL on top. */
+.tray-ring.full {
+  box-shadow: 0 0 0 var(--line) rgb(255 138 120 / 0.75);
+}
+
+.tray-ring.full .ring-fill {
+  stroke: #ff5a48;
+}
+
+.ring-word {
+  position: relative;
+  display: none;
+  color: var(--cream);
+  font-size: 12px;
+  font-weight: 900;
+  line-height: 1;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 3.5px #241626;
+  text-shadow: 0 1px 0 #241626;
+}
+
+.tray-ring.full .ring-word {
+  display: block;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .tray-ring.full {
+    animation: ring-full 1100ms ease-in-out infinite;
+  }
+}
+
+@keyframes ring-full {
+  50% {
+    box-shadow: 0 0 0 6px rgb(255 138 120 / 0.35);
+  }
+}
+
+.tray-slots.full .tray-pic {
+  animation: slot-full 1500ms ease-in-out infinite;
+}
+
+.tray-slots.full .tray-slot.armed .tray-pic {
+  animation: none;
+}
+
+@keyframes slot-full {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgb(255 138 120 / 0);
+  }
+  50% {
+    box-shadow: 0 0 0 4px rgb(255 138 120 / 0.65);
+  }
+}
+
+/* The bar was hit by a vegetable it had no room for. */
+.tray-slots.bonk {
+  animation: tray-bonk 460ms cubic-bezier(0.3, 0.7, 0.3, 1);
+}
+
+@keyframes tray-bonk {
+  0% {
+    transform: translateY(0);
+  }
+  12% {
+    transform: translateY(7px) scaleY(0.93);
+  }
+  26% {
+    transform: translateX(-7px);
+  }
+  42% {
+    transform: translateX(6px);
+  }
+  58% {
+    transform: translateX(-4px);
+  }
+  74% {
+    transform: translateX(3px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.tray-full-tag {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% - 14px);
+  z-index: 2;
+  margin: 0;
+  padding: 3px 14px;
+  border: 3px solid var(--cream);
+  border-radius: 999px;
+  background: #ff8a78;
+  color: var(--plum);
+  font-size: 15px;
+  font-weight: 900;
+  box-shadow: 0 3px 0 rgb(36 22 38 / 0.35);
+  translate: -50% 0;
+  rotate: -4deg;
+  pointer-events: none;
+}
+
+.tray-full-tag[hidden] {
+  display: none;
+}
+
+.tray-full-tag.show {
+  animation: sticker-pop 360ms cubic-bezier(0.34, 1.56, 0.64, 1) backwards;
+}
+
+/* A slot a vegetable just landed in. */
+.tray-slot.glow .tray-pic {
+  box-shadow:
+    0 0 0 4px #ffe28a,
+    0 0 18px 6px rgb(255 226 138 / 0.8);
+}
+
+/* Fired effects and the aim preview: over the canvas, never in the way of a tap. */
+.veg-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.veg-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 4;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* The vegetable's own acting animation: short (about half a second) and about a big fruit across. */
+.veg-fx {
+  position: absolute;
+  animation: veg-fx-out 520ms ease-out forwards;
+}
+
+.veg-fx .veg {
+  width: 100%;
+  height: 100%;
+}
+
+.veg-fx .veg .sq {
+  animation-duration: 520ms;
+  animation-iteration-count: 1;
+}
+
+@keyframes veg-fx-out {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  25% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+}
+
+/* The area it works on: a light, see-through ring at the real radius, so the fruits stay visible. */
+.veg-ring {
+  position: absolute;
+  border: 3px solid var(--ring, var(--peach));
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--ring, var(--peach)) 9%, transparent);
+  opacity: 0;
+  animation: veg-ring-out var(--dur, 600ms) ease-out forwards;
+}
+
+.veg-ring-radish {
+  --ring: #f59ab6;
+  --dur: 650ms;
+  animation-name: veg-ring-burst;
+}
+
+/* The cabbage's vortex: a strong purple whirl round the target that spins and tightens. */
+.veg-ring-cabbage {
+  --dur: 1100ms;
+  border: 0;
+  background:
+    radial-gradient(circle, transparent 0 14%, rgb(20 8 36 / 0.35) 15% 22%, transparent 24%),
+    repeating-conic-gradient(
+      from 0deg,
+      rgb(181 141 224 / 0.75) 0 18deg,
+      rgb(122 58 158 / 0.15) 18deg 45deg
+    );
+  -webkit-mask: radial-gradient(circle, transparent 0 8%, #000 14% 70%, transparent 74%);
+  mask: radial-gradient(circle, transparent 0 8%, #000 14% 70%, transparent 74%);
+  animation-name: veg-ring-whirl;
+}
+
+.veg-ring-pea {
+  --ring: #9fd66b;
+}
+
+.veg-ring-onion {
+  --ring: #e4f08e;
+  --dur: 600ms;
+  border-width: 5px;
+  animation-name: veg-ring-ripple;
+}
+
+.veg-ring-potato {
+  --ring: #e0b46c;
+  animation-name: veg-ring-burst;
+}
+
+@keyframes veg-ring-out {
+  0% {
+    opacity: 0.8;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes veg-ring-burst {
+  0% {
+    opacity: 0.8;
+    transform: scale(0.35);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1);
+  }
+}
+
+@keyframes veg-ring-ripple {
+  0% {
+    opacity: 0.9;
+    transform: scale(0.1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1);
+  }
+}
+
+@keyframes veg-ring-whirl {
+  0% {
+    opacity: 0;
+    transform: rotate(0deg) scale(1.25);
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: rotate(-420deg) scale(0.45);
+  }
+}
+
+@keyframes veg-ring-pull {
+  0% {
+    opacity: 0;
+    transform: scale(1);
+  }
+  15% {
+    opacity: 0.7;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.55);
+  }
+}
+
+/* The tomato: a line and a glow between each pair of fruits it is pulling together. */
+.veg-links {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  animation: veg-links-out 1100ms ease-out forwards;
+}
+
+.veg-links line {
+  stroke: #ff7a5c;
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-dasharray: 2 9;
+}
+
+.veg-links circle {
+  fill: rgb(255 122 92 / 0.25);
+  stroke: #ff7a5c;
+  stroke-width: 2;
+}
+
+@keyframes veg-links-out {
+  0%,
+  35% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* The same pairs while aiming: faint, and they stay while the finger moves. */
+.veg-links-preview {
+  animation: none;
+  opacity: 0.55;
+}
+
+.veg-preview {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.veg-preview[hidden] {
+  display: none;
+}
+
+.veg-preview.ring {
+  border: 4px dashed var(--peach);
+  background: rgb(255 176 138 / 0.16);
+}
+
+.veg-preview.fruit {
+  border: 5px solid var(--peach);
+  box-shadow: 0 0 0 4px rgb(36 22 38 / 0.5);
+}
+
+/* Cabbage: purple streaks in from every fruit it takes. */
+.veg-links-cabbage line {
+  stroke: #b58de0;
+  stroke-dasharray: 10 6;
+}
+
+.veg-links-cabbage circle {
+  fill: rgb(181 141 224 / 0.25);
+  stroke: #b58de0;
+}
+
+/* A fruit an armed cabbage or onion will take: a soft ring so every one can be seen. */
+.veg-mark {
+  position: absolute;
+  border-radius: 50%;
+  border: 3px solid var(--peach);
+  box-shadow: 0 0 0 3px rgb(36 22 38 / 0.45);
+}
+
+/* End-of-level bonus: a "+points" sticker number leaves each leftover fruit and flies to the score. */
+.bonus-fly {
+  position: fixed;
+  z-index: 8;
+  pointer-events: none;
+  font-size: var(--size, 20px);
+  font-weight: 900;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: #fff7d6;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 4px #6b3a1e;
+  text-shadow: 0 2px 0 rgb(0 0 0 / 0.25);
+  transform: translate(-50%, -50%) scale(0.4);
+  white-space: nowrap;
+}
+
+/* The bonus total, once, over the empty jar. */
+.bonus-total {
+  display: grid;
+  justify-items: center;
+  gap: var(--s1);
+  font-size: 64px;
+  -webkit-text-stroke-width: 7px;
+  transform: translate(-50%, -50%);
+  animation:
+    bonus-total-in 220ms cubic-bezier(0.3, 1.6, 0.6, 1),
+    bonus-total-out 120ms ease-in calc(var(--for, 400ms) - 120ms) forwards;
+}
+
+.bonus-total-label {
+  order: -1;
+  font-size: var(--fs-title);
+  -webkit-text-stroke-width: 5px;
+}
+
+@keyframes bonus-total-in {
+  from {
+    transform: translate(-50%, -50%) scale(0.4);
+    opacity: 0;
+  }
+}
+
+@keyframes bonus-total-out {
+  to {
+    transform: translate(-50%, -50%) scale(1.15);
+    opacity: 0;
+  }
+}

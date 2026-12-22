@@ -1,0 +1,65 @@
+{
+  "id": "trapped",
+  "name": "Trapped fruit",
+  "text": "Throw hard to break them. A merge right beside one cracks it too.",
+  "rush": {
+    "start": 8,
+    "cap": 10,
+    "every": -1.5,
+    "breakEvery": -1,
+    "refill": -2,
+    "breakRefill": -1,
+    "layers": 0.3,
+    "goal": 18
+  },
+  "params": {
+    "start": {
+      "easy": 4,
+      "hard": 8
+    },
+    "every": {
+      "easy": 11,
+      "hard": 8
+    },
+    "layers": {
+      "easy": 2,
+      "hard": 2.7
+    },
+    "tier": {
+      "easy": 2.4,
+      "hard": 3.2
+    },
+    "cap": {
+      "easy": 6,
+      "hard": 12
+    },
+    "hitSpeed": {
+      "easy": 16.5,
+      "hard": 16.5
+    },
+    "goal": {
+      "easy": 18,
+      "hard": 25
+    },
+    "points": {
+      "easy": 10,
+      "hard": 10
+    },
+    "refill": {
+      "easy": 5,
+      "hard": 5
+    },
+    "breakEvery": {
+      "easy": 5,
+      "hard": 4
+    },
+    "breakRefill": {
+      "easy": 3,
+      "hard": 3
+    },
+    "minTier": {
+      "easy": 2,
+      "hard": 2
+    }
+  }
+}

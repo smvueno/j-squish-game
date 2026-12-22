@@ -1,0 +1,334 @@
+/* The play screen's top bar and goal strip. One grid: the bar row (pause, level and score, and
+   sound), then the strip (goal chip, limit chips, Next capsule; the progress line as its second row). */
+
+#hud {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  padding: calc(max(var(--s2), var(--safe-top)) + var(--s1)) var(--edge) var(--s2);
+  pointer-events: none;
+}
+
+#hud p {
+  margin: 0;
+}
+
+/* Off the play screen only the sound button stays. */
+#stage:not([data-screen='play']) #hud :is(.hud-left, .hud-mid, .hud-strip, .hud-next) {
+  visibility: hidden;
+}
+
+/* Off the play screen the sound button keeps the play screen's corner: top right, level with the
+   trail's bar (which leaves room for it). One place on every screen. */
+#stage:not([data-screen='play']) #hud .hud-right {
+  position: absolute;
+  top: max(10px, var(--safe-top));
+  right: 16px;
+}
+
+/* Endless has no goal: only the line to the best score, once there is one. A test run tag belongs to levels only. */
+#stage[data-mode='endless'] #hud :is(.goal-row, .test-tag, .hud-strip:has(.star-meter[hidden])) {
+  display: none;
+}
+
+.hud-top {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  min-height: var(--tap);
+}
+
+.hud-left {
+  justify-self: start;
+}
+
+.hud-right {
+  display: flex;
+  gap: var(--s2);
+  justify-self: end;
+}
+
+.hud-btn,
+.sound {
+  display: grid;
+  place-items: center;
+  width: var(--tap);
+  height: var(--tap);
+  padding: 0;
+  border-radius: var(--r-button);
+  background: var(--plum-light);
+  color: var(--cream);
+  pointer-events: auto;
+}
+
+.hud-btn svg,
+.sound svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.pause svg {
+  stroke-width: 3;
+}
+
+.dev-bar {
+  position: absolute;
+  left: 50%;
+  bottom: var(--safe-bottom);
+  z-index: 5;
+  min-width: 180px;
+  height: var(--s5);
+  padding: 0 var(--s4);
+  border: 0;
+  background: none;
+  color: var(--peach);
+  font-size: var(--fs-small);
+  font-weight: 800;
+  text-decoration: underline;
+  translate: -50% 0;
+}
+
+#stage:not([data-screen='play']) .dev-bar {
+  display: none;
+}
+
+/* Level and score: one block, the score the largest number on screen. */
+.hud-mid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-width: 0;
+}
+
+.hud-kicker {
+  display: flex;
+  align-items: center;
+  gap: var(--s1);
+  height: 14px;
+  font-size: var(--fs-tag);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--peach);
+  white-space: nowrap;
+}
+
+.hud-kicker .label {
+  font-size: inherit;
+}
+
+.hud-kicker output {
+  font-variant-numeric: tabular-nums;
+}
+
+#stage[data-mode='level'] .hud-kicker .best,
+#stage[data-mode='endless'] .hud-kicker .hud-level {
+  display: none;
+}
+
+.score {
+  line-height: 1;
+}
+
+/* The word "Score" is for screen readers; the big number speaks for itself. */
+.score .label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.score output {
+  display: block;
+  font-size: var(--fs-score);
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+.test-tag {
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--peach);
+  color: var(--plum);
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+}
+
+.test-tag[hidden] {
+  display: none;
+}
+
+/* The strip */
+.hud-strip {
+  display: grid;
+  gap: var(--s2);
+}
+
+.goal-box {
+  display: contents;
+}
+
+.goal-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+  min-width: 0;
+}
+
+.hud-chip {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  height: var(--chip-h);
+  padding: 0 var(--s3);
+  border: var(--line) solid var(--cream);
+  border-radius: var(--r-chip);
+  background: var(--plum-light);
+}
+
+.hud-chip[hidden] {
+  display: none;
+}
+
+.goal-chip {
+  padding-left: var(--s1);
+  min-width: 0;
+}
+
+.goal-limit {
+  border-color: rgb(243 227 207 / 0.5);
+}
+
+.hud-chip.urgent {
+  border-color: var(--coral);
+}
+
+.hud-chip.urgent .hud-chip-num {
+  color: var(--coral);
+}
+
+.hud-chip-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  line-height: 1;
+}
+
+.hud-chip-label,
+.hud-next .next {
+  font-size: var(--fs-tag);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--peach);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hud-chip-num {
+  font-size: var(--fs-num);
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.goal-pic,
+.goal-fruit {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+}
+
+.goal-badge {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--coral);
+  color: var(--cream);
+  font-size: var(--fs-body);
+}
+
+/* Next: the label and the coming fruit together in one outlined capsule, the same size as the
+   buttons beside it, at the top right above the jar. */
+.hud-next {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  width: var(--tap);
+  height: var(--tap);
+  border: var(--line) solid var(--cream);
+  border-radius: var(--r-button);
+  background: var(--plum-light);
+}
+
+.hud-next .next {
+  font-size: 8px;
+  line-height: 1;
+}
+
+.hud-next-pic {
+  width: 22px;
+  height: 22px;
+}
+
+.hud-next-pic:not([src]) {
+  visibility: hidden;
+}
+
+/* The progress line: the strip's second row, full width (star-line.css draws it). */
+.star-meter {
+  display: flex;
+  align-items: center;
+  height: 28px;
+  padding: 0 var(--s4);
+  border-radius: 999px;
+  background: rgb(0 0 0 / 0.22);
+}
+
+.star-meter[hidden] {
+  display: none;
+}
+
+.mult-badge {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--peach);
+  color: var(--plum);
+  font-size: var(--fs-tag);
+  font-weight: 900;
+  line-height: 1.3;
+  vertical-align: middle;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.card-world .mult-badge {
+  padding: 2px 7px;
+  font-size: var(--fs-label);
+}
+
+.mult-badge[hidden] {
+  display: none;
+}

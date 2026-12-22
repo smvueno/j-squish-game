@@ -1,0 +1,746 @@
+/* The level trail: ground bands, path, scenery, nodes, gates and the foggy end. Same tokens as ui.css. */
+.trail-band {
+  position: absolute;
+  left: 0;
+  right: 0;
+}
+
+.trail-path {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  overflow: visible;
+  pointer-events: none;
+}
+
+/* Scenery: sticker pictures. White edge, then ink outline, both a fixed width on screen. */
+.scenery .sc-st * {
+  fill: #fff;
+  stroke: #fff;
+  stroke-width: 8px;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.scenery .sc-out * {
+  fill: var(--ink);
+  stroke: var(--ink);
+  stroke-width: 3.2px;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.scenery .sc-gloss {
+  fill: #fff;
+  opacity: 0.55;
+}
+
+.scenery .sc-shadow {
+  fill: rgb(40 30 10 / 0.2);
+}
+
+.scenery .sc-ring {
+  fill: none;
+  stroke: rgb(255 255 255 / 0.7);
+  stroke-width: 2.5px;
+  vector-effect: non-scaling-stroke;
+}
+
+.sc-tuft,
+.sc-wave,
+.sc-ripple {
+  opacity: 0.75;
+}
+
+/* The path: each piece is a few strokes (outline, body, details) in the world's look. */
+.piece path {
+  fill: none;
+  stroke-linejoin: round;
+}
+
+.piece .road-shadow,
+.piece .bridge-shadow {
+  stroke: rgb(0 0 0 / 0.18);
+  stroke-linecap: round;
+  translate: 0 4px;
+}
+
+.piece .bridge-shadow {
+  stroke: rgb(0 30 60 / 0.28);
+  stroke-linecap: butt;
+  translate: 0 6px;
+}
+
+/* Gates: two wooden posts and a sign with the world's number and name, always on top. */
+.trail-banners {
+  z-index: 1;
+}
+
+.trail-gate {
+  position: absolute;
+  box-sizing: border-box;
+  translate: -50% -50%;
+  pointer-events: none;
+}
+
+.gate-post {
+  position: absolute;
+  bottom: -6px;
+  width: 16px;
+  height: 100%;
+  box-sizing: border-box;
+  border: 3.5px solid var(--ink);
+  border-radius: 6px 6px 3px 3px;
+  background: var(--wood);
+  box-shadow: 0 0 0 3px #fff;
+}
+
+.gate-post.l {
+  left: 14px;
+}
+
+.gate-post.r {
+  right: 14px;
+}
+
+.gate-sign {
+  position: absolute;
+  top: -4px;
+  left: 0;
+  right: 0;
+  height: 52px;
+  box-sizing: border-box;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  border: 4px solid var(--ink);
+  border-radius: 16px;
+  background: var(--sign);
+  color: var(--ink);
+  line-height: 1.05;
+  box-shadow:
+    0 0 0 4px #fff,
+    0 7px 0 4px rgb(0 0 0 / 0.22);
+}
+
+.gate-sign b {
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.gate-sign span {
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* The end of the trail: soft fog over the path, and a sign on a post. */
+.trail-fog {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(
+    to top,
+    rgb(255 255 255 / 0) 0,
+    rgb(255 250 235 / 0.75) 45%,
+    #fff6e0 85%
+  );
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  mask-image: linear-gradient(to top, transparent 0, #000 130px);
+  -webkit-mask-image: linear-gradient(to top, transparent 0, #000 130px);
+}
+
+.trail-soon {
+  position: absolute;
+  translate: -50% -50%;
+  display: grid;
+  justify-items: center;
+  pointer-events: none;
+}
+
+/* Once the last level is cleared the sign opens the finish screen. */
+.trail-soon.tappable .soon-board {
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.soon-post {
+  position: absolute;
+  top: 30px;
+  width: 14px;
+  height: 64px;
+  border: 3.5px solid var(--ink);
+  border-radius: 5px;
+  background: var(--wood);
+  box-shadow: 0 0 0 3px #fff;
+}
+
+.soon-board {
+  position: relative;
+  margin: 0;
+  padding: 10px 18px;
+  border: 4px solid var(--ink);
+  border-radius: 14px;
+  background: #fff8e6;
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 900;
+  white-space: nowrap;
+  rotate: -3deg;
+  box-shadow:
+    0 0 0 4px #fff,
+    0 7px 0 4px rgb(0 0 0 / 0.2);
+}
+
+/* Level nodes: one round sticker. Ink outline, white edge, shine; states change only the fill. */
+.node {
+  --size: 64px;
+  --ink: var(--plum);
+  --fill: var(--base, #fff8e6);
+  --edge: #fff;
+  position: absolute;
+  width: var(--size);
+  height: var(--size);
+  padding: 0;
+  translate: -50% -50%;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--ink);
+  font-size: calc(var(--size) * 0.4);
+  font-weight: 900;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.node-disc {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  border: calc(var(--size) * 0.065) solid var(--ink);
+  border-radius: 50%;
+  background: var(--fill);
+  box-shadow:
+    inset calc(var(--size) * -0.06) calc(var(--size) * -0.09) 0 rgb(0 0 0 / 0.13),
+    0 0 0 calc(var(--size) * 0.075) var(--edge),
+    0 calc(var(--size) * 0.08) 0 calc(var(--size) * 0.075) rgb(0 0 0 / 0.25);
+}
+
+/* The shine, like the fruits. */
+.node-disc::before {
+  content: '';
+  position: absolute;
+  top: 12%;
+  left: 18%;
+  width: 30%;
+  height: 16%;
+  border-radius: 50%;
+  background: #fff;
+  opacity: 0.7;
+  rotate: -28deg;
+}
+
+.node-num {
+  position: relative;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.node:active .node-disc {
+  scale: 0.94;
+}
+
+.node.perfect {
+  --fill: #ffd23f;
+  --ink: #7a4a00;
+}
+
+.node.current {
+  --fill: var(--coral);
+  color: #fff;
+}
+
+.node.current .node-num {
+  text-shadow: 0 2px 0 rgb(0 0 0 / 0.2);
+}
+
+.node.current {
+  z-index: 2;
+}
+
+.node.locked {
+  --fill: #e6e1d6;
+  --edge: rgb(255 255 255 / 0.7);
+  color: rgb(60 50 45 / 0.42);
+}
+
+.node.locked .node-disc {
+  border-color: color-mix(in srgb, var(--ink) 60%, #e6e1d6);
+}
+
+.node.locked .node-disc::before {
+  opacity: 0.35;
+}
+
+.node-lock {
+  display: none;
+}
+
+.node.locked .node-lock {
+  position: absolute;
+  right: -4px;
+  bottom: -4px;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border: 2.5px solid var(--ink);
+  border-radius: 50%;
+  background: #fff8e6;
+  color: var(--ink);
+}
+
+.node-lock svg {
+  width: 11px;
+  height: 12px;
+}
+
+/* Milestones: a small star badge on the rim. */
+.node-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  box-sizing: border-box;
+  border: 3px solid var(--ink);
+  border-radius: 50%;
+  background: #ffd23f;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1;
+  box-shadow: 0 0 0 2.5px #fff;
+}
+
+.node-badge .star {
+  --star-on: var(--ink);
+  font-size: 14px;
+}
+
+.node-badge.to-left {
+  right: auto;
+  left: -6px;
+}
+
+/* The boss: a ribbon over the top of the node, above its number and never on it. */
+.node-ribbon {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% - 14px);
+  translate: -50% 0;
+  padding: 3px 14px 4px;
+  border: 3.5px solid var(--plum);
+  border-radius: 8px;
+  background: var(--coral);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+  box-shadow:
+    0 0 0 3px #fff,
+    0 4px 0 3px rgb(0 0 0 / 0.2);
+  pointer-events: none;
+}
+
+.node.boss .node-num {
+  translate: 0 4px;
+}
+
+.node-stars {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  translate: -50% 6px;
+  display: flex;
+  gap: 1px;
+  font-size: clamp(14px, calc(var(--size) * 0.27), 20px);
+  line-height: 1;
+}
+
+.node-stars {
+  --star-edge: var(--plum);
+  --star-edge-w: 1.4;
+  --star-off: #c9c2b4;
+}
+
+.node-walker {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  rotate: -90deg;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.node-arm {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  translate: calc(var(--size) / 2 + 8px) 0;
+  rotate: 90deg;
+}
+
+/* Parked on top of the rim when motion is off. It sits on the rim, never over the number in the middle. */
+.node-marker {
+  position: absolute;
+  top: -23px;
+  left: -23px;
+  width: 46px;
+  height: 46px;
+  filter: drop-shadow(0 2px 0 rgb(0 0 0 / 0.25));
+}
+
+.node-tag {
+  position: absolute;
+  top: 50%;
+  left: calc(100% + 12px);
+  translate: 0 -50%;
+  padding: 4px 10px;
+  border: 3px solid var(--plum);
+  border-radius: 10px;
+  background: #fff8e6;
+  color: var(--plum);
+  font-size: 12px;
+  font-weight: 900;
+  white-space: nowrap;
+  box-shadow: 0 0 0 2.5px #fff;
+}
+
+.node-tag.to-left {
+  left: auto;
+  right: calc(100% + 12px);
+}
+
+/* The short message for a tap on a locked level */
+.trail-note {
+  position: absolute;
+  left: 50%;
+  bottom: max(28px, env(safe-area-inset-bottom));
+  z-index: 3;
+  width: max-content;
+  max-width: calc(var(--vw) * 100 - 32px);
+  box-sizing: border-box;
+  margin: 0;
+  padding: 10px 18px;
+  border: 3px solid var(--cream);
+  border-radius: 999px;
+  background: var(--plum-light);
+  color: var(--cream);
+  font-size: 16px;
+  font-weight: 800;
+  text-align: center;
+  translate: -50% 0;
+  pointer-events: none;
+}
+
+.trail-note[hidden] {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .node-walker {
+    animation: walk-around 11s linear infinite;
+  }
+
+  .node-arm {
+    animation: walk-upright 11s linear infinite;
+  }
+
+  .node-marker {
+    transform-origin: 50% 100%;
+    animation: waddle 0.55s ease-in-out infinite alternate;
+  }
+
+  .node.current::after {
+    content: '';
+    position: absolute;
+    inset: calc(var(--size) * -0.16);
+    border: 4px solid #fff;
+    border-radius: 50%;
+    animation: node-pulse 1.4s ease-out var(--pulse-delay, 0ms) infinite;
+    z-index: 0;
+    pointer-events: none;
+  }
+}
+
+@keyframes walk-around {
+  to {
+    rotate: 270deg;
+  }
+}
+
+@keyframes walk-upright {
+  to {
+    rotate: -270deg;
+  }
+}
+
+@keyframes waddle {
+  from {
+    transform: translateY(0) rotate(-7deg);
+  }
+  to {
+    transform: translateY(-3px) rotate(7deg);
+  }
+}
+
+@keyframes node-pulse {
+  from {
+    transform: scale(0.9);
+    opacity: 0.95;
+  }
+  to {
+    transform: scale(1.3);
+    opacity: 0;
+  }
+}
+
+/* Calm motion of the scenery and the sea. Transform only, slow, and off with reduced motion. Pieces exist only near the screen, and the whole trail stops drawing when it is hidden. */
+@media (prefers-reduced-motion: no-preference) {
+  .scenery .sc-move {
+    transform-box: fill-box;
+    transform-origin: 50% 92%;
+    animation-duration: 6s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-delay: calc(var(--ph, 0) * -12s);
+  }
+
+  .sc-tree .sc-move,
+  .sc-bush .sc-move {
+    animation-name: sway-soft;
+    animation-duration: 5.5s;
+  }
+
+  .sc-palm .sc-move {
+    animation-name: sway;
+    animation-duration: 4.6s;
+  }
+
+  .sc-flowers .sc-move,
+  .sc-reeds .sc-move {
+    animation-name: sway;
+    animation-duration: 3.8s;
+  }
+
+  .sc-umbrella .sc-move {
+    animation-name: sway-soft;
+    animation-duration: 6.5s;
+  }
+
+  .sc-lily .sc-move,
+  .sc-duck .sc-move,
+  .sc-buoy .sc-move {
+    transform-origin: 50% 50%;
+    animation-name: float;
+    animation-duration: 3.2s;
+  }
+
+  .sc-boat .sc-move {
+    transform-origin: 50% 70%;
+    animation-name: rock;
+    animation-duration: 4.2s;
+  }
+
+  .sc-crab .sc-move {
+    animation-name: scoot;
+    animation-duration: 3s;
+  }
+
+  .sc-wave .sc-move,
+  .sc-ripple .sc-move,
+  .sc-tuft .sc-move {
+    transform-origin: 50% 50%;
+    animation-name: drift;
+    animation-duration: 3.4s;
+  }
+
+  .sc-windmill .sc-spin {
+    transform-box: fill-box;
+    transform-origin: 50% 50%;
+    animation: mill-spin 28s linear infinite;
+  }
+
+  .surf-line,
+  .surf-foam {
+    animation: surf 3.6s ease-in-out infinite alternate;
+  }
+
+  .surf-foam {
+    animation-duration: 4.8s;
+    animation-delay: -1.7s;
+  }
+}
+
+@keyframes sway {
+  from {
+    transform: rotate(-2.4deg);
+  }
+  to {
+    transform: rotate(2.4deg);
+  }
+}
+
+@keyframes sway-soft {
+  from {
+    transform: rotate(-1.4deg);
+  }
+  to {
+    transform: rotate(1.4deg);
+  }
+}
+
+@keyframes float {
+  from {
+    transform: translateY(-0.05px) scale(1);
+  }
+  to {
+    transform: translateY(0.07px) scale(1.03);
+  }
+}
+
+@keyframes rock {
+  from {
+    transform: translateY(-0.03px) rotate(-2.5deg);
+  }
+  to {
+    transform: translateY(0.05px) rotate(2.5deg);
+  }
+}
+
+@keyframes scoot {
+  from {
+    transform: translateX(-0.12px);
+  }
+  to {
+    transform: translateX(0.12px);
+  }
+}
+
+@keyframes drift {
+  from {
+    transform: translateX(-0.16px);
+  }
+  to {
+    transform: translateX(0.16px);
+  }
+}
+
+@keyframes mill-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes surf {
+  from {
+    transform: translateX(-2px);
+  }
+  to {
+    transform: translateX(3px);
+  }
+}
+
+/* The walker on its way to the next level after a win (screens/trail-arrive.ts). */
+.trail-hopper {
+  position: absolute;
+  width: 46px;
+  height: 46px;
+  margin: -23px 0 0 -23px;
+  z-index: 4;
+  pointer-events: none;
+  filter: drop-shadow(0 3px 0 rgb(0 0 0 / 0.25));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* The finished level's new stars land one after another. */
+  .node.landing .node-stars .star {
+    animation: node-star-land 360ms cubic-bezier(0.3, 1.6, 0.6, 1) backwards;
+  }
+
+  .node.landing .node-stars .star:nth-child(2) {
+    animation-delay: 90ms;
+  }
+
+  .node.landing .node-stars .star:nth-child(3) {
+    animation-delay: 180ms;
+  }
+}
+
+@keyframes node-star-land {
+  from {
+    transform: scale(2.6) translateY(-14px);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(0.85);
+    opacity: 1;
+  }
+}
+
+/* The power-ups hung under a gate's sign (inside the gate, so world 1's stays on screen): had,
+   new in this world, still locked. */
+.gate-powers {
+  position: absolute;
+  top: 46px;
+  left: 50%;
+  translate: -50% 0;
+  display: flex;
+  align-items: center;
+  gap: 1px;
+  margin: 0;
+  padding: 2px 8px;
+  border: 3px solid var(--ink);
+  border-radius: 999px;
+  background: var(--sign);
+}
+
+.gate-power {
+  width: 22px;
+  height: 22px;
+}
+
+.gate-power svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.gate-power.new {
+  width: 34px;
+  height: 34px;
+  margin: -6px 0;
+  filter: drop-shadow(0 0 5px #fff) drop-shadow(0 0 3px #fff);
+}
+
+.gate-power.locked {
+  filter: brightness(0);
+  opacity: 0.35;
+}

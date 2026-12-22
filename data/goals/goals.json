@@ -1,0 +1,5 @@
+{
+  "settleSeconds": 4,
+  "dropPoints": 100,
+  "bonusByTier": [1, 1, 2, 4, 7, 12, 22, 38, 64, 105, 170]
+}

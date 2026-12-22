@@ -1,0 +1,71 @@
+/* The new-world moment: its name, a glimpse of it, and the multiplier starting a new climb. */
+.world-entry {
+  text-align: center;
+}
+
+.world-kicker {
+  margin: 0;
+  font-size: var(--fs-label);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--peach);
+}
+
+.world-view {
+  display: block;
+  width: 100%;
+  margin: var(--s3) 0;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.world-climb {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 6px;
+  margin: var(--s4) 0;
+}
+
+.world-climb .mult-badge {
+  padding: 3px 10px;
+  font-size: var(--fs-lead);
+}
+
+.world-climb .goal {
+  margin-bottom: 26px;
+  opacity: 0.55;
+}
+
+.world-step {
+  width: 10px;
+  height: calc(var(--i) * 10px);
+  border-radius: 4px;
+  background: #ffd23f;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .world-climb .start {
+    animation: world-pop 500ms cubic-bezier(0.3, 1.6, 0.6, 1) 150ms backwards;
+  }
+
+  .world-step,
+  .world-climb .goal {
+    animation: world-rise 300ms ease-out calc(450ms + var(--i, 4) * 130ms) backwards;
+  }
+}
+
+@keyframes world-pop {
+  from {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+
+@keyframes world-rise {
+  from {
+    transform: translateY(12px);
+    opacity: 0;
+  }
+}

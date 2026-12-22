@@ -1,0 +1,66 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Typecheck, lint, test, perf
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      # No "engines" or .nvmrc in package.json, so use the current LTS Node.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 'lts/*'
+          cache: npm
+
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - run: npm run perf
+
+  detect-levels-verify:
+    name: Check for levels:verify script
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      has_script: ${{ steps.detect.outputs.has_script }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - id: detect
+        run: |
+          if jq -e '.scripts["levels:verify"]' package.json > /dev/null; then
+            echo "has_script=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_script=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  levels-verify:
+    name: Levels verify
+    needs: detect-levels-verify
+    if: needs.detect-levels-verify.outputs.has_script == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 'lts/*'
+          cache: npm
+
+      - run: npm ci
+      - run: npm run levels:verify

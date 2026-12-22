@@ -1,0 +1,630 @@
+{
+  "version": 3,
+  "sections": [
+    {
+      "id": "throw",
+      "title": "Throw",
+      "sliders": [
+        {
+          "id": "aimLine",
+          "label": "Aim line",
+          "control": "toggle",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 1,
+          "bind": {
+            "kind": "view",
+            "target": "aimLine"
+          }
+        },
+        {
+          "id": "followSmooth",
+          "label": "Follow smoothness (higher = floatier)",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05,
+          "default": 0.9,
+          "bind": {
+            "kind": "follow"
+          }
+        },
+        {
+          "id": "followArea",
+          "label": "Follow area (up and down)",
+          "min": 0,
+          "max": 2.5,
+          "step": 0.05,
+          "default": 0.7,
+          "bind": {
+            "kind": "feel",
+            "paths": ["throw.verticalRatio"],
+            "mode": "scale"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trail",
+      "title": "Trail",
+      "sliders": [
+        {
+          "id": "trailLength",
+          "label": "Trail length",
+          "min": 0,
+          "max": 3,
+          "step": 0.05,
+          "default": 1,
+          "bind": {
+            "kind": "feel",
+            "paths": ["trail.life"],
+            "mode": "scale"
+          }
+        },
+        {
+          "id": "trailWidth",
+          "label": "Trail width",
+          "min": 0,
+          "max": 4,
+          "step": 0.05,
+          "default": 2.5,
+          "bind": {
+            "kind": "feel",
+            "paths": ["trail.sizeOfRadius", "trail.maxSize"],
+            "mode": "scale"
+          }
+        },
+        {
+          "id": "trailStrength",
+          "label": "Trail strength",
+          "min": 0,
+          "max": 2.5,
+          "step": 0.05,
+          "default": 1,
+          "bind": {
+            "kind": "feel",
+            "paths": ["trail.alpha"],
+            "mode": "scale"
+          }
+        }
+      ]
+    },
+    {
+      "id": "effects",
+      "title": "Effects",
+      "note": "Bigger moments get bigger effects; these scale them all.",
+      "sliders": [
+        {
+          "id": "fxIntensity",
+          "label": "Overall intensity",
+          "min": 0,
+          "max": 2,
+          "step": 0.05,
+          "default": 1,
+          "bind": {
+            "kind": "effects",
+            "target": "intensity"
+          }
+        },
+        {
+          "id": "fxParticles",
+          "label": "Particles and rings",
+          "min": 0,
+          "max": 2,
+          "step": 0.05,
+          "default": 1,
+          "bind": {
+            "kind": "effects",
+            "target": "particles"
+          }
+        },
+        {
+          "id": "fxSlowmo",
+          "label": "Slow motion",
+          "min": 0,
+          "max": 1,
+          "step": 0.05,
+          "default": 0.9,
+          "bind": {
+            "kind": "effects",
+            "target": "slowmo"
+          }
+        },
+        {
+          "id": "fxZoom",
+          "label": "Zoom punch",
+          "min": 0,
+          "max": 2,
+          "step": 0.05,
+          "default": 1.3,
+          "bind": {
+            "kind": "effects",
+            "target": "zoom"
+          }
+        },
+        {
+          "id": "fxFlash",
+          "label": "Flash",
+          "min": 0,
+          "max": 2,
+          "step": 0.05,
+          "default": 1,
+          "bind": {
+            "kind": "effects",
+            "target": "flash"
+          }
+        },
+        {
+          "id": "fxVibration",
+          "label": "Vibration",
+          "min": 0,
+          "max": 2,
+          "step": 0.05,
+          "default": 1,
+          "bind": {
+            "kind": "effects",
+            "target": "haptic"
+          }
+        },
+        {
+          "id": "fxText",
+          "label": "Floating numbers",
+          "min": 0,
+          "max": 1.5,
+          "step": 0.05,
+          "default": 1,
+          "bind": {
+            "kind": "effects",
+            "target": "text"
+          }
+        },
+        {
+          "id": "transitionSpeed",
+          "label": "Transition speed",
+          "min": 0.5,
+          "max": 2,
+          "step": 0.05,
+          "default": 1,
+          "bind": {
+            "kind": "view",
+            "target": "transitionSpeed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shake",
+      "title": "Shake",
+      "sliders": [
+        {
+          "id": "shakeStrength",
+          "label": "Shake strength",
+          "min": 0,
+          "max": 3,
+          "step": 0.05,
+          "default": 1.35,
+          "bind": {
+            "kind": "effects",
+            "target": "shake"
+          }
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "title": "Level finish",
+      "note": "Applies from the next level or endless game that ends.",
+      "sliders": [
+        {
+          "id": "popSpeed",
+          "label": "Pop speed (higher = faster)",
+          "min": 0.4,
+          "max": 2.5,
+          "step": 0.05,
+          "default": 1,
+          "bind": {
+            "kind": "finish",
+            "paths": ["win.popGap", "win.popGapMin", "win.popLastGap"],
+            "mode": "divide"
+          }
+        },
+        {
+          "id": "cardPause",
+          "label": "Pause before the card (seconds)",
+          "min": 0,
+          "max": 2,
+          "step": 0.05,
+          "default": 0.45,
+          "format": "number",
+          "bind": {
+            "kind": "finish",
+            "paths": ["win.breath"],
+            "mode": "set"
+          }
+        },
+        {
+          "id": "skipLock",
+          "label": "No tap-to-skip for the first (seconds)",
+          "min": 0,
+          "max": 3,
+          "step": 0.1,
+          "default": 1.2,
+          "format": "number",
+          "bind": {
+            "kind": "finish",
+            "paths": ["skipLock"],
+            "mode": "set"
+          }
+        }
+      ]
+    },
+    {
+      "id": "squish",
+      "title": "Squish",
+      "sliders": [
+        {
+          "id": "squishAmount",
+          "label": "Squish amount",
+          "min": 0,
+          "max": 2.5,
+          "step": 0.05,
+          "default": 1,
+          "bind": {
+            "kind": "feel",
+            "paths": ["squish.maxSquash"],
+            "mode": "scale"
+          }
+        },
+        {
+          "id": "squishWobble",
+          "label": "Wobble (higher = jigglier)",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05,
+          "default": 1,
+          "bind": {
+            "kind": "feel",
+            "paths": ["squish.damping"],
+            "mode": "divide"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "title": "Sound",
+      "sliders": [
+        {
+          "id": "volMaster",
+          "label": "Master volume",
+          "min": 0,
+          "max": 1.5,
+          "step": 0.05,
+          "default": 1,
+          "bind": {
+            "kind": "audio",
+            "target": "master"
+          }
+        },
+        {
+          "id": "volThrow",
+          "label": "Throw",
+          "min": 0,
+          "max": 1.5,
+          "step": 0.05,
+          "default": 1,
+          "bind": {
+            "kind": "audio",
+            "target": "throw"
+          }
+        },
+        {
+          "id": "volImpacts",
+          "label": "Impacts",
+          "min": 0,
+          "max": 1.5,
+          "step": 0.05,
+          "default": 1,
+          "bind": {
+            "kind": "audio",
+            "target": "impacts"
+          }
+        },
+        {
+          "id": "volSquish",
+          "label": "Squish",
+          "min": 0,
+          "max": 1.5,
+          "step": 0.05,
+          "default": 1,
+          "bind": {
+            "kind": "audio",
+            "target": "squish"
+          }
+        },
+        {
+          "id": "volMerge",
+          "label": "Merge",
+          "min": 0,
+          "max": 1.5,
+          "step": 0.05,
+          "default": 1,
+          "bind": {
+            "kind": "audio",
+            "target": "merge"
+          }
+        },
+        {
+          "id": "volBig",
+          "label": "Big fruits",
+          "min": 0,
+          "max": 1.5,
+          "step": 0.05,
+          "default": 1,
+          "bind": {
+            "kind": "audio",
+            "target": "big"
+          }
+        },
+        {
+          "id": "volDanger",
+          "label": "Danger",
+          "min": 0,
+          "max": 1.5,
+          "step": 0.05,
+          "default": 1,
+          "bind": {
+            "kind": "audio",
+            "target": "danger"
+          }
+        },
+        {
+          "id": "volTick",
+          "label": "Score tick",
+          "min": 0,
+          "max": 1.5,
+          "step": 0.05,
+          "default": 1,
+          "bind": {
+            "kind": "audio",
+            "target": "tick"
+          }
+        }
+      ]
+    },
+    {
+      "id": "game",
+      "title": "Game",
+      "note": "Applies from the next game",
+      "restart": true,
+      "sliders": [
+        {
+          "id": "gravity",
+          "label": "Gravity",
+          "min": 0.5,
+          "max": 1.6,
+          "step": 0.05,
+          "canonical": true,
+          "bind": {
+            "kind": "sim",
+            "paths": ["gravity"],
+            "mode": "scale"
+          }
+        },
+        {
+          "id": "bounce",
+          "label": "Bounciness",
+          "min": 0,
+          "max": 6,
+          "step": 0.1,
+          "canonical": true,
+          "bind": {
+            "kind": "sim",
+            "paths": ["material.restitution"],
+            "mode": "scale"
+          }
+        },
+        {
+          "id": "weightSpread",
+          "label": "Weight difference (0 = all equal)",
+          "min": 0,
+          "max": 1.5,
+          "step": 0.05,
+          "canonical": true,
+          "bind": {
+            "kind": "sim",
+            "paths": ["weight.spread"],
+            "mode": "scale"
+          }
+        },
+        {
+          "id": "floatSmall",
+          "label": "Floatiness of small fruits",
+          "min": 0,
+          "max": 2,
+          "step": 0.05,
+          "canonical": true,
+          "bind": {
+            "kind": "sim",
+            "paths": ["weight.float"],
+            "mode": "scale"
+          }
+        },
+        {
+          "id": "throwStrength",
+          "label": "Throw strength",
+          "min": 0.4,
+          "max": 1.8,
+          "step": 0.05,
+          "canonical": true,
+          "bind": {
+            "kind": "feel",
+            "paths": ["throw.gain"],
+            "mode": "scale"
+          }
+        }
+      ]
+    },
+    {
+      "id": "powerups",
+      "title": "Power-ups",
+      "note": "Applies the next time you use one. In levels these stay fixed.",
+      "sliders": [
+        {
+          "id": "radishSize",
+          "label": "Radish: blast size",
+          "min": 0.3,
+          "max": 2.5,
+          "step": 0.05,
+          "canonical": true,
+          "bind": {
+            "kind": "power",
+            "target": "radish.radius"
+          }
+        },
+        {
+          "id": "radishPower",
+          "label": "Radish: blast power",
+          "min": 0.2,
+          "max": 2.5,
+          "step": 0.05,
+          "canonical": true,
+          "bind": {
+            "kind": "power",
+            "target": "radish.impulse"
+          }
+        },
+        {
+          "id": "radishShake",
+          "label": "Radish: screen shake",
+          "min": 0,
+          "max": 2,
+          "step": 0.05,
+          "default": 1,
+          "bind": {
+            "kind": "view",
+            "target": "radishShake"
+          }
+        },
+        {
+          "id": "cabbageSpeed",
+          "label": "Purple cabbage: pull speed",
+          "min": 0.2,
+          "max": 3,
+          "step": 0.05,
+          "canonical": true,
+          "bind": {
+            "kind": "power",
+            "target": "cabbage.speed"
+          }
+        },
+        {
+          "id": "cabbageTime",
+          "label": "Purple cabbage: longest pull",
+          "min": 0.3,
+          "max": 3,
+          "step": 0.05,
+          "canonical": true,
+          "bind": {
+            "kind": "power",
+            "target": "cabbage.seconds"
+          }
+        },
+        {
+          "id": "tomatoSize",
+          "label": "Tomato: pull size",
+          "min": 0.3,
+          "max": 2.5,
+          "step": 0.05,
+          "canonical": true,
+          "bind": {
+            "kind": "power",
+            "target": "tomato.radius"
+          }
+        },
+        {
+          "id": "tomatoPower",
+          "label": "Tomato: pull power",
+          "min": 0.2,
+          "max": 3,
+          "step": 0.05,
+          "canonical": true,
+          "bind": {
+            "kind": "power",
+            "target": "tomato.speed"
+          }
+        },
+        {
+          "id": "tomatoTime",
+          "label": "Tomato: how long",
+          "min": 0.3,
+          "max": 3,
+          "step": 0.05,
+          "canonical": true,
+          "bind": {
+            "kind": "power",
+            "target": "tomato.seconds"
+          }
+        },
+        {
+          "id": "onionSpeed",
+          "label": "Onion: ripple speed",
+          "min": 0.3,
+          "max": 3,
+          "step": 0.05,
+          "canonical": true,
+          "bind": {
+            "kind": "power",
+            "target": "onion.rippleSpeed"
+          }
+        },
+        {
+          "id": "offerEvery",
+          "label": "Merges between power-ups",
+          "min": 2,
+          "max": 30,
+          "step": 1,
+          "canonical": true,
+          "format": "number",
+          "bind": {
+            "kind": "power",
+            "target": "offer.everyMerges"
+          }
+        }
+      ]
+    },
+    {
+      "id": "levels",
+      "title": "Levels (testing)",
+      "note": "For trying levels out. Not part of the game.",
+      "sliders": [
+        {
+          "id": "unlockAll",
+          "label": "Unlock all levels",
+          "control": "toggle",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 0,
+          "bind": {
+            "kind": "view",
+            "target": "unlockAll"
+          }
+        },
+        {
+          "id": "perfReadout",
+          "label": "Performance readout",
+          "control": "toggle",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "default": 1,
+          "bind": {
+            "kind": "view",
+            "target": "perfReadout"
+          }
+        }
+      ]
+    }
+  ]
+}

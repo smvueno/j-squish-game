@@ -1,0 +1,87 @@
+{
+  "version": 102,
+  "worldLength": 1000,
+  "lastLevel": 180,
+  "paceSeconds": 1.5,
+  "length": {
+    "breakShare": 0.8333,
+    "fullSeconds": 75,
+    "minBreak": 1,
+    "points": [{ "level": 1, "easy": 75, "hard": 100, "min": 60, "max": 125 }]
+  },
+  "powerups": ["radish", "potato", "tomato", "pea", "cabbage", "onion"],
+  "rush": {
+    "from": 0.5,
+    "worlds": [0],
+    "setPieces": [],
+    "setPiece": 0
+  },
+  "intro": [],
+  "difficulty": {
+    "start": 0.3,
+    "end": 0.3,
+    "perWorld": 0,
+    "waves": {
+      "pattern": ["easy", "hard"],
+      "easy": -0.2,
+      "hard": 0.2
+    },
+    "boss": 0,
+    "milestones": {
+      "levels": [],
+      "offset": 0
+    }
+  },
+  "efficiency": 0.8,
+  "clearEfficiency": 1.2,
+  "scoreCurves": [{ "start": 1, "end": 1, "shape": 1 }],
+  "pointsPerValue": 5,
+  "spawnSkew": { "easy": 0.75, "hard": 1.0 },
+  "bands": [
+    {
+      "from": 1,
+      "spawnTiers": 4,
+      "goalTiers": [4, 6],
+      "goals": {
+        "make": 3,
+        "score": 2,
+        "survive": 0,
+        "clear": 0,
+        "break": 2
+      }
+    }
+  ],
+  "rules": [
+    {
+      "id": "trapped",
+      "from": 0,
+      "chance": 0.4,
+      "excludes": []
+    },
+    {
+      "id": "narrow-jar",
+      "from": 0,
+      "chance": 0.35,
+      "excludes": []
+    },
+    {
+      "id": "timer",
+      "from": 0,
+      "chance": 0.35,
+      "excludes": []
+    }
+  ],
+  "maxRules": { "easy": 1, "hard": 2, "boss": 2 },
+  "targetGap": 0.5,
+  "verify": {
+    "runs": 6,
+    "minClearRate": 0.65,
+    "maxAttempts": 40,
+    "random": null
+  },
+  "breakShare": 0.7,
+  "limits": {
+    "drops": [{ "level": 1, "x": 1.4 }],
+    "time": 1.6
+  }
+}

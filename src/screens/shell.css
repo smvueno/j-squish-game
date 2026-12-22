@@ -1,0 +1,379 @@
+/* Developer-only things stay hidden until developer mode is on (see data-dev on #stage). */
+#stage:not([data-dev='1']) .dev-only {
+  display: none !important;
+}
+
+/* The title's separator: a wide and tall hit area that takes no space. */
+.home-dash {
+  display: inline-block;
+  padding: 18px 0.45em;
+  margin: -18px -0.4em;
+  cursor: default;
+  touch-action: manipulation;
+}
+
+/* The foot of the home screen: the credit line over the version, both small and quiet. */
+.home-foot {
+  position: absolute;
+  bottom: calc(var(--safe-bottom) + var(--s2));
+  left: 0;
+  right: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+}
+
+/* The menu centres in the room above the foot, so the two never overlap. */
+.layer.screen.layer-home {
+  padding-bottom: calc(var(--safe-bottom) + var(--s2) + var(--tap) + var(--s3));
+}
+
+/* Short screens close the menu's gaps to make that room (the developer link included). */
+.layer-home .home {
+  gap: clamp(9px, calc(var(--vh) * 12 - 68px), 18px);
+}
+
+/* A full tap height, with the words sitting low so they read as one block with the version. */
+.home-credit {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  min-height: var(--tap);
+  padding: 0 var(--s4) var(--s1);
+  border: 0;
+  background: none;
+  color: var(--cream);
+  font-size: var(--fs-tag);
+  font-weight: 700;
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+  opacity: 0.6;
+  pointer-events: auto;
+}
+
+.home-version {
+  margin: 0;
+  font-size: var(--fs-tag);
+  font-weight: 700;
+  color: var(--cream);
+  opacity: 0.45;
+}
+
+.home-feedback {
+  position: absolute;
+  top: max(10px, var(--safe-top));
+  left: 16px;
+  z-index: 2;
+  width: auto;
+  height: var(--tap);
+  padding: 0 14px;
+  background: var(--plum-light);
+  color: var(--cream);
+  font-size: var(--fs-body);
+}
+
+/* Developer mode's readout sits in that corner: the button steps down below it. */
+#stage[data-dev='1'] .home-feedback {
+  top: calc(max(10px, var(--safe-top)) + 38px);
+}
+
+.home-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+}
+
+.home-links .link-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  min-height: var(--tap);
+  min-width: var(--tap);
+  margin: 0;
+  padding: 0 8px;
+  font-size: 15px;
+}
+
+/* Player settings */
+.settings {
+  max-height: calc(var(--vh) * 94);
+  overflow-y: auto;
+}
+
+.set-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: var(--btn-h);
+  padding: 8px 16px;
+  border: 3px solid var(--cream);
+  border-radius: 16px;
+  background: var(--plum);
+  color: var(--cream);
+  font-size: 20px;
+  font-weight: 900;
+  text-align: left;
+}
+
+.set-name {
+  display: flex;
+  flex-direction: column;
+}
+
+.set-note {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--peach);
+}
+
+.set-state {
+  min-width: 52px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.18);
+  font-size: 15px;
+  text-align: center;
+}
+
+.set-row[aria-checked='true'] .set-state {
+  background: var(--peach);
+  color: var(--plum);
+}
+
+.set-sure {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.set-sure[hidden],
+.set-done[hidden] {
+  display: none;
+}
+
+.set-sure-text,
+.set-done {
+  margin: 0;
+  font-size: var(--fs-text);
+  font-weight: 800;
+}
+
+.set-done {
+  color: var(--peach);
+}
+
+.big.danger {
+  background: var(--coral);
+  color: var(--cream);
+}
+
+.set-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+
+.set-links .link-button,
+.pause-settings {
+  display: inline-flex;
+  width: auto;
+  align-self: center;
+  align-items: center;
+  min-height: var(--tap);
+  margin: 0;
+}
+
+.set-version {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--peach);
+  opacity: 0.8;
+}
+
+.privacy-line {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+/* Developer menu: jump to a level */
+.dev-jump {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dev-jump-row,
+.dev-jump-quick {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.dev-field {
+  flex: 0 0 96px;
+  min-height: 48px;
+  padding: 0 10px;
+  border: 2px solid var(--cream);
+  border-radius: 12px;
+  background: var(--plum);
+  color: var(--cream);
+  font: inherit;
+  font-size: 18px;
+  font-weight: 800;
+  user-select: text;
+}
+
+.tune .dev-jump .tune-action {
+  flex: 1 1 40%;
+  width: auto;
+  min-height: 48px;
+  margin: 0;
+}
+
+/* Install button (home and settings) and its how-to sheet */
+.install {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.install[hidden],
+.install [hidden] {
+  display: none;
+}
+
+.install-btn {
+  min-height: var(--tap);
+  padding: 0 20px;
+  border: 3px solid var(--cream);
+  border-radius: 999px;
+  background: var(--plum-light);
+  color: var(--cream);
+  font-size: 16px;
+  font-weight: 900;
+  box-shadow: 0 4px 0 rgb(0 0 0 / 0.35);
+  touch-action: manipulation;
+}
+
+.install-btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 rgb(0 0 0 / 0.35);
+}
+
+.install-note {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--peach);
+}
+
+.install-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.install-line {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.install-step {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.install-num {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--coral);
+  color: var(--plum);
+  font-size: 15px;
+  font-weight: 900;
+  line-height: 26px;
+  text-align: center;
+}
+
+.install-tile {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border: 3px solid var(--cream);
+  border-radius: 14px;
+  background: var(--plum);
+}
+
+.install-tile svg {
+  width: 30px;
+  height: 30px;
+  fill: none;
+  stroke: var(--cream);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.install-text {
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.set-offline {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--peach);
+}
+
+/* Developer mode's performance readout (app/perf-readout.ts). */
+.perf-readout {
+  position: absolute;
+  left: 4px;
+  top: calc(4px + var(--safe-top));
+  z-index: 50;
+  margin: 0;
+  padding: 3px 5px;
+  border-radius: 6px;
+  background: rgb(0 0 0 / 45%);
+  color: #fff;
+  font:
+    9px/1.3 ui-monospace,
+    Menlo,
+    Consolas,
+    monospace;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.75;
+  pointer-events: none;
+  contain: content;
+}
+.perf-readout:empty {
+  display: none;
+}
+/* Each screen has its own free spot: below the Home button, and in play between the jar and the tray. */
+#stage[data-screen='trail'] .perf-readout {
+  top: calc(66px + var(--safe-top));
+}
+#stage[data-screen='play'] .perf-readout {
+  top: auto;
+  bottom: calc(112px + var(--safe-bottom));
+}

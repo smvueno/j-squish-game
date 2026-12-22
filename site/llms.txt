@@ -1,0 +1,25 @@
+# J-SQUISH
+
+> J-SQUISH is a free squishy fruit merge game that plays in your web browser. Drop or throw fruit, merge two of a kind into a bigger one, up to the watermelon, and follow a trail of 60 levels. No ads, nothing to buy, no account. Works on phones, tablets and computers, can be installed to the home screen and plays offline. Made by Jens Madsen.
+
+## Play
+
+- [Play J-SQUISH]({{url}}play/): the game
+- [Web page]({{url}}): what it is, screenshots and questions
+
+## How to play
+
+- Drag to aim and let go to drop. Flick to throw.
+- Two fruits of the same kind merge into the next one: {{fruitNames}}.
+- A trail of 60 levels in two worlds, Sunny Meadow and the beach, with goals and up to three stars per level. Leftover fruit pops for bonus points when you win. There is also an endless mode.
+- Crates and sandcastles hold trapped fruit.
+- Six vegetable power-ups: radish (bomb), cabbage (gathers one kind), pea (pops one fruit), tomato (magnet), potato (grows a fruit), onion (pops the small fruits).
+
+## Privacy
+
+- No accounts and no personal data. Progress is saved on your device. Anonymous play statistics only.
+
+## More from Jens Madsen
+
+- [Home page](https://smvueno.github.io/)
+- [J-FRUITS]({{fruitsUrl}}): his first fruit merge game

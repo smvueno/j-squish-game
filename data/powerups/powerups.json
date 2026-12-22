@@ -1,0 +1,63 @@
+{
+  "slots": 3,
+  "offer": {
+    "everyMerges": 10
+  },
+  "powerups": [
+    {
+      "id": "radish",
+      "aim": "spot",
+      "tune": {
+        "radius": 4.4,
+        "impulse": 26,
+        "lift": 0.5,
+        "weightExponent": 0.7,
+        "maxSpeed": 24,
+        "falloff": 1.2,
+        "graceSeconds": 3
+      }
+    },
+    {
+      "id": "cabbage",
+      "aim": "fruit",
+      "tune": {
+        "speed": 24,
+        "seconds": 0.7,
+        "clump": 0.9,
+        "releaseSpeed": 9,
+        "settleSeconds": 0.6,
+        "graceSeconds": 3
+      }
+    },
+    {
+      "id": "pea",
+      "aim": "fruit",
+      "tune": {}
+    },
+    {
+      "id": "tomato",
+      "aim": "spot",
+      "tune": {
+        "radius": 3.2,
+        "range": 3.5,
+        "seconds": 1.6,
+        "speed": 12,
+        "steer": 0.14,
+        "weightExponent": 0.35
+      }
+    },
+    {
+      "id": "potato",
+      "aim": "fruit",
+      "tune": {}
+    },
+    {
+      "id": "onion",
+      "aim": "spot",
+      "tune": {
+        "smallKinds": 2,
+        "rippleSpeed": 20
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Level generation tables and the verified level set.
+
+- generator.json: generator version, last level of the release (60), milestones, pace, the length curve (`length`: seconds aimed at and the window per level, straight lines between points; break levels may be `breakShare` shorter), the goal kind of the first ten levels (`intro`), difficulty ramp and waves, fruit bands, goal mix, rule debuts and chances, `limits` (drop budget by level and clock, times the bot's median), bot verify settings with `random` (the band for random play's win rate by level: the difficulty curve)
+- bot.json: how the level bot plays (its pace is paceSeconds in generator.json): candidate spots, aim noise, throw speeds, scoring weights
+- levels.json: written by npm run levels:verify: the generator version, the hash of the canonical tuning it was verified on, per level the attempt that passed, star scores (formula in its "notes"), the definition with its limits and the bot's stats (how often random play wins, clear rate, median seconds and drops, peak fill)

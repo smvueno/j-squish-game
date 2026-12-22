@@ -1,0 +1,8 @@
+{
+  "id": "narrow-jar",
+  "name": "Narrow jar",
+  "text": "The jar is thinner. Less room to spare.",
+  "params": {
+    "width": { "easy": 5.8, "hard": 5.2 }
+  }
+}

@@ -1,0 +1,2641 @@
+{
+  "generatorVersion": 4,
+  "tuningHash": "360221cb",
+  "notes": "Stars: 1 = goal reached. 2 and 3 = goal reached with at least \"two\" / \"three\" points. The score counts merges (times their combo), every unused drop and every fruit left in the jar, all times the level's multiplier. From the bot's cleared runs: two = 75% of the median score, so a solid run gets it; three = the best run, so it is hard but the bot did it. Rounded down to 10; on a score goal both sit above the goal points. Inside a world the targets never go down from one level to the next of the same sort (breaking blocks, which is quick and pays little, or any other goal). Limits: the bot's median clear times the slack in generator.json; randomWin is how often random play wins.",
+  "levels": [
+    {
+      "number": 1,
+      "attempt": 0,
+      "def": {
+        "number": 1,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 917062352,
+        "world": 1,
+        "wave": "easy",
+        "difficulty": 0.02,
+        "spawnWeights": [1, 0.755, 0.57],
+        "goal": { "kind": "make", "tier": 3, "count": 5 },
+        "targets": null,
+        "rules": [],
+        "limits": { "maxDrops": 35, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1,
+        "expected": { "drops": 24, "seconds": 36 }
+      },
+      "stars": { "two": 1020, "three": 1450 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 30.9,
+        "medianDrops": 21,
+        "seconds": [29.3, 32.4],
+        "peakFill": 0.2,
+        "losses": {},
+        "randomWin": 1
+      }
+    },
+    {
+      "number": 2,
+      "attempt": 0,
+      "def": {
+        "number": 2,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 1322082355,
+        "world": 1,
+        "wave": "easy",
+        "difficulty": 0.036,
+        "spawnWeights": [1, 0.759, 0.576],
+        "goal": { "kind": "score", "points": 240 },
+        "targets": null,
+        "rules": [],
+        "limits": { "maxDrops": 45, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1,
+        "expected": { "drops": 23, "seconds": 35 }
+      },
+      "stars": { "two": 1020, "three": 1450 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 39.8,
+        "medianDrops": 27,
+        "seconds": [29.4, 46.3],
+        "peakFill": 0.2,
+        "losses": {},
+        "randomWin": 1
+      }
+    },
+    {
+      "number": 3,
+      "attempt": 0,
+      "def": {
+        "number": 3,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 4050387218,
+        "world": 1,
+        "wave": "hard",
+        "difficulty": 0.331,
+        "spawnWeights": [1, 0.833, 0.693],
+        "goal": { "kind": "make", "tier": 4, "count": 3 },
+        "targets": null,
+        "rules": [],
+        "limits": { "maxDrops": 45, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.1,
+        "expected": { "drops": 28, "seconds": 42 }
+      },
+      "stars": { "two": 1020, "three": 1450 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 41.7,
+        "medianDrops": 28,
+        "seconds": [36.7, 47.7],
+        "peakFill": 0.2,
+        "losses": {},
+        "randomWin": 1
+      }
+    },
+    {
+      "number": 4,
+      "attempt": 0,
+      "def": {
+        "number": 4,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 160439925,
+        "world": 1,
+        "wave": "easy",
+        "difficulty": 0.067,
+        "spawnWeights": [1, 0.767, 0.588],
+        "goal": { "kind": "score", "points": 270 },
+        "targets": null,
+        "rules": [],
+        "limits": { "maxDrops": 50, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.1,
+        "expected": { "drops": 24, "seconds": 36 }
+      },
+      "stars": { "two": 1020, "three": 1450 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 41.8,
+        "medianDrops": 28.5,
+        "seconds": [39.1, 42.9],
+        "peakFill": 0.2,
+        "losses": {},
+        "randomWin": 1
+      }
+    },
+    {
+      "number": 5,
+      "attempt": 0,
+      "def": {
+        "number": 5,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 2888744788,
+        "world": 1,
+        "wave": "easy",
+        "difficulty": 0.082,
+        "spawnWeights": [1, 0.771, 0.594],
+        "goal": { "kind": "make", "tier": 3, "count": 5 },
+        "targets": null,
+        "rules": [],
+        "limits": { "maxDrops": 30, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.1,
+        "expected": { "drops": 24, "seconds": 36 }
+      },
+      "stars": { "two": 1020, "three": 1450 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 27.8,
+        "medianDrops": 19,
+        "seconds": [27.8, 27.8],
+        "peakFill": 0.2,
+        "losses": {},
+        "randomWin": 1
+      }
+    },
+    {
+      "number": 6,
+      "attempt": 0,
+      "def": {
+        "number": 6,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 3293764791,
+        "world": 1,
+        "wave": "hard",
+        "difficulty": 0.378,
+        "spawnWeights": [1, 0.845, 0.713],
+        "goal": { "kind": "score", "points": 340 },
+        "targets": null,
+        "rules": [],
+        "limits": { "maxDrops": 55, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.2,
+        "expected": { "drops": 26, "seconds": 39 }
+      },
+      "stars": { "two": 1730, "three": 2730 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 48.5,
+        "medianDrops": 32.5,
+        "seconds": [43.2, 53.4],
+        "peakFill": 0.2,
+        "losses": {},
+        "randomWin": 1
+      }
+    },
+    {
+      "number": 7,
+      "attempt": 0,
+      "def": {
+        "number": 7,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 1727102358,
+        "world": 1,
+        "wave": "easy",
+        "difficulty": 0.113,
+        "spawnWeights": [1, 0.778, 0.606],
+        "goal": { "kind": "make", "tier": 4, "count": 3 },
+        "targets": null,
+        "rules": [],
+        "limits": { "maxDrops": 45, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.2,
+        "expected": { "drops": 29, "seconds": 44 }
+      },
+      "stars": { "two": 1730, "three": 2730 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 41.9,
+        "medianDrops": 28.5,
+        "seconds": [33.8, 42.8],
+        "peakFill": 0.2,
+        "losses": {},
+        "randomWin": 1
+      }
+    },
+    {
+      "number": 8,
+      "attempt": 0,
+      "def": {
+        "number": 8,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 2132122361,
+        "world": 1,
+        "wave": "easy",
+        "difficulty": 0.129,
+        "spawnWeights": [1, 0.782, 0.612],
+        "goal": { "kind": "score", "points": 330 },
+        "targets": null,
+        "rules": [],
+        "limits": { "maxDrops": 55, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.2,
+        "expected": { "drops": 26, "seconds": 39 }
+      },
+      "stars": { "two": 1930, "three": 2730 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 49,
+        "medianDrops": 33,
+        "seconds": [39.8, 53.3],
+        "peakFill": 0.2,
+        "losses": {},
+        "randomWin": 1
+      }
+    },
+    {
+      "number": 9,
+      "attempt": 0,
+      "def": {
+        "number": 9,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 565459928,
+        "world": 1,
+        "wave": "hard",
+        "difficulty": 0.424,
+        "spawnWeights": [1, 0.856, 0.733],
+        "goal": { "kind": "make", "tier": 4, "count": 3 },
+        "targets": null,
+        "rules": [],
+        "limits": { "maxDrops": 45, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.3,
+        "expected": { "drops": 28, "seconds": 42 }
+      },
+      "stars": { "two": 1930, "three": 2730 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 41.7,
+        "medianDrops": 28,
+        "seconds": [40.2, 48.8],
+        "peakFill": 0.2,
+        "losses": {},
+        "randomWin": 1
+      }
+    },
+    {
+      "number": 10,
+      "attempt": 0,
+      "def": {
+        "number": 10,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 970479931,
+        "world": 1,
+        "wave": "easy",
+        "difficulty": 0.16,
+        "spawnWeights": [1, 0.79, 0.624],
+        "goal": { "kind": "score", "points": 370 },
+        "targets": null,
+        "rules": [],
+        "limits": { "maxDrops": 55, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.3,
+        "expected": { "drops": 27, "seconds": 41 }
+      },
+      "stars": { "two": 2360, "three": 3650 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 50.1,
+        "medianDrops": 34,
+        "seconds": [44.4, 66.8],
+        "peakFill": 0.3,
+        "losses": {},
+        "randomWin": 1
+      }
+    },
+    {
+      "number": 11,
+      "attempt": 21,
+      "def": {
+        "number": 11,
+        "generatorVersion": 4,
+        "attempt": 21,
+        "seed": 1787839583,
+        "world": 1,
+        "wave": "easy",
+        "difficulty": 0.175,
+        "spawnWeights": [1, 0.794, 0.63, 0.5],
+        "goal": { "kind": "break", "count": 12 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 4,
+              "every": 5,
+              "refill": 3,
+              "minTier": 2,
+              "layers": 2,
+              "tier": 2.4,
+              "cap": 6,
+              "hitSpeed": 16.5,
+              "goal": 18,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 65, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.3,
+        "expected": { "drops": 31, "seconds": 47 }
+      },
+      "stars": { "two": 3060, "three": 4600 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 64.1,
+        "medianDrops": 43.5,
+        "seconds": [61.8, 66.3],
+        "peakFill": 1.2,
+        "losses": {},
+        "randomWin": 0.8
+      }
+    },
+    {
+      "number": 12,
+      "attempt": 0,
+      "def": {
+        "number": 12,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 4103804797,
+        "world": 1,
+        "wave": "hard",
+        "difficulty": 0.471,
+        "spawnWeights": [1, 0.868, 0.753, 0.653],
+        "goal": { "kind": "make", "tier": 6, "count": 2 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 4,
+              "every": 11,
+              "refill": 5,
+              "minTier": 2,
+              "layers": 2.01,
+              "tier": 2.42,
+              "cap": 6,
+              "hitSpeed": 16.5,
+              "goal": 18,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 70, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.4,
+        "expected": { "drops": 48, "seconds": 72 }
+      },
+      "stars": { "two": 3480, "three": 6010 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 66.4,
+        "medianDrops": 45,
+        "seconds": [52.9, 81.7],
+        "peakFill": 1.1,
+        "losses": {},
+        "randomWin": 0.8
+      }
+    },
+    {
+      "number": 13,
+      "attempt": 4,
+      "def": {
+        "number": 13,
+        "generatorVersion": 4,
+        "attempt": 4,
+        "seed": 1451801624,
+        "world": 1,
+        "wave": "easy",
+        "difficulty": 0.206,
+        "spawnWeights": [1, 0.802, 0.642, 0.515],
+        "goal": { "kind": "make", "tier": 6, "count": 2 },
+        "targets": null,
+        "rules": [],
+        "limits": { "maxDrops": 80, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.4,
+        "expected": { "drops": 51, "seconds": 77 }
+      },
+      "stars": { "two": 3480, "three": 6410 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 84.4,
+        "medianDrops": 56.5,
+        "seconds": [62.3, 92.8],
+        "peakFill": 0.8,
+        "losses": {},
+        "randomWin": 0.9
+      }
+    },
+    {
+      "number": 14,
+      "attempt": 42,
+      "def": {
+        "number": 14,
+        "generatorVersion": 4,
+        "attempt": 42,
+        "seed": 2469085493,
+        "world": 1,
+        "wave": "easy",
+        "difficulty": 0.222,
+        "spawnWeights": [1, 0.806, 0.649, 0.523],
+        "goal": { "kind": "make", "tier": 6, "count": 3 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 4,
+              "every": 11,
+              "refill": 5,
+              "minTier": 2,
+              "layers": 2.04,
+              "tier": 2.45,
+              "cap": 6,
+              "hitSpeed": 16.5,
+              "goal": 18,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 95, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.4,
+        "expected": { "drops": 76, "seconds": 114 }
+      },
+      "stars": { "two": 4730, "three": 7220 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 102.1,
+        "medianDrops": 68.5,
+        "seconds": [90.1, 115.9],
+        "peakFill": 1.2,
+        "losses": {},
+        "randomWin": 0.7
+      }
+    },
+    {
+      "number": 15,
+      "attempt": 6,
+      "def": {
+        "number": 15,
+        "generatorVersion": 4,
+        "attempt": 6,
+        "seed": 1894972472,
+        "world": 1,
+        "wave": "hard",
+        "difficulty": 0.517,
+        "spawnWeights": [1, 0.879, 0.773, 0.68],
+        "goal": { "kind": "break", "count": 17 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 4,
+              "every": 5,
+              "refill": 3,
+              "minTier": 2,
+              "layers": 2.06,
+              "tier": 2.47,
+              "cap": 6,
+              "hitSpeed": 16.5,
+              "goal": 19,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 90, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.5,
+        "expected": { "drops": 72, "seconds": 108 }
+      },
+      "stars": { "two": 4550, "three": 6520 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 99.3,
+        "medianDrops": 67,
+        "seconds": [97.8, 102.3],
+        "peakFill": 1.2,
+        "losses": {},
+        "randomWin": 0.6
+      }
+    },
+    {
+      "number": 16,
+      "attempt": 12,
+      "def": {
+        "number": 16,
+        "generatorVersion": 4,
+        "attempt": 12,
+        "seed": 2147984557,
+        "world": 1,
+        "wave": "easy",
+        "difficulty": 0.253,
+        "spawnWeights": [1, 0.813, 0.661, 0.538],
+        "goal": { "kind": "make", "tier": 5, "count": 8 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 5,
+              "every": 11,
+              "refill": 5,
+              "minTier": 2,
+              "layers": 2.08,
+              "tier": 2.48,
+              "cap": 7,
+              "hitSpeed": 16.5,
+              "goal": 19,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 115, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.5,
+        "expected": { "drops": 101, "seconds": 152 }
+      },
+      "stars": { "two": 5290, "three": 8590 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 129.7,
+        "medianDrops": 87,
+        "seconds": [121.6, 153.7],
+        "peakFill": 1.2,
+        "losses": {},
+        "randomWin": 0.7
+      }
+    },
+    {
+      "number": 17,
+      "attempt": 4,
+      "def": {
+        "number": 17,
+        "generatorVersion": 4,
+        "attempt": 4,
+        "seed": 2705607940,
+        "world": 1,
+        "wave": "easy",
+        "difficulty": 0.268,
+        "spawnWeights": [1, 0.817, 0.667, 0.545],
+        "goal": { "kind": "make", "tier": 6, "count": 4 },
+        "targets": null,
+        "rules": [{ "id": "narrow-jar", "params": { "width": 5.64 } }],
+        "limits": { "maxDrops": 140, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.6,
+        "expected": { "drops": 100, "seconds": 150 }
+      },
+      "stars": { "two": 5290, "three": 8590 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 0.67,
+        "medianSeconds": 157,
+        "medianDrops": 105.5,
+        "seconds": [153.5, 169.5],
+        "peakFill": 1.4,
+        "losses": { "overflow": 2 },
+        "randomWin": 0.6
+      }
+    },
+    {
+      "number": 18,
+      "attempt": 5,
+      "def": {
+        "number": 18,
+        "generatorVersion": 4,
+        "attempt": 5,
+        "seed": 1765550934,
+        "world": 1,
+        "wave": "hard",
+        "difficulty": 0.564,
+        "spawnWeights": [1, 0.891, 0.794, 0.707],
+        "goal": { "kind": "make", "tier": 5, "count": 10 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 5,
+              "every": 10,
+              "refill": 5,
+              "minTier": 2,
+              "layers": 2.13,
+              "tier": 2.51,
+              "cap": 8,
+              "hitSpeed": 16.5,
+              "goal": 21,
+              "points": 10
+            }
+          },
+          { "id": "narrow-jar", "params": { "width": 5.46 } }
+        ],
+        "limits": { "maxDrops": 120, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.6,
+        "expected": { "drops": 117, "seconds": 176 }
+      },
+      "stars": { "two": 5290, "three": 8590 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 137.8,
+        "medianDrops": 92.5,
+        "seconds": [131.1, 143.7],
+        "peakFill": 1.3,
+        "losses": {},
+        "randomWin": 0.5
+      }
+    },
+    {
+      "number": 19,
+      "attempt": 1,
+      "def": {
+        "number": 19,
+        "generatorVersion": 4,
+        "attempt": 1,
+        "seed": 1803701779,
+        "world": 1,
+        "wave": "easy",
+        "difficulty": 0.299,
+        "spawnWeights": [1, 0.825, 0.68, 0.561],
+        "goal": { "kind": "make", "tier": 5, "count": 9 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 6,
+              "every": 10,
+              "refill": 5,
+              "minTier": 2,
+              "layers": 2.16,
+              "tier": 2.53,
+              "cap": 8,
+              "hitSpeed": 16.5,
+              "goal": 22,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 115, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.6,
+        "expected": { "drops": 112, "seconds": 168 }
+      },
+      "stars": { "two": 5290, "three": 8590 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 128.6,
+        "medianDrops": 86.5,
+        "seconds": [118.3, 142.2],
+        "peakFill": 1.2,
+        "losses": {},
+        "randomWin": 0.6
+      }
+    },
+    {
+      "number": 20,
+      "attempt": 1,
+      "def": {
+        "number": 20,
+        "generatorVersion": 4,
+        "attempt": 1,
+        "seed": 3813535060,
+        "world": 1,
+        "wave": "easy",
+        "difficulty": 0.315,
+        "spawnWeights": [1, 0.829, 0.687, 0.569],
+        "goal": { "kind": "make", "tier": 6, "count": 4 },
+        "targets": null,
+        "rules": [],
+        "limits": { "maxDrops": 110, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.7,
+        "expected": { "drops": 99, "seconds": 149 }
+      },
+      "stars": { "two": 5290, "three": 8590 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 124.3,
+        "medianDrops": 83.5,
+        "seconds": [113.2, 140.2],
+        "peakFill": 1.2,
+        "losses": {},
+        "randomWin": 0.5
+      }
+    },
+    {
+      "number": 21,
+      "attempt": 2,
+      "def": {
+        "number": 21,
+        "generatorVersion": 4,
+        "attempt": 2,
+        "seed": 1987136358,
+        "world": 1,
+        "wave": "hard",
+        "difficulty": 0.61,
+        "spawnWeights": [1, 0.903, 0.815, 0.735],
+        "goal": { "kind": "make", "tier": 6, "count": 5 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 7,
+              "every": 10,
+              "refill": 5,
+              "minTier": 2,
+              "layers": 2.21,
+              "tier": 2.56,
+              "cap": 10,
+              "hitSpeed": 16.5,
+              "goal": 24,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 120, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.7,
+        "expected": { "drops": 116, "seconds": 174 }
+      },
+      "stars": { "two": 7160, "three": 10580 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 135.9,
+        "medianDrops": 91,
+        "seconds": [129.7, 158.1],
+        "peakFill": 1.2,
+        "losses": {},
+        "randomWin": 0.3
+      }
+    },
+    {
+      "number": 22,
+      "attempt": 0,
+      "def": {
+        "number": 22,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 3996969639,
+        "world": 1,
+        "wave": "easy",
+        "difficulty": 0.346,
+        "spawnWeights": [1, 0.837, 0.7, 0.585],
+        "goal": { "kind": "make", "tier": 6, "count": 5 },
+        "targets": null,
+        "rules": [{ "id": "narrow-jar", "params": { "width": 5.59 } }],
+        "limits": { "maxDrops": 150, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.7,
+        "expected": { "drops": 123, "seconds": 185 }
+      },
+      "stars": { "two": 7720, "three": 10580 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 172.7,
+        "medianDrops": 115.5,
+        "seconds": [157.3, 193.2],
+        "peakFill": 1.2,
+        "losses": {},
+        "randomWin": 0.6
+      }
+    },
+    {
+      "number": 23,
+      "attempt": 0,
+      "def": {
+        "number": 23,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 2430307206,
+        "world": 1,
+        "wave": "easy",
+        "difficulty": 0.361,
+        "spawnWeights": [1, 0.84, 0.706, 0.593],
+        "goal": { "kind": "break", "count": 40 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 14,
+              "every": 4,
+              "refill": 2,
+              "minTier": 2,
+              "layers": 2.5,
+              "tier": 2.6,
+              "cap": 18,
+              "hitSpeed": 16.5,
+              "goal": 40,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 110, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.8,
+        "expected": { "drops": 89, "seconds": 134 }
+      },
+      "stars": { "two": 7590, "three": 10810 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 126.2,
+        "medianDrops": 85,
+        "seconds": [123.2, 132.2],
+        "peakFill": 1.3,
+        "losses": {},
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 24,
+      "attempt": 5,
+      "def": {
+        "number": 24,
+        "generatorVersion": 4,
+        "attempt": 5,
+        "seed": 2575590940,
+        "world": 1,
+        "wave": "hard",
+        "difficulty": 0.657,
+        "spawnWeights": [1, 0.914, 0.836, 0.764],
+        "goal": { "kind": "make", "tier": 5, "count": 10 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 8,
+              "every": 10,
+              "refill": 4,
+              "minTier": 2,
+              "layers": 2.29,
+              "tier": 2.61,
+              "cap": 11,
+              "hitSpeed": 16.5,
+              "goal": 26,
+              "points": 10
+            }
+          },
+          { "id": "narrow-jar", "params": { "width": 5.41 } }
+        ],
+        "limits": { "maxDrops": 120, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.8,
+        "expected": { "drops": 114, "seconds": 171 }
+      },
+      "stars": { "two": 7720, "three": 10580 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 135.3,
+        "medianDrops": 91,
+        "seconds": [129.4, 141.3],
+        "peakFill": 1.6,
+        "losses": {},
+        "randomWin": 0.4
+      }
+    },
+    {
+      "number": 25,
+      "attempt": 49,
+      "def": {
+        "number": 25,
+        "generatorVersion": 4,
+        "attempt": 49,
+        "seed": 2752928777,
+        "world": 1,
+        "wave": "easy",
+        "difficulty": 0.392,
+        "spawnWeights": [1, 0.848, 0.719, 0.61],
+        "goal": { "kind": "make", "tier": 6, "count": 5 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 8,
+              "every": 10,
+              "refill": 4,
+              "minTier": 2,
+              "layers": 2.32,
+              "tier": 2.63,
+              "cap": 12,
+              "hitSpeed": 16.5,
+              "goal": 27,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 135, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.8,
+        "expected": { "drops": 122, "seconds": 183 }
+      },
+      "stars": { "two": 8060, "three": 11930 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 0.83,
+        "medianSeconds": 156.6,
+        "medianDrops": 105,
+        "seconds": [141.9, 165.8],
+        "peakFill": 1.5,
+        "losses": { "overflow": 1 },
+        "randomWin": 0.5
+      }
+    },
+    {
+      "number": 26,
+      "attempt": 8,
+      "def": {
+        "number": 26,
+        "generatorVersion": 4,
+        "attempt": 8,
+        "seed": 3797970595,
+        "world": 1,
+        "wave": "easy",
+        "difficulty": 0.408,
+        "spawnWeights": [1, 0.852, 0.726, 0.618],
+        "goal": { "kind": "make", "tier": 6, "count": 5 },
+        "targets": null,
+        "rules": [{ "id": "timer", "params": {} }],
+        "limits": { "maxDrops": 145, "maxSeconds": 265 },
+        "powerups": ["radish"],
+        "scoreMult": 1.9,
+        "expected": { "drops": 121, "seconds": 182 }
+      },
+      "stars": { "two": 8060, "three": 11930 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 165.7,
+        "medianDrops": 111,
+        "seconds": [150.8, 174.9],
+        "peakFill": 1.3,
+        "losses": {},
+        "randomWin": 0.5
+      }
+    },
+    {
+      "number": 27,
+      "attempt": 0,
+      "def": {
+        "number": 27,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 107022346,
+        "world": 1,
+        "wave": "hard",
+        "difficulty": 0.703,
+        "spawnWeights": [1, 0.926, 0.857, 0.793],
+        "goal": { "kind": "make", "tier": 6, "count": 5 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 9,
+              "every": 9,
+              "refill": 4,
+              "minTier": 2,
+              "layers": 2.37,
+              "tier": 2.66,
+              "cap": 13,
+              "hitSpeed": 16.5,
+              "goal": 29,
+              "points": 10
+            }
+          },
+          { "id": "narrow-jar", "params": { "width": 5.38 } }
+        ],
+        "limits": { "maxDrops": 125, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.9,
+        "expected": { "drops": 113, "seconds": 170 }
+      },
+      "stars": { "two": 8310, "three": 12250 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 0.83,
+        "medianSeconds": 145.6,
+        "medianDrops": 98,
+        "seconds": [129.8, 149.3],
+        "peakFill": 1.2,
+        "losses": { "overflow": 1 },
+        "randomWin": 0.2
+      }
+    },
+    {
+      "number": 28,
+      "attempt": 0,
+      "def": {
+        "number": 28,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 512042349,
+        "world": 1,
+        "wave": "easy",
+        "difficulty": 0.439,
+        "spawnWeights": [1, 0.86, 0.739, 0.636],
+        "goal": { "kind": "break", "count": 40 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 14,
+              "every": 4,
+              "refill": 2,
+              "minTier": 2,
+              "layers": 2.57,
+              "tier": 2.68,
+              "cap": 19,
+              "hitSpeed": 16.5,
+              "goal": 40,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 115, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 1.9,
+        "expected": { "drops": 92, "seconds": 138 }
+      },
+      "stars": { "two": 7590, "three": 10810 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 133.8,
+        "medianDrops": 90,
+        "seconds": [123, 138.2],
+        "peakFill": 1.3,
+        "losses": {},
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 29,
+      "attempt": 1,
+      "def": {
+        "number": 29,
+        "generatorVersion": 4,
+        "attempt": 1,
+        "seed": 290456925,
+        "world": 1,
+        "wave": "easy",
+        "difficulty": 0.454,
+        "spawnWeights": [1, 0.864, 0.746, 0.644],
+        "goal": { "kind": "make", "tier": 6, "count": 5 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 10,
+              "every": 9,
+              "refill": 4,
+              "minTier": 2,
+              "layers": 2.42,
+              "tier": 2.69,
+              "cap": 14,
+              "hitSpeed": 16.5,
+              "goal": 31,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 120, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 2,
+        "expected": { "drops": 120, "seconds": 180 }
+      },
+      "stars": { "two": 8530, "three": 13260 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 138.8,
+        "medianDrops": 93,
+        "seconds": [120.5, 159.6],
+        "peakFill": 1.2,
+        "losses": {},
+        "randomWin": 0.3
+      }
+    },
+    {
+      "number": 30,
+      "attempt": 0,
+      "def": {
+        "number": 30,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 3645367215,
+        "world": 1,
+        "wave": "boss",
+        "difficulty": 0.85,
+        "spawnWeights": [1, 0.963, 0.926, 0.892],
+        "goal": { "kind": "break", "count": 32 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 10,
+              "every": 4,
+              "refill": 2,
+              "minTier": 2,
+              "layers": 2.45,
+              "tier": 2.71,
+              "cap": 14,
+              "hitSpeed": 16.5,
+              "goal": 32,
+              "points": 10
+            }
+          },
+          { "id": "narrow-jar", "params": { "width": 5.29 } }
+        ],
+        "limits": { "maxDrops": 95, "maxSeconds": null },
+        "powerups": ["radish"],
+        "scoreMult": 2,
+        "expected": { "drops": 100, "seconds": 150 }
+      },
+      "stars": { "two": 7590, "three": 10810 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 109,
+        "medianDrops": 73.5,
+        "seconds": [104.2, 113],
+        "peakFill": 1.2,
+        "losses": {},
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 31,
+      "attempt": 7,
+      "def": {
+        "number": 31,
+        "generatorVersion": 4,
+        "attempt": 7,
+        "seed": 3943254329,
+        "world": 2,
+        "wave": "easy",
+        "difficulty": 0.17,
+        "spawnWeights": [1, 0.793, 0.628, 0.498, 0.394],
+        "goal": { "kind": "score", "points": 2580 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 6,
+              "every": 10,
+              "refill": 5,
+              "minTier": 2,
+              "layers": 2.29,
+              "tier": 2.73,
+              "cap": 8,
+              "hitSpeed": 16.5,
+              "goal": 21,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 110, "maxSeconds": null },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 1,
+        "expected": { "drops": 111, "seconds": 167 }
+      },
+      "stars": { "two": 3890, "three": 5640 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 126.9,
+        "medianDrops": 85.5,
+        "seconds": [99.7, 151.5],
+        "peakFill": 1.2,
+        "losses": {},
+        "randomWin": 0.3
+      }
+    },
+    {
+      "number": 32,
+      "attempt": 11,
+      "def": {
+        "number": 32,
+        "generatorVersion": 4,
+        "attempt": 11,
+        "seed": 298106282,
+        "world": 2,
+        "wave": "easy",
+        "difficulty": 0.186,
+        "spawnWeights": [1, 0.797, 0.634, 0.505, 0.402],
+        "goal": { "kind": "make", "tier": 6, "count": 7 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 6,
+              "every": 10,
+              "refill": 5,
+              "minTier": 2,
+              "layers": 2.3,
+              "tier": 2.74,
+              "cap": 9,
+              "hitSpeed": 16.5,
+              "goal": 21,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 135, "maxSeconds": null },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 1,
+        "expected": { "drops": 120, "seconds": 180 }
+      },
+      "stars": { "two": 3890, "three": 5640 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 153.2,
+        "medianDrops": 102.5,
+        "seconds": [127.6, 157.2],
+        "peakFill": 1.5,
+        "losses": {},
+        "randomWin": 0.2
+      }
+    },
+    {
+      "number": 33,
+      "attempt": 1,
+      "def": {
+        "number": 33,
+        "generatorVersion": 4,
+        "attempt": 1,
+        "seed": 855729665,
+        "world": 2,
+        "wave": "hard",
+        "difficulty": 0.481,
+        "spawnWeights": [1, 0.87, 0.757, 0.659, 0.574],
+        "goal": { "kind": "score", "points": 3120 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 6,
+              "every": 10,
+              "refill": 5,
+              "minTier": 2,
+              "layers": 2.31,
+              "tier": 2.76,
+              "cap": 9,
+              "hitSpeed": 16.5,
+              "goal": 21,
+              "points": 10
+            }
+          },
+          { "id": "narrow-jar", "params": { "width": 5.51 } }
+        ],
+        "limits": { "maxDrops": 125, "maxSeconds": null },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 1,
+        "expected": { "drops": 119, "seconds": 179 }
+      },
+      "stars": { "two": 3890, "three": 5640 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 146.1,
+        "medianDrops": 98,
+        "seconds": [142.6, 167.4],
+        "peakFill": 1.2,
+        "losses": {},
+        "randomWin": 0.1
+      }
+    },
+    {
+      "number": 34,
+      "attempt": 6,
+      "def": {
+        "number": 34,
+        "generatorVersion": 4,
+        "attempt": 6,
+        "seed": 2605826677,
+        "world": 2,
+        "wave": "easy",
+        "difficulty": 0.217,
+        "spawnWeights": [1, 0.804, 0.647, 0.52, 0.418],
+        "goal": { "kind": "make", "tier": 7, "count": 3 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 6,
+              "every": 10,
+              "refill": 5,
+              "minTier": 2,
+              "layers": 2.33,
+              "tier": 2.78,
+              "cap": 9,
+              "hitSpeed": 16.5,
+              "goal": 21,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 105, "maxSeconds": null },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 1.1,
+        "expected": { "drops": 101, "seconds": 152 }
+      },
+      "stars": { "two": 3890, "three": 5640 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 0.83,
+        "medianSeconds": 121.5,
+        "medianDrops": 82,
+        "seconds": [117, 156],
+        "peakFill": 1.2,
+        "losses": { "outOfDrops": 1 },
+        "randomWin": 0.1
+      }
+    },
+    {
+      "number": 35,
+      "attempt": 8,
+      "def": {
+        "number": 35,
+        "generatorVersion": 4,
+        "attempt": 8,
+        "seed": 519691706,
+        "world": 2,
+        "wave": "easy",
+        "difficulty": 0.232,
+        "spawnWeights": [1, 0.808, 0.653, 0.528, 0.426],
+        "goal": { "kind": "make", "tier": 6, "count": 7 },
+        "targets": null,
+        "rules": [{ "id": "narrow-jar", "params": { "width": 5.66 } }],
+        "limits": { "maxDrops": 125, "maxSeconds": null },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 1.1,
+        "expected": { "drops": 118, "seconds": 177 }
+      },
+      "stars": { "two": 4420, "three": 6650 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 141.8,
+        "medianDrops": 95,
+        "seconds": [127.8, 144.6],
+        "peakFill": 1.2,
+        "losses": {},
+        "randomWin": 0.3
+      }
+    },
+    {
+      "number": 36,
+      "attempt": 3,
+      "def": {
+        "number": 36,
+        "generatorVersion": 4,
+        "attempt": 3,
+        "seed": 99107238,
+        "world": 2,
+        "wave": "hard",
+        "difficulty": 0.528,
+        "spawnWeights": [1, 0.882, 0.778, 0.686, 0.605],
+        "goal": { "kind": "score", "points": 3540 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 6,
+              "every": 9,
+              "refill": 5,
+              "minTier": 2,
+              "layers": 2.36,
+              "tier": 2.81,
+              "cap": 9,
+              "hitSpeed": 16.5,
+              "goal": 22,
+              "points": 10
+            }
+          },
+          { "id": "timer", "params": {} }
+        ],
+        "limits": { "maxDrops": 140, "maxSeconds": 255 },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 1.1,
+        "expected": { "drops": 121, "seconds": 182 }
+      },
+      "stars": { "two": 5130, "three": 8190 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 158.1,
+        "medianDrops": 106,
+        "seconds": [122.2, 186],
+        "peakFill": 1.3,
+        "losses": {},
+        "randomWin": 0.1
+      }
+    },
+    {
+      "number": 37,
+      "attempt": 8,
+      "def": {
+        "number": 37,
+        "generatorVersion": 4,
+        "attempt": 8,
+        "seed": 3653016572,
+        "world": 2,
+        "wave": "easy",
+        "difficulty": 0.263,
+        "spawnWeights": [1, 0.816, 0.665, 0.543, 0.443],
+        "goal": { "kind": "score", "points": 3330 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 6,
+              "every": 9,
+              "refill": 5,
+              "minTier": 2,
+              "layers": 2.37,
+              "tier": 2.82,
+              "cap": 9,
+              "hitSpeed": 16.5,
+              "goal": 22,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 120, "maxSeconds": null },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 1.2,
+        "expected": { "drops": 115, "seconds": 173 }
+      },
+      "stars": { "two": 5130, "three": 8190 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 138.1,
+        "medianDrops": 92.5,
+        "seconds": [112.1, 143.9],
+        "peakFill": 1.2,
+        "losses": {},
+        "randomWin": 0.2
+      }
+    },
+    {
+      "number": 38,
+      "attempt": 14,
+      "def": {
+        "number": 38,
+        "generatorVersion": 4,
+        "attempt": 14,
+        "seed": 282541817,
+        "world": 2,
+        "wave": "easy",
+        "difficulty": 0.279,
+        "spawnWeights": [1, 0.82, 0.672, 0.551, 0.452],
+        "goal": { "kind": "make", "tier": 7, "count": 4 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 6,
+              "every": 9,
+              "refill": 5,
+              "minTier": 2,
+              "layers": 2.39,
+              "tier": 2.84,
+              "cap": 9,
+              "hitSpeed": 16.5,
+              "goal": 22,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 140, "maxSeconds": null },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 1.2,
+        "expected": { "drops": 132, "seconds": 198 }
+      },
+      "stars": { "two": 5290, "three": 8190 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 163.8,
+        "medianDrops": 109.5,
+        "seconds": [153.2, 205.5],
+        "peakFill": 1.4,
+        "losses": {},
+        "randomWin": 0.1
+      }
+    },
+    {
+      "number": 39,
+      "attempt": 1,
+      "def": {
+        "number": 39,
+        "generatorVersion": 4,
+        "attempt": 1,
+        "seed": 1665769671,
+        "world": 2,
+        "wave": "hard",
+        "difficulty": 0.574,
+        "spawnWeights": [1, 0.894, 0.798, 0.713, 0.637],
+        "goal": { "kind": "break", "count": 22 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 6,
+              "every": 4,
+              "refill": 3,
+              "minTier": 2,
+              "layers": 2.4,
+              "tier": 2.86,
+              "cap": 9,
+              "hitSpeed": 16.5,
+              "goal": 22,
+              "points": 10
+            }
+          },
+          { "id": "narrow-jar", "params": { "width": 5.46 } }
+        ],
+        "limits": { "maxDrops": 90, "maxSeconds": null },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 1.2,
+        "expected": { "drops": 98, "seconds": 147 }
+      },
+      "stars": { "two": 4150, "three": 5870 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 100.7,
+        "medianDrops": 68,
+        "seconds": [99.2, 100.9],
+        "peakFill": 1.3,
+        "losses": {},
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 40,
+      "attempt": 1,
+      "def": {
+        "number": 40,
+        "generatorVersion": 4,
+        "attempt": 1,
+        "seed": 3675602952,
+        "world": 2,
+        "wave": "easy",
+        "difficulty": 0.64,
+        "milestone": true,
+        "spawnWeights": [1, 0.91, 0.828, 0.754, 0.686],
+        "goal": { "kind": "make", "tier": 6, "count": 9 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 6,
+              "every": 9,
+              "refill": 5,
+              "minTier": 2,
+              "layers": 2.41,
+              "tier": 2.87,
+              "cap": 10,
+              "hitSpeed": 16.5,
+              "goal": 22,
+              "points": 10
+            }
+          },
+          { "id": "timer", "params": {} }
+        ],
+        "limits": { "maxDrops": 150, "maxSeconds": 275 },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 1.3,
+        "expected": { "drops": 130, "seconds": 195 }
+      },
+      "stars": { "two": 5290, "three": 9450 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 173.2,
+        "medianDrops": 116,
+        "seconds": [170, 210.5],
+        "peakFill": 1.2,
+        "losses": {},
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 41,
+      "attempt": 0,
+      "def": {
+        "number": 41,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 3454017528,
+        "world": 2,
+        "wave": "easy",
+        "difficulty": 0.325,
+        "spawnWeights": [1, 0.831, 0.691, 0.574, 0.477],
+        "goal": { "kind": "break", "count": 22 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 6,
+              "every": 4,
+              "refill": 3,
+              "minTier": 2,
+              "layers": 2.43,
+              "tier": 2.89,
+              "cap": 10,
+              "hitSpeed": 16.5,
+              "goal": 22,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 90, "maxSeconds": null },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 1.3,
+        "expected": { "drops": 93, "seconds": 140 }
+      },
+      "stars": { "two": 4170, "three": 6640 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 102.3,
+        "medianDrops": 69,
+        "seconds": [102.2, 111.3],
+        "peakFill": 1.2,
+        "losses": {},
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 42,
+      "attempt": 0,
+      "def": {
+        "number": 42,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 3859037531,
+        "world": 2,
+        "wave": "hard",
+        "difficulty": 0.621,
+        "spawnWeights": [1, 0.905, 0.819, 0.742, 0.672],
+        "goal": { "kind": "make", "tier": 8, "count": 2 },
+        "targets": null,
+        "rules": [
+          { "id": "narrow-jar", "params": { "width": 5.43 } },
+          { "id": "timer", "params": {} }
+        ],
+        "limits": { "maxDrops": 120, "maxSeconds": 225 },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 1.4,
+        "expected": { "drops": 116, "seconds": 174 }
+      },
+      "stars": { "two": 5290, "three": 9570 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 0.83,
+        "medianSeconds": 139.5,
+        "medianDrops": 94,
+        "seconds": [109.5, 168],
+        "peakFill": 1.2,
+        "losses": { "overflow": 1 },
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 43,
+      "attempt": 1,
+      "def": {
+        "number": 43,
+        "generatorVersion": 4,
+        "attempt": 1,
+        "seed": 3637452107,
+        "world": 2,
+        "wave": "easy",
+        "difficulty": 0.356,
+        "spawnWeights": [1, 0.839, 0.704, 0.591, 0.496],
+        "goal": { "kind": "make", "tier": 7, "count": 4 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 7,
+              "every": 9,
+              "refill": 5,
+              "minTier": 2,
+              "layers": 2.46,
+              "tier": 2.92,
+              "cap": 10,
+              "hitSpeed": 16.5,
+              "goal": 23,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 155, "maxSeconds": null },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 1.4,
+        "expected": { "drops": 128, "seconds": 192 }
+      },
+      "stars": { "two": 6980, "three": 10020 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 179.5,
+        "medianDrops": 120,
+        "seconds": [157.5, 212.6],
+        "peakFill": 1.4,
+        "losses": {},
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 44,
+      "attempt": 4,
+      "def": {
+        "number": 44,
+        "generatorVersion": 4,
+        "attempt": 4,
+        "seed": 1612054361,
+        "world": 2,
+        "wave": "easy",
+        "difficulty": 0.372,
+        "spawnWeights": [1, 0.843, 0.711, 0.599, 0.505],
+        "goal": { "kind": "break", "count": 23 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 7,
+              "every": 4,
+              "refill": 3,
+              "minTier": 2,
+              "layers": 2.47,
+              "tier": 2.94,
+              "cap": 10,
+              "hitSpeed": 16.5,
+              "goal": 23,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 90, "maxSeconds": null },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 1.5,
+        "expected": { "drops": 96, "seconds": 144 }
+      },
+      "stars": { "two": 5220, "three": 7380 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 102.3,
+        "medianDrops": 69,
+        "seconds": [102.3, 105.2],
+        "peakFill": 1.2,
+        "losses": {},
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 45,
+      "attempt": 0,
+      "def": {
+        "number": 45,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 1130732668,
+        "world": 2,
+        "wave": "hard",
+        "difficulty": 0.667,
+        "spawnWeights": [1, 0.917, 0.84, 0.77, 0.706],
+        "goal": { "kind": "make", "tier": 8, "count": 2 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 7,
+              "every": 9,
+              "refill": 5,
+              "minTier": 2,
+              "layers": 2.49,
+              "tier": 2.96,
+              "cap": 10,
+              "hitSpeed": 16.5,
+              "goal": 23,
+              "points": 10
+            }
+          },
+          { "id": "narrow-jar", "params": { "width": 5.4 } }
+        ],
+        "limits": { "maxDrops": 125, "maxSeconds": null },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 1.5,
+        "expected": { "drops": 115, "seconds": 173 }
+      },
+      "stars": { "two": 6980, "three": 10020 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 0.67,
+        "medianSeconds": 146.4,
+        "medianDrops": 98,
+        "seconds": [137.8, 149.5],
+        "peakFill": 1.2,
+        "losses": { "overflow": 2 },
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 46,
+      "attempt": 0,
+      "def": {
+        "number": 46,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 1535752671,
+        "world": 2,
+        "wave": "easy",
+        "difficulty": 0.403,
+        "spawnWeights": [1, 0.851, 0.724, 0.616, 0.524],
+        "goal": { "kind": "make", "tier": 8, "count": 2 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 7,
+              "every": 9,
+              "refill": 5,
+              "minTier": 2,
+              "layers": 2.51,
+              "tier": 2.97,
+              "cap": 11,
+              "hitSpeed": 16.5,
+              "goal": 24,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 175, "maxSeconds": null },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 1.6,
+        "expected": { "drops": 126, "seconds": 189 }
+      },
+      "stars": { "two": 10070, "three": 15780 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 203,
+        "medianDrops": 136,
+        "seconds": [146.3, 229.3],
+        "peakFill": 1.4,
+        "losses": {},
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 47,
+      "attempt": 0,
+      "def": {
+        "number": 47,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 4264057534,
+        "world": 2,
+        "wave": "easy",
+        "difficulty": 0.418,
+        "spawnWeights": [1, 0.855, 0.73, 0.624, 0.533],
+        "goal": { "kind": "break", "count": 47 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 18,
+              "every": 3,
+              "refill": 2,
+              "minTier": 2,
+              "layers": 2.92,
+              "tier": 2.99,
+              "cap": 24,
+              "hitSpeed": 16.5,
+              "goal": 47,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 110, "maxSeconds": null },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 1.7,
+        "expected": { "drops": 97, "seconds": 146 }
+      },
+      "stars": { "two": 7140, "three": 10370 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 126.2,
+        "medianDrops": 85,
+        "seconds": [124.7, 129.2],
+        "peakFill": 1.5,
+        "losses": {},
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 48,
+      "attempt": 0,
+      "def": {
+        "number": 48,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 1780519937,
+        "world": 2,
+        "wave": "hard",
+        "difficulty": 0.714,
+        "spawnWeights": [1, 0.929, 0.862, 0.8, 0.743],
+        "goal": { "kind": "make", "tier": 7, "count": 5 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 8,
+              "every": 9,
+              "refill": 5,
+              "minTier": 2,
+              "layers": 2.57,
+              "tier": 3,
+              "cap": 12,
+              "hitSpeed": 16.5,
+              "goal": 26,
+              "points": 10
+            }
+          },
+          { "id": "narrow-jar", "params": { "width": 5.37 } }
+        ],
+        "limits": { "maxDrops": 180, "maxSeconds": null },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 1.7,
+        "expected": { "drops": 141, "seconds": 212 }
+      },
+      "stars": { "two": 10520, "three": 15780 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 0.67,
+        "medianSeconds": 205.9,
+        "medianDrops": 137.5,
+        "seconds": [194.6, 216.4],
+        "peakFill": 1.5,
+        "losses": { "overflow": 2 },
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 49,
+      "attempt": 1,
+      "def": {
+        "number": 49,
+        "generatorVersion": 4,
+        "attempt": 1,
+        "seed": 1558934513,
+        "world": 2,
+        "wave": "easy",
+        "difficulty": 0.449,
+        "spawnWeights": [1, 0.862, 0.743, 0.641, 0.553],
+        "goal": { "kind": "break", "count": 27 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 9,
+              "every": 4,
+              "refill": 3,
+              "minTier": 2,
+              "layers": 2.6,
+              "tier": 3.02,
+              "cap": 13,
+              "hitSpeed": 16.5,
+              "goal": 27,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 100, "maxSeconds": null },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 1.8,
+        "expected": { "drops": 98, "seconds": 147 }
+      },
+      "stars": { "two": 7140, "three": 10370 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 115,
+        "medianDrops": 77.5,
+        "seconds": [112.7, 123],
+        "peakFill": 1.2,
+        "losses": {},
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 50,
+      "attempt": 0,
+      "def": {
+        "number": 50,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 618877507,
+        "world": 2,
+        "wave": "easy",
+        "difficulty": 0.795,
+        "milestone": true,
+        "spawnWeights": [1, 0.949, 0.9, 0.854, 0.81],
+        "goal": { "kind": "make", "tier": 8, "count": 2 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 9,
+              "every": 8,
+              "refill": 4,
+              "minTier": 2,
+              "layers": 2.64,
+              "tier": 3.04,
+              "cap": 13,
+              "hitSpeed": 16.5,
+              "goal": 28,
+              "points": 10
+            }
+          },
+          { "id": "timer", "params": {} }
+        ],
+        "limits": { "maxDrops": 155, "maxSeconds": 280 },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 1.8,
+        "expected": { "drops": 110, "seconds": 165 }
+      },
+      "stars": { "two": 10520, "three": 15780 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 0.83,
+        "medianSeconds": 175.5,
+        "medianDrops": 118,
+        "seconds": [158.1, 216],
+        "peakFill": 1.2,
+        "losses": { "overflow": 1 },
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 51,
+      "attempt": 0,
+      "def": {
+        "number": 51,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 3347182370,
+        "world": 2,
+        "wave": "hard",
+        "difficulty": 0.76,
+        "spawnWeights": [1, 0.94, 0.884, 0.831, 0.781],
+        "goal": { "kind": "score", "points": 7280 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 10,
+              "every": 8,
+              "refill": 4,
+              "minTier": 2,
+              "layers": 2.67,
+              "tier": 3.05,
+              "cap": 14,
+              "hitSpeed": 16.5,
+              "goal": 30,
+              "points": 10
+            }
+          },
+          { "id": "timer", "params": {} }
+        ],
+        "limits": { "maxDrops": 140, "maxSeconds": 255 },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 1.9,
+        "expected": { "drops": 133, "seconds": 200 }
+      },
+      "stars": { "two": 10520, "three": 15780 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 159.6,
+        "medianDrops": 107,
+        "seconds": [143.3, 178.6],
+        "peakFill": 1.2,
+        "losses": {},
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 52,
+      "attempt": 2,
+      "def": {
+        "number": 52,
+        "generatorVersion": 4,
+        "attempt": 2,
+        "seed": 2147389095,
+        "world": 2,
+        "wave": "easy",
+        "difficulty": 0.496,
+        "spawnWeights": [1, 0.874, 0.764, 0.668, 0.584],
+        "goal": { "kind": "make", "tier": 8, "count": 2 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 10,
+              "every": 8,
+              "refill": 4,
+              "minTier": 2,
+              "layers": 2.7,
+              "tier": 3.07,
+              "cap": 15,
+              "hitSpeed": 16.5,
+              "goal": 31,
+              "points": 10
+            }
+          },
+          { "id": "narrow-jar", "params": { "width": 5.5 } }
+        ],
+        "limits": { "maxDrops": 160, "maxSeconds": null },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 2,
+        "expected": { "drops": 121, "seconds": 182 }
+      },
+      "stars": { "two": 10730, "three": 15780 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 0.67,
+        "medianSeconds": 184.5,
+        "medianDrops": 123.5,
+        "seconds": [162.5, 220],
+        "peakFill": 1.3,
+        "losses": { "overflow": 2 },
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 53,
+      "attempt": 2,
+      "def": {
+        "number": 53,
+        "generatorVersion": 4,
+        "attempt": 2,
+        "seed": 580726662,
+        "world": 2,
+        "wave": "easy",
+        "difficulty": 0.511,
+        "spawnWeights": [1, 0.878, 0.77, 0.676, 0.594],
+        "goal": { "kind": "break", "count": 32 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 11,
+              "every": 4,
+              "refill": 3,
+              "minTier": 2,
+              "layers": 2.73,
+              "tier": 3.09,
+              "cap": 16,
+              "hitSpeed": 16.5,
+              "goal": 32,
+              "points": 10
+            }
+          },
+          { "id": "narrow-jar", "params": { "width": 5.49 } }
+        ],
+        "limits": { "maxDrops": 115, "maxSeconds": null },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 2,
+        "expected": { "drops": 101, "seconds": 152 }
+      },
+      "stars": { "two": 9950, "three": 13940 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 0.83,
+        "medianSeconds": 130.7,
+        "medianDrops": 88,
+        "seconds": [129, 135.6],
+        "peakFill": 1.3,
+        "losses": { "overflow": 1 },
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 54,
+      "attempt": 0,
+      "def": {
+        "number": 54,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 2590559943,
+        "world": 2,
+        "wave": "hard",
+        "difficulty": 0.807,
+        "spawnWeights": [1, 0.952, 0.906, 0.862, 0.821],
+        "goal": { "kind": "break", "count": 33 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 11,
+              "every": 4,
+              "refill": 3,
+              "minTier": 2,
+              "layers": 2.76,
+              "tier": 3.1,
+              "cap": 16,
+              "hitSpeed": 16.5,
+              "goal": 33,
+              "points": 10
+            }
+          },
+          { "id": "narrow-jar", "params": { "width": 5.32 } },
+          { "id": "timer", "params": {} }
+        ],
+        "limits": { "maxDrops": 120, "maxSeconds": 225 },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 2.1,
+        "expected": { "drops": 107, "seconds": 161 }
+      },
+      "stars": { "two": 10340, "three": 14790 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 0.83,
+        "medianSeconds": 139.6,
+        "medianDrops": 94,
+        "seconds": [136.6, 144.1],
+        "peakFill": 1.3,
+        "losses": { "overflow": 1 },
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 55,
+      "attempt": 0,
+      "def": {
+        "number": 55,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 1023897510,
+        "world": 2,
+        "wave": "easy",
+        "difficulty": 0.542,
+        "spawnWeights": [1, 0.886, 0.784, 0.694, 0.615],
+        "goal": { "kind": "make", "tier": 8, "count": 2 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 12,
+              "every": 7,
+              "refill": 4,
+              "minTier": 2,
+              "layers": 2.8,
+              "tier": 3.12,
+              "cap": 17,
+              "hitSpeed": 16.5,
+              "goal": 34,
+              "points": 10
+            }
+          },
+          { "id": "narrow-jar", "params": { "width": 5.47 } }
+        ],
+        "limits": { "maxDrops": 120, "maxSeconds": null },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 2.2,
+        "expected": { "drops": 120, "seconds": 180 }
+      },
+      "stars": { "two": 10730, "three": 15780 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 0.83,
+        "medianSeconds": 134.7,
+        "medianDrops": 90,
+        "seconds": [126, 165.9],
+        "peakFill": 1.3,
+        "losses": { "outOfDrops": 1 },
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 56,
+      "attempt": 3,
+      "def": {
+        "number": 56,
+        "generatorVersion": 4,
+        "attempt": 3,
+        "seed": 2773994522,
+        "world": 2,
+        "wave": "easy",
+        "difficulty": 0.558,
+        "spawnWeights": [1, 0.89, 0.791, 0.704, 0.626],
+        "goal": { "kind": "score", "points": 7700 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 13,
+              "every": 7,
+              "refill": 4,
+              "minTier": 2,
+              "layers": 2.83,
+              "tier": 3.13,
+              "cap": 18,
+              "hitSpeed": 16.5,
+              "goal": 36,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 115, "maxSeconds": null },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 2.2,
+        "expected": { "drops": 130, "seconds": 195 }
+      },
+      "stars": { "two": 10730, "three": 15780 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 130,
+        "medianDrops": 87.5,
+        "seconds": [119.2, 149.5],
+        "peakFill": 1.2,
+        "losses": {},
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 57,
+      "attempt": 0,
+      "def": {
+        "number": 57,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 4157222376,
+        "world": 2,
+        "wave": "hard",
+        "difficulty": 0.853,
+        "spawnWeights": [1, 0.963, 0.928, 0.894, 0.861],
+        "goal": { "kind": "break", "count": 49 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 19,
+              "every": 3,
+              "refill": 2,
+              "minTier": 2,
+              "layers": 3,
+              "tier": 3.15,
+              "cap": 24,
+              "hitSpeed": 16.5,
+              "goal": 49,
+              "points": 10
+            }
+          },
+          { "id": "narrow-jar", "params": { "width": 5.29 } },
+          { "id": "timer", "params": {} }
+        ],
+        "limits": { "maxDrops": 115, "maxSeconds": 210 },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 2.3,
+        "expected": { "drops": 109, "seconds": 164 }
+      },
+      "stars": { "two": 13210, "three": 18570 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 0.83,
+        "medianSeconds": 130.5,
+        "medianDrops": 88,
+        "seconds": [127.7, 139.6],
+        "peakFill": 1.3,
+        "losses": { "overflow": 1 },
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 58,
+      "attempt": 1,
+      "def": {
+        "number": 58,
+        "generatorVersion": 4,
+        "attempt": 1,
+        "seed": 3217165370,
+        "world": 2,
+        "wave": "easy",
+        "difficulty": 0.589,
+        "spawnWeights": [1, 0.897, 0.805, 0.722, 0.648],
+        "goal": { "kind": "score", "points": 8620 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 14,
+              "every": 7,
+              "refill": 4,
+              "minTier": 2,
+              "layers": 2.89,
+              "tier": 3.17,
+              "cap": 19,
+              "hitSpeed": 16.5,
+              "goal": 38,
+              "points": 10
+            }
+          },
+          { "id": "narrow-jar", "params": { "width": 5.45 } }
+        ],
+        "limits": { "maxDrops": 110, "maxSeconds": null },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 2.4,
+        "expected": { "drops": 132, "seconds": 198 }
+      },
+      "stars": { "two": 11350, "three": 18680 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 1,
+        "medianSeconds": 127.1,
+        "medianDrops": 85.5,
+        "seconds": [105.7, 142.5],
+        "peakFill": 1.2,
+        "losses": {},
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 59,
+      "attempt": 0,
+      "def": {
+        "number": 59,
+        "generatorVersion": 4,
+        "attempt": 0,
+        "seed": 2995579946,
+        "world": 2,
+        "wave": "easy",
+        "difficulty": 0.604,
+        "spawnWeights": [1, 0.901, 0.812, 0.731, 0.659],
+        "goal": { "kind": "make", "tier": 8, "count": 2 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 14,
+              "every": 7,
+              "refill": 3,
+              "minTier": 2,
+              "layers": 2.92,
+              "tier": 3.18,
+              "cap": 20,
+              "hitSpeed": 16.5,
+              "goal": 39,
+              "points": 10
+            }
+          },
+          { "id": "timer", "params": {} }
+        ],
+        "limits": { "maxDrops": 115, "maxSeconds": 215 },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 2.4,
+        "expected": { "drops": 117, "seconds": 176 }
+      },
+      "stars": { "two": 11630, "three": 19810 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 0.67,
+        "medianSeconds": 133.5,
+        "medianDrops": 90,
+        "seconds": [98.3, 160.5],
+        "peakFill": 1.2,
+        "losses": { "overflow": 2 },
+        "randomWin": 0
+      }
+    },
+    {
+      "number": 60,
+      "attempt": 73,
+      "def": {
+        "number": 60,
+        "generatorVersion": 4,
+        "attempt": 73,
+        "seed": 70424116,
+        "world": 2,
+        "wave": "boss",
+        "difficulty": 1,
+        "spawnWeights": [1, 1, 1, 1, 1, 1],
+        "goal": { "kind": "make", "tier": 10, "count": 1 },
+        "targets": null,
+        "rules": [
+          {
+            "id": "trapped",
+            "params": {
+              "start": 6,
+              "every": 8,
+              "refill": 5,
+              "minTier": 2,
+              "layers": 2,
+              "tier": 4,
+              "cap": 8,
+              "hitSpeed": 16.5,
+              "goal": 25,
+              "points": 10
+            }
+          }
+        ],
+        "limits": { "maxDrops": 135, "maxSeconds": null },
+        "powerups": ["radish", "potato"],
+        "scoreMult": 2.5,
+        "expected": { "drops": 122, "seconds": 183 }
+      },
+      "stars": { "two": 16640, "three": 24860 },
+      "bot": {
+        "runs": 6,
+        "clearRate": 0.83,
+        "medianSeconds": 132.1,
+        "medianDrops": 89,
+        "seconds": [99, 135],
+        "peakFill": 1.2,
+        "losses": { "overflow": 1 },
+        "randomWin": 0
+      }
+    }
+  ]
+}

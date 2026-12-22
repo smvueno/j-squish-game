@@ -1,0 +1,124 @@
+/* The streak flame. Size = font size. */
+.flame {
+  flex: none;
+  width: 1.35em;
+  height: 1.35em;
+  overflow: visible;
+}
+
+.flame-edge {
+  fill: none;
+  stroke: var(--cream);
+  stroke-width: 4;
+  stroke-linejoin: round;
+}
+
+.flame-body {
+  fill: #ff7a2f;
+  stroke: #ff7a2f;
+  stroke-width: 1;
+  stroke-linejoin: round;
+}
+
+.flame-core {
+  fill: #ffd23f;
+}
+
+.flame.off .flame-edge {
+  stroke: rgb(243 227 207 / 0.45);
+}
+
+.flame.off .flame-body,
+.flame.off .flame-core {
+  fill: #6b5068;
+  stroke: #6b5068;
+}
+
+/* Flame, number and mark in a row. */
+.streak {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+.streak-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 1.3em;
+  height: 1.3em;
+  border-radius: 50%;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.streak-mark.done {
+  background: #5cb85c;
+  color: #fff;
+}
+
+.streak-mark.risk {
+  background: var(--coral);
+  color: #fff;
+  animation: streak-risk 1s ease-in-out infinite alternate;
+}
+
+@keyframes streak-risk {
+  to {
+    scale: 1.2;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .streak-mark.risk {
+    animation: none;
+  }
+}
+
+/* Lost, round again, flame still lit. */
+.retry-strip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 22px;
+}
+
+.retry-strip svg.retry-icon {
+  width: 1.35em;
+  height: 1.35em;
+  fill: none;
+  stroke: var(--cream);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.retry-strip svg.retry-lost {
+  stroke: var(--coral);
+}
+
+.card-daily {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  font-size: var(--fs-title, 22px);
+  font-weight: 900;
+}
+
+.result .retry-strip,
+.result .result-streak {
+  margin: 0 0 14px;
+}
+
+.result-streak {
+  display: flex;
+  font-size: 26px;
+  font-weight: 900;
+}
+
+/* On the home button the drawing is bigger than the line it sits on, without growing the button. */
+.big-sub .streak {
+  margin-block: -4px;
+}

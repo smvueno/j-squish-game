@@ -1,0 +1,366 @@
+{
+  "clear": {
+    "title": "Board clear!",
+    "oneMore": "One more!"
+  },
+  "home": {
+    "tagline": "Squish. Merge. Repeat.",
+    "levels": "Levels",
+    "levelsSub": "Level {n}",
+    "endless": "Endless",
+    "endlessSub": "Best {n}",
+    "endlessNone": "No score yet",
+    "daily": "Daily",
+    "loading": "Squishing the fruit",
+    "turn": "Turn your phone upright to play",
+    "settings": "Settings",
+    "share": "Share",
+    "support": "Support the game",
+    "version": "Version {v}"
+  },
+  "daily": {
+    "new": "Daily, new today",
+    "open": "Daily, {days}, play today",
+    "risk": "Daily, {days}, last chance",
+    "done": "Daily, done, {days}",
+    "day": "1\u00a0day",
+    "days": "{n}\u00a0days",
+    "streak": "{days} in a row",
+    "today": "Done today: {score}",
+    "retry": "Lost? Try again, it does not count",
+    "winTitle": "Daily done!",
+    "again": "Play again",
+    "doneButton": "Done"
+  },
+  "trail": {
+    "back": "Home",
+    "world": "World {n}",
+    "newRule": "New: {rule}",
+    "hereLabel": "You are here",
+    "locked": "Clear {n} more levels to play this one",
+    "lockedOne": "Clear 1 more level to play this one",
+    "perfect": "Perfect, 3 stars",
+    "boss": "Boss",
+    "theme": {
+      "meadow": "Sunny Meadow",
+      "beach": "Sandy Beach"
+    },
+    "soon": "More worlds coming soon"
+  },
+  "card": {
+    "title": "Level {n}",
+    "world": "World {n}",
+    "boss": "Boss",
+    "play": "Play",
+    "close": "Close",
+    "done": "Cleared",
+    "dropsLimit": "{n} drops",
+    "timeLimit": "{time}"
+  },
+  "goal": {
+    "make": "Make {count} {fruit}",
+    "makeOne": "Make one {fruit}",
+    "score": "Score {points} points",
+    "clear": "Clear the jar",
+    "survive": "Survive {drops} drops",
+    "break": "Break {count} {blocks}",
+    "short": {
+      "score": "points",
+      "clear": "cleared",
+      "survive": "drops"
+    }
+  },
+  "hud": {
+    "level": "Level {n}",
+    "pause": "Pause",
+    "score": "Score",
+    "goalMake": "Make {fruit}",
+    "goalMakeOne": "Make {article} {fruit}",
+    "articleA": "a",
+    "articleAn": "an",
+    "goalScore": "Score",
+    "goalClear": "Cleared",
+    "goalSurvive": "Survive",
+    "goalBreak": "Break",
+    "dropsLabel": "Drops left",
+    "timeLabel": "Time left",
+    "meterScore": "{have} / {need} {marks}",
+    "meterMax": "{marks}",
+    "bestLine": "Best {n}",
+    "best": "Best",
+    "next": "Next",
+    "testRun": "Test run"
+  },
+  "pause": {
+    "title": "Paused",
+    "resume": "Resume",
+    "restart": "Restart",
+    "quit": "Quit to trail",
+    "home": "Home",
+    "tuning": "Developer tuning",
+    "settings": "Settings"
+  },
+  "arrive": {
+    "new": "New: {name}!",
+    "full": "Full!"
+  },
+  "result": {
+    "winTitle": "Level complete!",
+    "next": "Next level",
+    "finish": "Continue",
+    "trail": "Trail",
+    "replay": "Replay",
+    "shortScore": "{n} to {marks}",
+    "loseTitle": "Not this time",
+    "again": "Try again",
+    "overflow": "Jar full",
+    "outOfDrops": "No drops left",
+    "outOfTime": "Time is up",
+    "goalLine": "{goal}: {progress}",
+    "merges": "Merges",
+    "oneDrop": "1 drop × {each}",
+    "drops": "{n} drops × {each}",
+    "fruitLeft": "Fruit left",
+    "bonus": "Bonus",
+    "testRun": "Test run: not saved"
+  },
+  "finale": {
+    "title": "You finished every level!",
+    "stars": "{n} / {max}",
+    "more": "More worlds coming soon",
+    "endless": "Endless"
+  },
+  "over": {
+    "mult": "Top multiplier {n}",
+    "title": "The jar is full.",
+    "again": "Play again",
+    "best": "Best {n}",
+    "newBest": "New best!",
+    "home": "Home"
+  },
+  "tune": {
+    "resetProgress": "Reset progress",
+    "resetProgressSure": "Tap again to reset",
+    "home": "Back to home",
+    "lockedNote": "Levels use the same fixed physics and power-up numbers for everyone, so these are locked here. Change them in endless mode.",
+    "title": "Developer tuning",
+    "giveTitle": "Give me a ...",
+    "giveOne": "Give me: {name}",
+    "resetEverything": "Reset everything",
+    "resetEverythingSure": "Tap again to delete ALL saved data",
+    "jumpTitle": "Jump to level",
+    "jumpField": "Level number",
+    "jumpGo": "Go (test run)",
+    "jumpBoss": "Boss {n}",
+    "jumpLevel": "Level {n}"
+  },
+  "perf": {
+    "speed": "fps {now} low {low} · frame {frame} ms · step {step} ms",
+    "counts": "fruit {bodies} · particles {particles}",
+    "canvas": "canvas {width}x{height} @{dpr}x",
+    "memory": "{canvas} · memory {mb} MB"
+  },
+  "fruitPlural": {
+    "blueberry": "blueberries",
+    "cherry": "cherries",
+    "grape": "grapes",
+    "lemon": "lemons",
+    "kiwi": "kiwis",
+    "orange": "oranges",
+    "apple": "apples",
+    "peach": "peaches",
+    "coconut": "coconuts",
+    "pineapple": "pineapples",
+    "watermelon": "watermelons"
+  },
+  "fruitSingular": {
+    "blueberry": "blueberry",
+    "cherry": "cherry",
+    "grape": "grape",
+    "lemon": "lemon",
+    "kiwi": "kiwi",
+    "orange": "orange",
+    "apple": "apple",
+    "peach": "peach",
+    "coconut": "coconut",
+    "pineapple": "pineapple",
+    "watermelon": "watermelon"
+  },
+  "block": {
+    "crate": {
+      "name": "Crates",
+      "many": "crates"
+    },
+    "sand": {
+      "name": "Sandcastles",
+      "many": "sandcastles"
+    }
+  },
+  "rule": {
+    "narrow-jar": {
+      "name": "Thin jar",
+      "text": "Less room to spare."
+    },
+    "timer": {
+      "name": "Timer",
+      "text": ""
+    },
+    "trapped": {
+      "name": "Trapped fruit",
+      "text": "Flick down hard, or merge right beside."
+    }
+  },
+  "powerup": {
+    "new": "New power-up!",
+    "radish": {
+      "name": "Radish",
+      "short": "Radish",
+      "text": "Blasts fruits and cracks blocks.",
+      "step": "Tap a spot in the jar"
+    },
+    "cabbage": {
+      "name": "Purple cabbage",
+      "short": "Cabbage",
+      "text": "Gathers one kind of fruit",
+      "step": "Tap a fruit"
+    },
+    "pea": {
+      "name": "Pea",
+      "short": "Pea",
+      "text": "Pops one fruit.",
+      "step": "Tap a fruit"
+    },
+    "tomato": {
+      "name": "Tomato",
+      "short": "Tomato",
+      "text": "Pulls matching fruits together.",
+      "step": "Tap a spot in the jar"
+    },
+    "potato": {
+      "name": "Potato",
+      "short": "Potato",
+      "text": "Grows a fruit one size.",
+      "step": "Tap a fruit"
+    },
+    "onion": {
+      "name": "Onion",
+      "short": "Onion",
+      "text": "Pops all small fruits.",
+      "step": "Tap anywhere in the jar"
+    }
+  },
+  "stars": {
+    "title": "How to earn stars",
+    "one": "★ Win",
+    "twoThree": "{marks} {n} points",
+    "perfect": "Perfect!",
+    "missing": "{marks} needs {n} points",
+    "perfectNode": "Perfect",
+    "earned": "{n} of 3 stars"
+  },
+  "hint": {
+    "aim": "Drag to aim, let go to drop",
+    "merge": "Same fruits merge",
+    "line": "Keep fruits below this line",
+    "harder": "Throw harder",
+    "powerup": "Tap it, then tap the jar",
+    "full": "Bar full: use a power-up"
+  },
+  "chain": {
+    "title": "What merges into what",
+    "label": "{names}, smallest to biggest"
+  },
+  "tray": {
+    "label": "Power-ups",
+    "ring": "Next power-up: {n} of {total} merges",
+    "ringFull": "Power-up bar is full",
+    "ringWord": "FULL",
+    "empty": "Empty slot",
+    "slot": "{name}: tap to select, hold to see what it does",
+    "cancel": "Tap the slot again to cancel",
+    "selectHint": "Hold to look, tap the slot to select it",
+    "trapped": "Break it free first",
+    "growTop": "The watermelon can't grow",
+    "outside": "Tap inside the jar",
+    "noPairs": "No matching fruits here",
+    "noKin": "No other fruit of that kind",
+    "noSmall": "No small fruits in the jar"
+  },
+  "settings": {
+    "title": "Settings",
+    "sound": "Sound",
+    "vibration": "Vibration",
+    "calm": "Calmer effects",
+    "on": "On",
+    "off": "Off",
+    "reset": "Reset my progress",
+    "resetSure": "Delete all your stars and levels?",
+    "resetYes": "Yes, delete",
+    "resetNo": "Keep them",
+    "resetDone": "Progress deleted",
+    "privacy": "Privacy",
+    "close": "Close",
+    "version": "Version {v}",
+    "offlineReady": "Works without internet",
+    "offlinePreparing": "Getting ready for offline play..."
+  },
+  "feedback": {
+    "button": "Feedback",
+    "title": "Feedback",
+    "placeholder": "What do you think?",
+    "love": "Love it",
+    "okay": "Okay",
+    "notFun": "Not fun",
+    "personal": "Please do not write names, emails or other personal details.",
+    "send": "Send",
+    "close": "Close",
+    "short": "Write a few words first",
+    "limit": "Enough for today, thank you",
+    "thanks": "Thank you!"
+  },
+  "privacy": {
+    "title": "Privacy",
+    "back": "Back",
+    "line1": "No accounts. No ads.",
+    "line2": "Your progress is saved on this device only.",
+    "line3": "The game counts plays, not people. Nothing personal."
+  },
+  "share": {
+    "text": "Squish and merge fruit with me in J-SQUISH!",
+    "title": "J-SQUISH",
+    "copied": "Link copied"
+  },
+  "credit": {
+    "line": "A game by Jens Madsen",
+    "title": "Love to my mom, Sanna. Love you.",
+    "body": "She thought my original game was not fun enough and there was no goal in it. So I got the idea to make this game for her instead, so she has a little more fun to do in it. I hope you like it, mom ❤️",
+    "ok": "OK"
+  },
+  "update": {
+    "bar": "Updating the game",
+    "title": "Game updated",
+    "line": "You now have version {v}.",
+    "ok": "OK"
+  },
+  "dev": {
+    "on": "Developer mode on",
+    "off": "Developer mode off"
+  },
+  "install": {
+    "button": "Install game",
+    "iosButton": "Add to Home Screen",
+    "safariButton": "Open in Safari to install",
+    "howButton": "How to install",
+    "done": "Installed",
+    "close": "Got it",
+    "iosTitle": "Add to Home Screen",
+    "iosStep1": "Tap the Share button",
+    "iosStep2": "Choose “Add to Home Screen”",
+    "safariTitle": "Open in Safari",
+    "safariBody": "Open this page in Safari, then tap Share and “Add to Home Screen”.",
+    "menuTitle": "Install the game",
+    "menuBody": "Browser menu, then “Install”.",
+    "dockTitle": "Add to Dock",
+    "dockBody": "Safari: File, then “Add to Dock”."
+  }
+}

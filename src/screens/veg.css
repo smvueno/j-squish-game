@@ -1,0 +1,339 @@
+/* Power-up vegetable motion, copied from the approved veg generator's sheet (art unchanged).
+   ready = eager bounce; acting = squash and stretch plus the effect; the cabbage's eyes swirl.
+   Parts are inline SVG from art.vegSvg. */
+.veg {
+  display: block;
+  overflow: visible;
+}
+
+/* motion: ready = eager bounce; acting = squash-and-stretch + effect loop; cabbage eyes swirl */
+.f-ready .sq {
+  animation: bounce 1s ease-in-out infinite;
+}
+.f-acting .sq {
+  animation: squash 1.4s ease-in-out infinite;
+}
+.spin {
+  animation: spin 2.4s linear infinite;
+}
+.spin.fast {
+  animation-duration: 1s;
+}
+.fx-boom {
+  animation: boom 1.4s cubic-bezier(0.2, 0.9, 0.3, 1) infinite;
+}
+.fx-rays {
+  animation: rays 1.4s ease-out infinite;
+}
+.fx-disc {
+  animation: breathe 1.4s ease-in-out infinite;
+}
+.fx-arms {
+  animation: spin 2.2s linear infinite reverse;
+}
+.fx-bits {
+  animation: suck 1.4s ease-in infinite;
+}
+.fx-spikes {
+  animation: spikes 1.4s linear infinite;
+}
+.fx-arcs {
+  animation: pullin 1.6s ease-in infinite;
+}
+.fx-pull {
+  animation: pull 1.6s ease-in infinite;
+}
+.fx-snap {
+  animation: snap 1.6s ease-out infinite;
+}
+.fx-grow {
+  animation: grow 1.8s ease-out infinite;
+}
+.fx-grow1 {
+  animation-delay: -0.9s;
+}
+.fx-marks {
+  animation: rise 1.8s ease-out infinite;
+}
+.fx-oring {
+  transform: scale(0.74);
+  animation: oring 1.6s cubic-bezier(0.25, 0.6, 0.4, 1) infinite;
+}
+.fx-ofruit {
+  animation: ofruit 1.6s ease-in-out infinite;
+}
+.fx-oburst {
+  opacity: 0;
+  animation: oburst 1.6s ease-out infinite;
+}
+@keyframes bounce {
+  0%,
+  100% {
+    transform: none;
+  }
+  35% {
+    transform: translateY(-9px) scale(0.96, 1.05);
+  }
+  62% {
+    transform: translateY(0) scale(1.06, 0.94);
+  }
+  78% {
+    transform: scale(0.98, 1.02);
+  }
+}
+@keyframes squash {
+  0%,
+  100% {
+    transform: none;
+  }
+  12% {
+    transform: scale(1.12, 0.88);
+  }
+  30% {
+    transform: scale(0.93, 1.08);
+  }
+  48% {
+    transform: scale(1.03, 0.97);
+  }
+  62% {
+    transform: none;
+  }
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes boom {
+  0% {
+    transform: scale(0.45);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  38% {
+    transform: scale(1.04);
+  }
+  70% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.06);
+    opacity: 0;
+  }
+}
+@keyframes rays {
+  0%,
+  12% {
+    transform: scale(0.7);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  75% {
+    transform: scale(1.06);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.14);
+    opacity: 0;
+  }
+}
+@keyframes breathe {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.94);
+  }
+}
+@keyframes suck {
+  0% {
+    transform: rotate(0) scale(1.08);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: rotate(-120deg) scale(0.6);
+    opacity: 0;
+  }
+}
+@keyframes spikes {
+  0% {
+    transform: scale(0.5);
+    animation-timing-function: cubic-bezier(0.1, 0.8, 0.3, 1);
+  }
+  9% {
+    transform: scale(1.05);
+    animation-timing-function: ease-in-out;
+  }
+  16% {
+    transform: scale(1);
+  }
+  52% {
+    transform: scale(1);
+    animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.5);
+  }
+  62%,
+  100% {
+    transform: scale(0.5);
+  }
+}
+@keyframes pullin {
+  0% {
+    transform: scale(1.12);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.86);
+    opacity: 0;
+  }
+}
+@keyframes snap {
+  0%,
+  70% {
+    transform: scale(0.2);
+    opacity: 0;
+  }
+  82% {
+    transform: scale(1.25);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+}
+@keyframes pull {
+  0% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    transform: translate(var(--dx), var(--dy));
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--dx), var(--dy));
+    opacity: 0;
+  }
+}
+@keyframes grow {
+  0% {
+    transform: translateY(8px) scale(0.78);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-10px) scale(1.1);
+    opacity: 0;
+  }
+}
+@keyframes rise {
+  0% {
+    transform: translateY(6px) scale(0.85);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-12px) scale(1.08);
+    opacity: 0;
+  }
+}
+
+@keyframes oring {
+  0% {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  6% {
+    opacity: 1;
+  }
+  37% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  43%,
+  100% {
+    transform: scale(1.02);
+    opacity: 0;
+  }
+}
+@keyframes ofruit {
+  0%,
+  30% {
+    transform: none;
+    opacity: 1;
+  }
+  37% {
+    transform: scale(1.22, 0.78);
+    opacity: 1;
+  }
+  44%,
+  82% {
+    transform: scale(0.1);
+    opacity: 0;
+  }
+  92% {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+  100% {
+    transform: none;
+    opacity: 1;
+  }
+}
+@keyframes oburst {
+  0%,
+  38% {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  45% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  62%,
+  100% {
+    transform: scale(1.12);
+    opacity: 0;
+  }
+}
+
+/* A fired effect plays once. */
+.veg-fx .effect * {
+  animation-iteration-count: 1;
+  animation-fill-mode: both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .veg,
+  .veg * {
+    animation: none !important;
+  }
+}

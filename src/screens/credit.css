@@ -1,0 +1,34 @@
+.credit-art {
+  position: relative;
+  align-self: center;
+}
+
+.credit-mascot {
+  display: block;
+  width: 88px;
+  height: 88px;
+}
+
+.credit-heart {
+  position: absolute;
+  top: 0;
+  right: -14px;
+  width: 30px;
+  rotate: 14deg;
+}
+
+.credit-heart svg {
+  display: block;
+  fill: var(--coral);
+  stroke: var(--cream);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+  overflow: visible;
+}
+
+.credit-body {
+  margin: 0;
+  font-size: var(--fs-text);
+  font-weight: 700;
+  line-height: 1.45;
+}

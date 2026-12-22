@@ -1,0 +1,22 @@
+.update-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  z-index: 40;
+  background: rgb(36 22 38 / 0.45);
+  pointer-events: none;
+}
+
+.update-bar[hidden] {
+  display: none;
+}
+
+.update-bar-fill {
+  height: 100%;
+  background: var(--peach);
+  transform-origin: left center;
+  transform: scaleX(0);
+  border-radius: 0 3px 3px 0;
+}

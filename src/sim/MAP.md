@@ -1,0 +1,23 @@
+Deterministic game world: drop, collide, merge, game over. Headless: no DOM, no clock, no Math.random.
+
+- index.ts: public interface (createSim, initPhysics, limitLaunch, TICK_SECONDS, types)
+- launch.ts: limitLaunch (speed limit), launchSpot (where a fruit may be released), predictPath (free flight with the sim's gravity and damping); the sim and the app both use them
+- body.ts: bodyFor (mass, gravity scale, drag of a fruit from the chain's weight data and the weight tuning), referenceWeight
+- types.ts: SimSpec, Snapshot, FruitState, SimEvent, Sim
+- sim.ts: createSim: drop and launch (throw) queue, merges, scoring, remove, setCurrent, setNext, setTrapped, award, addField, danger and game over, snapshot, hash
+- physics.ts: the only file that touches Rapier (deterministic build): jar walls, balls (collision groups: fruit, ghost), stepping
+- pool.ts: createTierPicker: the held fruit's tier, evenly from the first dropPool tiers or from a level's spawnWeights
+- clear.ts: the board clear (SimSpec `topClear`, on in endless mode, off in levels): two watermelons merge, physics stands still, the other fruits pop one per few ticks smallest first and pay the table it is given, then everything scored counts double (x2, x4...); throws and power-ups are refused until it ends, under 2 s (clear.test.ts). `topClear.first`: the first watermelon since the start or the last clear pays a burst and pops the smallest fruit kinds; watermelons made are counted (`Snapshot.melons`, first.test.ts). The held fruit's mix can change with the clears (`spawnByClears`) and while a watermelon waits (`spawnWaiting`)
+- field.ts: force fields (the extension point for power-up forces): applied inside the fixed step before physics, every fruit sees the state from before the tick (with its gravity, the ceiling and the jar's half width), age is part of the hash; a field's `grace` leaves the fruit it kicked out of the game-over check for a while; its `ghost` makes chosen fruits pass through other fruits (walls still hold; they collide again the tick it stops) and its `pop` takes fruits out for no score
+- push.ts: pushNeighbours, the merge shockwave
+- contacts.ts: touching same-fruit pairs, in a fixed order
+- hash.ts: FNV-1a over float bits for state hashes
+- test-helpers.ts: makeSim, run, ofType for the tests
+- merge.test.ts: merges, chain order, watermelon pop, neighbour push, scoring, chains, a combo pays (nth merge n times, up to merge.comboMax)
+- drop.test.ts: drop queue, clamping, cooldown, land, impact and sleep events
+- gameover.test.ts: danger, grace time, game over, switch off
+- determinism.test.ts: same seed and inputs give the same hash and events; golden replay hash
+- weight.test.ts: mass order, fall and float, momentum, merge shockwave by weight, impact strength
+- launch.test.ts: throws: velocity limits, never leaves the jar, determinism, golden throw replay
+- field.test.ts: fields act for their ticks only, lighter fruits more, deterministic, wake sleepers
+- extend.test.ts: trapped fruits, awarded points, remove, setCurrent, spawn weights (hooks for level rules and power-ups)

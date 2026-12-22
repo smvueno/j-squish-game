@@ -1,0 +1,19 @@
+{
+  "note": "The shipped physics feel, as the tuning panel's Game and Power-ups values. Endless mode starts from these, levels always use them, the generator and the bot verify against them. Change one and run npm run levels:verify.",
+  "values": {
+    "gravity": 1,
+    "bounce": 5.4,
+    "weightSpread": 1.3,
+    "floatSmall": 1.3,
+    "throwStrength": 1.7,
+    "radishSize": 1,
+    "radishPower": 1,
+    "cabbageSpeed": 1,
+    "cabbageTime": 1,
+    "tomatoSize": 1,
+    "tomatoPower": 1,
+    "tomatoTime": 1,
+    "onionSpeed": 1,
+    "offerEvery": 10
+  }
+}

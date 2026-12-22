@@ -1,0 +1,29 @@
+/* The one star. Size = font size. Bright = earned, dim = not earned; both filled. */
+.star {
+  --c: var(--star-on, #ffd23f);
+  display: inline-block;
+  flex: none;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.16em;
+  overflow: visible;
+}
+
+.star.off {
+  --c: var(--star-off, rgb(243 227 207 / 0.3));
+}
+
+.star-body {
+  fill: var(--c);
+  stroke: var(--c);
+  stroke-width: 2.4;
+  stroke-linejoin: round;
+}
+
+/* An optional sticker edge round the star (result card, trail nodes). */
+.star-edge {
+  fill: none;
+  stroke: var(--star-edge, transparent);
+  stroke-width: calc(2.4 + var(--star-edge-w, 0) * 2);
+  stroke-linejoin: round;
+}

@@ -1,0 +1,135 @@
+/* The progress line, one component for HUD and result card: a bar with its marks sitting on it. */
+.star-line {
+  position: relative;
+  display: block;
+  flex: 1;
+  height: var(--star-line);
+}
+
+.star-line[hidden] {
+  display: none;
+}
+
+.star-line-track {
+  position: absolute;
+  inset: calc(50% - 4px) 0 auto;
+  height: 8px;
+  border-radius: 999px;
+  background: rgb(243 227 207 / 0.2);
+}
+
+/* Gold lies under the fill, so only the part past it shows: the end bonus, the lead over the best. */
+.star-line-fill,
+.star-line-gold {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 0;
+  border-radius: inherit;
+  background: var(--peach);
+}
+
+.star-line-gold {
+  background: #ffd23f;
+}
+
+/* A mark is centred on its point of the line. Its edge in the background colour cuts it out of the bar. */
+.star-line-mark {
+  position: absolute;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: var(--star-line);
+  height: var(--star-line);
+  font-size: var(--star-line);
+  line-height: 1;
+  translate: -50% -50%;
+  --star-edge: var(--plum);
+  --star-edge-w: 2;
+  --star-off: color-mix(in srgb, var(--cream) 42%, var(--plum));
+}
+
+.star-line-mark .crown {
+  width: 1.15em;
+  height: 1.15em;
+  overflow: visible;
+  fill: #ffd23f;
+  stroke: var(--plum);
+  stroke-width: 3;
+  stroke-linejoin: round;
+  paint-order: stroke fill;
+}
+
+.star-line-mark .crown.off {
+  fill: var(--star-off);
+}
+
+/* On the result card: clearly apart from the big stars above it. */
+.star-line.on-card {
+  margin: var(--s5) var(--s4) var(--s5);
+  --star-edge-w: 2;
+}
+
+/* The near miss: how much more the dim star needed. */
+.star-line-tag {
+  position: absolute;
+  top: 100%;
+  font-size: var(--fs-tag);
+  font-weight: 900;
+  line-height: 1.6;
+  white-space: nowrap;
+  color: #ffd23f;
+}
+
+.on-card .star-line-tag {
+  font-size: var(--fs-text);
+}
+
+.star-line-mark.at-end .star-line-tag {
+  right: 0;
+}
+
+.on-card .star-line-mark {
+  --star-edge: var(--plum-light);
+  --star-off: color-mix(in srgb, var(--cream) 42%, var(--plum-light));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .in-hud :is(.star-line-fill, .star-line-gold) {
+    transition: width 200ms;
+  }
+
+  .star-line-mark.gained svg {
+    animation: mark-gained 460ms cubic-bezier(0.3, 1.6, 0.6, 1);
+  }
+
+  .star-line-mark.lost svg {
+    animation: mark-lost 520ms ease-out;
+  }
+
+  /* A near miss: the star that was so close beats a few times once the card has settled. */
+  .on-card.settled .star-line-mark.next svg {
+    animation: mark-wait 800ms ease-in-out 200ms 3;
+  }
+}
+
+@keyframes mark-gained {
+  35% {
+    transform: scale(1.9) rotate(-14deg);
+  }
+}
+
+@keyframes mark-lost {
+  25% {
+    transform: scale(1.45) rotate(12deg);
+    --c: var(--coral);
+  }
+  60% {
+    transform: scale(0.75);
+  }
+}
+
+@keyframes mark-wait {
+  50% {
+    transform: scale(1.4);
+  }
+}

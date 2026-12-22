@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>J-SQUISH: squishy fruit merge game with 60 levels | Play free</title>
+    <meta
+      name="description"
+      content="Free squishy fruit merge game. Drop or throw fruit, merge two of a kind and follow a trail of 60 levels. No ads, works on your phone and offline."
+    />
+    <meta name="author" content="Jens Madsen" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#241626" />
+    <link rel="canonical" href="{{url}}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="J-SQUISH" />
+    <meta property="og:title" content="J-SQUISH: squishy fruit merge game" />
+    <meta
+      property="og:description"
+      content="Merge squishy fruit along a trail of 60 levels. Free, no ads, works offline."
+    />
+    <meta property="og:url" content="{{url}}" />
+    <meta property="og:image" content="{{url}}assets/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="J-SQUISH, a squishy fruit merge game: fruit with faces next to a phone showing a level."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="J-SQUISH: squishy fruit merge game" />
+    <meta
+      name="twitter:description"
+      content="Merge squishy fruit along a trail of 60 levels. Free, no ads, works offline."
+    />
+    <meta name="twitter:image" content="{{url}}assets/og.jpg" />
+    <link rel="icon" type="image/svg+xml" href="./play/icons/icon.svg" />
+    <link rel="apple-touch-icon" href="./play/icons/apple-touch-icon.png" />
+    <link rel="alternate" type="text/plain" href="./llms.txt" title="llms.txt" />
+    <link
+      rel="preload"
+      href="./assets/fonts/fredoka-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": ["VideoGame", "WebApplication"],
+            "name": "J-SQUISH",
+            "description": "A free squishy fruit merge game. Two fruits of a kind merge into a bigger one, up to the watermelon, across a trail of 60 levels and an endless mode.",
+            "url": "{{url}}",
+            "image": "{{url}}assets/og.jpg",
+            "screenshot": "{{url}}assets/shots/play.webp",
+            "playMode": "SinglePlayer",
+            "gamePlatform": "Web browser",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "Any (web browser)",
+            "genre": ["Puzzle", "Casual"],
+            "inLanguage": "en",
+            "isAccessibleForFree": true,
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "author": { "@id": "{{url}}#jens" },
+            "creator": { "@id": "{{url}}#jens" }
+          },
+          {
+            "@type": "Person",
+            "@id": "{{url}}#jens",
+            "name": "Jens Madsen",
+            "url": "https://smvueno.github.io/"
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is J-SQUISH free?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. There are no ads and there is nothing to buy."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I play offline?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Open the game once with internet and it keeps working without it."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I put it on my home screen?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "On iPhone or iPad, open the game in Safari, tap Share, then Add to Home Screen. On Android or a computer, choose Install in the browser menu."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need an account?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Your progress is saved on your device. The game sends anonymous play statistics only, with no personal data."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <style>
+      @font-face {
+        font-family: Fredoka;
+        font-weight: 300 700;
+        font-display: swap;
+        src: url(./assets/fonts/fredoka-latin.woff2) format('woff2');
+      }
+      :root {
+        --plum: #241626;
+        --meadow: #1d2c22;
+        --jar: #2e4535;
+        --beach: #2e2418;
+        --sand: #4b3b26;
+        --cream: #f7e8d2;
+        --peach: #ffab85;
+        --coral: #ff5a5f;
+        --ink: #2a1a20;
+        --gold: #ffd24d;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        overflow-x: hidden;
+        background: var(--plum);
+        color: var(--cream);
+        font:
+          400 18px/1.55 Fredoka,
+          ui-rounded,
+          system-ui,
+          sans-serif;
+      }
+      img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+      }
+      a {
+        color: inherit;
+      }
+      :focus-visible {
+        outline: 3px solid var(--gold);
+        outline-offset: 4px;
+      }
+      .skip {
+        position: absolute;
+        left: -999px;
+        padding: 8px 12px;
+        background: var(--cream);
+        color: var(--ink);
+      }
+      .skip:focus {
+        left: 8px;
+        top: 8px;
+        z-index: 2;
+      }
+      .wrap {
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 0 22px;
+      }
+      h1 {
+        font-size: clamp(3.4rem, 15vw, 6.6rem);
+        font-weight: 700;
+        line-height: 1;
+        white-space: nowrap;
+        color: #fff0d6;
+        -webkit-text-stroke: 0.15em var(--coral);
+        paint-order: stroke fill;
+        rotate: -3deg;
+      }
+      h2 {
+        font-size: clamp(1.9rem, 5vw, 2.7rem);
+        font-weight: 700;
+        line-height: 1.12;
+        max-width: 18ch;
+      }
+      h3 {
+        font-size: 1.25rem;
+        line-height: 1.25;
+      }
+      p {
+        max-width: 46ch;
+      }
+      h2 + p {
+        margin-top: 14px;
+      }
+
+      /* Hero */
+      .hero {
+        display: grid;
+        grid-template-columns: 1.15fr 0.85fr;
+        align-items: center;
+        gap: 40px;
+        padding-top: 56px;
+        padding-bottom: 40px;
+      }
+      .tagline {
+        margin-top: 20px;
+        font-size: clamp(1.5rem, 4vw, 1.9rem);
+        font-weight: 700;
+        color: var(--peach);
+      }
+      .lead {
+        max-width: 32ch;
+        margin-top: 8px;
+        font-size: 1.15rem;
+      }
+      .play {
+        display: inline-block;
+        margin-top: 24px;
+        padding: 16px 64px;
+        border: 3px solid var(--cream);
+        border-radius: 999px;
+        background: var(--peach);
+        box-shadow: 0 7px 0 #a8563a;
+        color: var(--ink);
+        font-size: 1.8rem;
+        font-weight: 700;
+        line-height: 1.1;
+        text-decoration: none;
+        transition:
+          translate 0.1s,
+          box-shadow 0.1s;
+      }
+      .play:hover {
+        translate: 0 -2px;
+        box-shadow: 0 9px 0 #a8563a;
+      }
+      .play:active {
+        translate: 0 5px;
+        box-shadow: 0 2px 0 #a8563a;
+      }
+      .small {
+        margin-top: 18px;
+        font-size: 1rem;
+        opacity: 0.85;
+      }
+      .stage {
+        position: relative;
+        justify-self: center;
+        width: min(100%, 300px);
+      }
+      .phone {
+        border: 6px solid var(--cream);
+        border-radius: 34px;
+        background: var(--meadow);
+        overflow: hidden;
+        box-shadow: 0 14px 0 rgb(0 0 0 / 0.35);
+      }
+      .stage video {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 9 / 16;
+      }
+      .vbtn {
+        position: absolute;
+        top: -16px;
+        right: -18px;
+        display: grid;
+        place-items: center;
+        width: 44px;
+        height: 44px;
+        border: 2px solid var(--cream);
+        border-radius: 50%;
+        background: var(--ink);
+        color: var(--cream);
+        cursor: pointer;
+      }
+      .vbtn[hidden] {
+        display: none;
+      }
+      .vbtn::before {
+        content: '';
+        width: 12px;
+        height: 14px;
+        border-inline: 4px solid;
+      }
+      .vbtn[aria-label='Play video']::before {
+        width: 0;
+        height: 0;
+        margin-left: 3px;
+        border: 7px solid transparent;
+        border-left: 12px solid var(--cream);
+        border-right: 0;
+      }
+      .mascot {
+        position: absolute;
+        left: -96px;
+        bottom: -44px;
+        width: 160px;
+        transform-origin: 50% 100%;
+        animation: squish 1.1s cubic-bezier(0.3, 0.7, 0.4, 1) 0.3s both;
+      }
+      .mascot:hover {
+        animation-name: squish-again;
+        animation-delay: 0s;
+      }
+      @keyframes squish {
+        0% {
+          opacity: 0;
+          transform: translateY(-90px);
+        }
+        45% {
+          opacity: 1;
+          transform: scale(1.18, 0.8);
+        }
+        70% {
+          transform: scale(0.93, 1.08);
+        }
+        100% {
+          transform: none;
+        }
+      }
+      @keyframes squish-again {
+        30% {
+          transform: scale(1.14, 0.84);
+        }
+        65% {
+          transform: scale(0.94, 1.06);
+        }
+      }
+
+      /* Bands: the page walks through the game's two worlds. */
+      .band {
+        position: relative;
+        margin-top: 56px;
+        padding: 56px 0 40px;
+      }
+      .band::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 100%;
+        height: 28px;
+        background: inherit;
+        mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 28' preserveAspectRatio='none'%3E%3Cpath d='M0 28V16C30 0 60 0 75 10S105 24 120 16V28Z'/%3E%3C/svg%3E")
+          bottom / 240px 28px repeat-x;
+      }
+      .meadow {
+        background: var(--meadow);
+      }
+      .beach {
+        background: var(--beach);
+      }
+      .beach,
+      .night {
+        margin-top: 28px;
+      }
+      .night {
+        background: var(--plum);
+      }
+      .split {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 40px;
+      }
+      .shots {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+      }
+      .shots .phone {
+        width: min(48%, 230px);
+        border-width: 4px;
+        border-radius: 24px;
+      }
+      .shots .phone:nth-child(2) {
+        translate: 0 28px;
+      }
+      .one .phone {
+        width: min(72%, 260px);
+      }
+      .points {
+        margin-top: 20px;
+        padding: 0;
+        list-style: none;
+      }
+      .points li {
+        margin-top: 16px;
+        max-width: 46ch;
+      }
+      .points b {
+        display: block;
+        color: var(--gold);
+        font-size: 1.15rem;
+      }
+
+      /* The fruit, smallest to biggest, drawn at their size in the jar. */
+      .ladder {
+        --unit: 46px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-end;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 34px;
+        padding: 18px 16px 16px;
+        border: 4px solid var(--cream);
+        border-top: 0;
+        border-radius: 0 0 34px 34px;
+        background: var(--jar);
+        list-style: none;
+      }
+      .ladder img {
+        width: calc(var(--size) * var(--unit));
+        min-width: 30px;
+      }
+      .vegs {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px 28px;
+        margin-top: 28px;
+        padding: 0;
+        list-style: none;
+      }
+      .vegs li {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+      .vegs img {
+        width: 76px;
+        flex: none;
+      }
+      .vegs p {
+        line-height: 1.35;
+      }
+      /* The fruit in full colour and as red-green colour-blind players see them. */
+      .sight {
+        margin-top: 16px;
+        padding: 12px;
+        border: 2px solid rgb(247 232 210 / 0.5);
+        border-radius: 18px;
+      }
+      h2 + p + .sight {
+        margin-top: 24px;
+      }
+      .sight figcaption {
+        font-size: 1rem;
+        font-weight: 600;
+        text-align: center;
+      }
+      .sight ul {
+        --per-row: 11;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 4px;
+        margin-top: 4px;
+        padding: 0;
+        list-style: none;
+      }
+      .sight li {
+        width: calc((100% - (var(--per-row) - 1) * 4px) / var(--per-row));
+      }
+      .blocks {
+        display: flex;
+        gap: 12px;
+        margin-top: 22px;
+      }
+      .blocks img {
+        width: 116px;
+      }
+
+      /* Questions and footer */
+      details {
+        max-width: 640px;
+        margin-top: 12px;
+        border: 2px solid rgb(247 232 210 / 0.5);
+        border-radius: 18px;
+      }
+      summary {
+        padding: 14px 20px;
+        cursor: pointer;
+        font-weight: 600;
+      }
+      details p {
+        padding: 0 20px 16px;
+      }
+      h2 + details {
+        margin-top: 24px;
+      }
+      .mom {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+      }
+      .mom img {
+        width: 120px;
+        flex: none;
+      }
+      .end {
+        padding-top: 72px;
+        padding-bottom: 40px;
+        text-align: center;
+      }
+      .end h2 {
+        margin: 0 auto;
+      }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 4px 22px;
+        margin-top: 40px;
+      }
+      .links a {
+        padding: 10px 2px;
+      }
+
+      @media (max-width: 800px) {
+        .hero,
+        .split {
+          grid-template-columns: 1fr;
+        }
+        .hero {
+          padding-top: 30px;
+          text-align: center;
+          gap: 30px;
+        }
+        .hero p {
+          margin-left: auto;
+          margin-right: auto;
+        }
+        .stage {
+          width: min(70%, 270px);
+        }
+        .mascot {
+          width: 120px;
+          left: -48px;
+          bottom: -40px;
+        }
+        .vegs {
+          grid-template-columns: 1fr 1fr;
+        }
+        .ladder {
+          --unit: 32px;
+        }
+        .sight ul {
+          --per-row: 6;
+        }
+        .split .shots {
+          margin-bottom: 28px;
+        }
+      }
+      @media (max-width: 520px) {
+        .vegs {
+          grid-template-columns: 1fr;
+        }
+        .play {
+          width: 100%;
+          max-width: 320px;
+          padding-left: 20px;
+          padding-right: 20px;
+        }
+        .mom {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+      }
+      @media (max-width: 360px) {
+        h1 {
+          font-size: 3.1rem;
+        }
+        .ladder {
+          --unit: 27px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        .mascot,
+        .mascot:hover {
+          animation: none;
+        }
+        .play {
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap hero">
+      <div>
+        <h1>J-SQUISH</h1>
+        <p class="tagline">Squish. Merge. Repeat.</p>
+        <p class="lead">
+          A fruit merge game where every fruit is soft, has a face and has a mood about it.
+        </p>
+        <a class="play" href="./play/">Play</a>
+        <p class="small">Free, with no ads. Plays in your browser, also offline.</p>
+      </div>
+      <div class="stage">
+        <div class="phone">
+          <video
+            poster="./assets/video/gameplay-poster.webp"
+            width="540"
+            height="960"
+            muted
+            loop
+            playsinline
+            preload="none"
+            aria-label="Gameplay: fruit merge in combos, crates break, a radish bomb goes off and a level is won with three stars."
+          >
+            <source src="./assets/video/gameplay.webm" type="video/webm" />
+            <source src="./assets/video/gameplay.mp4" type="video/mp4" />
+          </video>
+          <button class="vbtn" type="button" hidden></button>
+        </div>
+        <img
+          class="mascot"
+          src="./assets/art/watermelon-happy.svg"
+          width="224"
+          height="228"
+          alt=""
+        />
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="band meadow" aria-labelledby="how">
+        <div class="wrap">
+          <h2 id="how">Two of a kind make a bigger one</h2>
+          <p>
+            Drag to aim and let go to drop. Flick to throw. When two of the same fruit touch, they
+            squish into the next one, all the way up to the watermelon. Keep the pile below the
+            line.
+          </p>
+          <ol class="ladder" aria-label="The fruit, from smallest to biggest">
+            {{ladder}}
+          </ol>
+        </div>
+      </section>
+
+      <section class="band night" aria-labelledby="trail">
+        <div class="wrap split">
+          <div>
+            <h2 id="trail">A trail with 60 levels</h2>
+            <p>
+              Walk from Sunny Meadow to the beach, one level at a time. More worlds are coming soon.
+            </p>
+            <ul class="points">
+              <li>
+                <b>A goal in every level</b>Make a certain fruit, reach a score, clear the jar, last
+                a number of drops or break blocks.
+              </li>
+              <li><b>Up to three stars</b>Come back to a level and do it better.</li>
+              <li>
+                <b>Bonus at the end</b>When you win, the fruit left over pops for points. The score
+                bonus climbs as you go through a world.
+              </li>
+              <li><b>Endless mode</b>No goal, just merge until the jar is full.</li>
+            </ul>
+          </div>
+          <div class="shots">
+            <div class="phone">
+              <img
+                src="./assets/shots/trail.webp"
+                width="585"
+                height="1266"
+                loading="lazy"
+                alt="The level trail winding through Sunny Meadow, with stars under cleared levels."
+              />
+            </div>
+            <div class="phone">
+              <img
+                src="./assets/shots/win.webp"
+                width="585"
+                height="1266"
+                loading="lazy"
+                alt="The Level complete screen with three stars."
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band beach" aria-labelledby="trapped">
+        <div class="wrap split">
+          <div>
+            <h2 id="trapped">Some fruit is stuck. Smash it out.</h2>
+            <p>
+              The meadow has crates and the beach has sandcastles, with fruit inside. Flick another
+              fruit down hard, or merge right beside them.
+            </p>
+            <div class="blocks">
+              <img
+                src="./assets/art/crate.svg"
+                width="224"
+                height="228"
+                loading="lazy"
+                alt="A grape in a crate"
+              />
+              <img
+                src="./assets/art/sand.svg"
+                width="224"
+                height="228"
+                loading="lazy"
+                alt="A lemon in a sandcastle"
+              />
+            </div>
+          </div>
+          <div class="shots one">
+            <div class="phone">
+              <img
+                src="./assets/shots/beach.webp"
+                width="585"
+                height="1266"
+                loading="lazy"
+                alt="A beach level with fruit trapped in sand at the bottom of the jar."
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band night" aria-labelledby="veg">
+        <div class="wrap">
+          <h2 id="veg">Six vegetables help out</h2>
+          <p>A new one arrives every few merges. You can hold three, then tap one to use it.</p>
+          <ul class="vegs">
+            {{veg}}
+          </ul>
+        </div>
+      </section>
+
+      <section class="band beach" aria-labelledby="colour-blind">
+        <div class="wrap">
+          <h2 id="colour-blind">Colour-blind friendly</h2>
+          <p>Every fruit has its own shape and colour.</p>
+          <figure class="sight">
+            <figcaption>Full colour</figcaption>
+            <ul>
+              {{fullRow}}
+            </ul>
+          </figure>
+          <figure class="sight">
+            <figcaption>Red-green colour-blind</figcaption>
+            <ul>
+              {{deutanRow}}
+            </ul>
+          </figure>
+        </div>
+      </section>
+
+      <section class="band meadow" aria-labelledby="mom">
+        <div class="wrap mom">
+          <img src="./assets/art/peach.svg" width="224" height="228" loading="lazy" alt="" />
+          <div>
+            <h2 id="mom">Made for my mom</h2>
+            <p>
+              My mom, Sanna, thought my first fruit game had no goal. So I made her this one. I'm
+              Jens Madsen, and I hope you like it too.
+            </p>
+            <p class="small">The first game is <a href="{{fruitsUrl}}">J-FRUITS</a>.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="band night" aria-labelledby="faq">
+        <div class="wrap">
+          <h2 id="faq">Questions</h2>
+          <details>
+            <summary>Is J-SQUISH free?</summary>
+            <p>Yes. There are no ads and there is nothing to buy.</p>
+          </details>
+          <details>
+            <summary>Can I play offline?</summary>
+            <p>Yes. Open the game once with internet and it keeps working without it.</p>
+          </details>
+          <details>
+            <summary>How do I put it on my home screen?</summary>
+            <p>
+              On iPhone or iPad, open the game in Safari, tap Share, then Add to Home Screen. On
+              Android or a computer, choose Install in the browser menu.
+            </p>
+          </details>
+          <details>
+            <summary>Do I need an account?</summary>
+            <p>
+              No. Your progress is saved on your device. The game sends anonymous play statistics
+              only, with no personal data.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="wrap end">
+      <h2>Ready to squish?</h2>
+      <a class="play" href="./play/">Play</a>
+      <nav class="links" aria-label="More from Jens">
+        <a href="https://smvueno.github.io/">Everything Jens makes</a>
+        <a href="{{fruitsUrl}}">J-FRUITS</a>
+        <a href="{{supportUrl}}">Support the game</a>
+      </nav>
+      <p class="small" style="margin-left: auto; margin-right: auto">A game by Jens Madsen</p>
+    </footer>
+    <script>
+      // The hero video plays only while on screen. With reduced motion the poster stays until asked.
+      (function () {
+        var v = document.querySelector('.stage video'),
+          btn = document.querySelector('.vbtn'),
+          paused = matchMedia('(prefers-reduced-motion: reduce)').matches,
+          seen = true;
+        function sync() {
+          btn.setAttribute('aria-label', paused ? 'Play video' : 'Pause video');
+          if (seen && !paused) v.play().catch(function () {});
+          else v.pause();
+        }
+        btn.hidden = false;
+        btn.onclick = function () {
+          paused = !paused;
+          sync();
+        };
+        if ('IntersectionObserver' in window)
+          new IntersectionObserver(function (entries) {
+            seen = entries[entries.length - 1].isIntersecting;
+            sync();
+          }).observe(v);
+        else sync();
+      })();
+    </script>
+  </body>
+</html>

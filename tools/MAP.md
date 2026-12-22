@@ -1,0 +1,22 @@
+Build and check scripts.
+
+- art/gen_cast.py: writes data/art/cast.json from the approved fruit cast (python3 tools/art/gen_cast.py)
+- art/gen_veg.py: writes data/art/veg.json from the approved power-up vegetables, reusing gen_cast.py's primitives (python3 tools/art/gen_veg.py, then npx prettier --write data/art/veg.json)
+- art/gen_blocks.py: writes data/art/blocks.json, the crate and sand blocks (then npx prettier --write data/art/blocks.json)
+- build-site.mjs: builds dist-site/, landing page at the root and the game under play/ (npm run build:site)
+- doc-filter.mjs: private repo only, not in the public copy: which lines the export drops from documents (test: tests/publish/)
+- limits.mjs: size limit shared by the publish check, site-video.mjs and src/app/site.test.ts
+- site-art.mjs: the game's fruit, vegetable and block art as SVG files for the landing page, plus each fruit as a red-green colour-blind player sees it (colour-vision.mjs)
+- site-video.mjs: records the landing page's gameplay video (site/assets/video: webm, mp4, poster) from the real game with a faked clock (npm run site:video, needs ffmpeg; commit the result); site-video-story.mjs says what each shot plays
+- site-shots.mjs: screenshots of the game and the link preview image for the landing page (node tools/site-shots.mjs, commit the result)
+- publish.mjs: private repo only, not in the public copy: exports the tracked files and checks them for anything private (npm run publish:check / publish:prepare)
+- build-single.mjs: builds dist-single/index.html, one file with everything inlined (npm run build:single)
+- smoke.mjs: plays the single-file build in headless Chrome and checks it (npm run smoke)
+- smoke-daily.mjs: its daily challenge run (card, a real run to the result screen, retry picture, home)
+- no-stats.mjs: blockStats, called by smoke.mjs, sizes.mjs, site-shots.mjs and site-video.mjs before they open the game, so no run adds rows to the real statistics
+- audio-check.mjs: renders every sound offline in headless Chrome and measures peak, loudness, length and highs (npm run audio:check)
+- verify-pool.mjs: the bot on two worker threads, shared by the two verify scripts
+- daily-verify.mjs: plays the daily pool, rerolls failures and day-after-day repeats, writes data/levels/daily.json (npm run daily:verify)
+- levels-verify.mjs: plays levels 1 to 30 with the bot in two workers, rerolls failures, writes data/levels/levels.json (npm run levels:verify)
+- endless-stats.mjs: the bot plays seeded endless games and prints watermelon and board clear rates, scores and length (npm run endless:stats)
+- sizes.mjs: plays the test build at nine window sizes (phones, tablet, desktop, landscape phone), screenshots every screen, checks nothing leaves the window, the stage is centred and a drag to the jar edge drops at the edge

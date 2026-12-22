@@ -1,0 +1,41 @@
+Composition root: the only place that knows every module. Runs the home screen, levels and endless mode.
+
+- fit.ts: window fit: the stage is at most 480 px wide and centred, the whole UI is zoomed out (CSS zoom on the root) below a 360x640 design box, sets --stage-w/--stage-h/--vw/--vh in page pixels, and a phone on its side (landscape, under 500 px high) shows a turn hint (fit.test.ts)
+- main.ts: entry point, shows a start error in the loading cover
+- game.ts: builds everything, the frame loop (fixed steps, interpolation, pause), the stage the level screens drive; refits the jar when the top bar or tray changes size; the Next capsule's picture
+- tune.ts: panel values to the game (also the level finish's timing); setLocked fixes the physics and power-up sliders to canonical in levels; powerSettings gives the power-up numbers read at each use (tune.test.ts)
+- play.ts: Play, what the loop needs from endless mode or a level run (endlessPlay, levelPlay), with its power-ups (PowerHost)
+- level-state.ts: the flow's one state object, leaving a level (quit statistics), the world's tint
+- level-nav.ts: home, trail and the trip after a level; level-open.ts: a level, the daily or endless on screen, restart; level-results.ts: the result screens' buttons and the finale; level-frame.ts: the per-frame level work
+- levels.ts: puts those parts together with pause and power-ups; the flow (home, trail, card, playing, pause, results) goes every move through the one wipe; Next level: wipe to the trail, the trip (stars land, the walker hops on), then straight into play with the level's name as a sticker, the card only when the next level brings a new rule; Trail after a win plays the same trip and stays; saves progress; the test hook's level part
+- daily-flow.ts: the daily challenge on the level screens: its card, today's level and the streak saved on a win (daily-flow.test.ts); the rest is the level flow, which leaves trail progress alone for a daily
+- levels-types.ts: Stage (what the level screens need from the game loop), LevelsDeps, LevelDebug, Current (the level on screen)
+- level-end.ts: the end of a level: reading for stars, the decision, saved result and stats, the finish show with its card
+- level-menus.ts: home, trail and level card with their moves through the wipe; level-next.ts: Next level (trip on the trail, then play); level-current.ts: a freshly opened level; level-debug.ts: the test hook's level part
+- power-flow.ts: power-ups on screen in levels and endless: the tray of three slots with its progress ring, a new power-up arriving by itself (pops out at the merge, flies into its slot or bonks the full bar; the game never waits for it), selecting one (the game waits, a preview shows what it will hit; its label shows next to the tray; a long press on a slot shows the label alone), firing it at a tap in the jar (all five alike) with its effect and feel recipe, cancelling (also when the run ends, a result or the pause menu opens: the power-up stays in its slot), the one-time hints on the tray line (first landing, first full bar) (power-flow.test.ts)
+- jar-taps.ts: while a power-up is armed, taps on the jar go to it and the finger shows the preview
+- pause-menus.ts: the level and endless pause menus
+- finish.ts: the end-of-level show as timed cues, one thing at a time (win: stop beat, the unused drops paid one by one, leftover fruits popping smallest first and faster and faster with a wait before the last, the bonus total over the empty jar, card, count (score and line), each star, done; about 6 to 7 s, at most about 9; lose: stop, card; reduced motion: the settled card at once), skip gives every cue left marked fast; timing from effects.json `finish` (finish.test.ts)
+- finish-flow.ts: plays those cues: feel recipes, the pops (drawn only, the sim is untouched and already final) with each drop's (popping up across the jar while the chip counts down) and each fruit group's bonus number flying to the score (the HUD counter and bar take the points as they land; the card then shows the final score), the bonus total, the confetti with the card, the card's count and stars; a clear layer takes the skip tap until the card is up, then a tap on the card settles it. For the first `skipLock` seconds taps do nothing, and the layer also keeps them off the card
+- arming.ts: what a tap on a slot does (select, cancel), the target a tap gives, where an effect is and how big, inside-the-jar check and clamp (arming.test.ts)
+- progress-store.ts: level progress loaded from storage, saved after each result (progress-store.test.ts)
+- world-greet.ts: puts the new-world moment (screens world-entry) before a later world's first level, once: after Next level, after Trail, or on tapping its node (world-greet.test.ts)
+- hand.ts: the player's hand: open while a throw can be taken, closed for the rest of the run the moment it cannot (decided, last drop spent): the aim guide goes at once, the held fruit shrinks away (hand.test.ts)
+- aim.ts: held fruit spot, pile for the launch rules, aim guide
+- endless-end.ts: the end of an endless run: final score (score plus the leftover fruits' bonus at the board clears' multiplier, goals `endlessResult`) saved, the same finish show as a level, then the game-over dialog; endless-card.ts: that dialog's score count and new-best moment (endless-card.test.ts)
+- finish-show.ts: the finish show wired to the game's stage, shared by levels and endless
+- sound.ts: sound button and starting sound on the first gesture (the button keeps the top-right corner on home, trail and play: hud.css, trail bar leaves room)
+- clock.ts: fixed 60 Hz stepping from frame times, capped so a long pause is not replayed
+- input.ts: drag to aim, flick and release to throw, vertical drag moves the held fruit (plain release drops), mouse hover, arrow keys and space
+- flick.ts: finger samples to a launch velocity (recent window, gain, below-minimum is a drop)
+- follow.ts: 2D damped spring the held fruit uses to trail the finger (J-FRUITS feel), kept inside the launch area
+- events.ts: sends sim events to feel (merge, hard landing, game over, removed fruit, a block cracking or breaking, its points) with position, tier, points and name
+- effects.ts: makes the feel for a run, wired to vibration (platform) and sound
+- teach.ts: one-time hints (how to throw and merge in level 1 and the first endless game, a harder throw), stored as seen; teach.test.ts
+- debug.ts: window.__jsquish (place fruit, fruits on the page, effect stats, jar on the page, give a vegetable, level.play(n), level.win(score), level.reads({score, dropsLeft, secondsLeft}) to put a run at a point of the line) in dev and test builds only
+- clock.test.ts, events.test.ts (also: feel never changes the sim), flick.test.ts (flick and follower)
+- resume.ts: after an update reload, on to where the player was going
+- update.ts: the update decision (never during a game, its finish or its result; between games, or on the button that leaves a result, then resume there), the service worker registration (checks at launch and when the game returns to the foreground, never on a timer; a first-ever install is not an update), the offline-ready status for settings, the "Game updated" flag, the eased progress of the top update bar (about 2.8 s at least, never ahead of the worker's file count, never back) and the once-per-version notice (update.test.ts)
+- precache.test.ts: the build check of the worker's file list (a missing, extra or stale file fails it)
+- share.ts: Web Share from a tap, else copy the link, quiet when refused (share.test.ts)
+- feedback-wire.ts: the feedback card with its own offline queue

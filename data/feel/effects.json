@@ -1,0 +1,1574 @@
+{
+  "maxParticles": 320,
+  "budget": {
+    "frameMs": 20,
+    "minQuality": 0.35,
+    "dropPerSecond": 0.8,
+    "risePerSecond": 0.15
+  },
+  "reducedMotion": {
+    "particles": 0.5,
+    "flash": 0.3,
+    "shake": 0,
+    "slowmo": 0,
+    "zoom": 0,
+    "haptic": 1,
+    "text": 1
+  },
+  "combo": {
+    "show": 2,
+    "endSeconds": 1.1,
+    "perStep": 0.15,
+    "maxBoost": 1.9
+  },
+  "danger": {
+    "alpha": 0.2,
+    "pulseHz": 0.7,
+    "pulseDepth": 0.35,
+    "fadeSeconds": 0.5
+  },
+  "haptics": {
+    "tick": [6],
+    "soft": [12],
+    "medium": [22],
+    "strong": [30, 40, 45],
+    "watermelon": [40, 60, 40, 60, 90],
+    "combo": [14, 50, 22],
+    "newBest": [20, 50, 20, 50, 60],
+    "boom": [80, 30, 60, 40, 150],
+    "star": [16],
+    "tap": [5]
+  },
+  "rules": [
+    { "event": "boardClear", "recipe": "boardClear" },
+    { "event": "boardMult", "recipe": "boardMult" },
+    { "event": "firstTop", "recipe": "firstTop" },
+    {
+      "event": "land",
+      "minStrength": 9,
+      "recipe": "landHard"
+    },
+    {
+      "event": "merge",
+      "minTier": 10,
+      "recipe": "mergeWatermelon"
+    },
+    {
+      "event": "merge",
+      "minTier": 8,
+      "recipe": "mergeTop"
+    },
+    {
+      "event": "merge",
+      "minTier": 5,
+      "recipe": "mergeMid"
+    },
+    {
+      "event": "merge",
+      "recipe": "mergeSmall"
+    },
+    {
+      "event": "comboEnd",
+      "minCombo": 3,
+      "recipe": "comboEnd"
+    },
+    {
+      "event": "gameOver",
+      "recipe": "gameOver"
+    },
+    {
+      "event": "newBest",
+      "recipe": "newBest"
+    },
+    {
+      "event": "pop",
+      "recipe": "pop"
+    },
+    {
+      "event": "radish",
+      "recipe": "radish"
+    },
+    {
+      "event": "cabbage",
+      "recipe": "cabbage"
+    },
+    {
+      "event": "pea",
+      "recipe": "pea"
+    },
+    {
+      "event": "tomato",
+      "recipe": "tomato"
+    },
+    {
+      "event": "potato",
+      "recipe": "potato"
+    },
+    {
+      "event": "onion",
+      "recipe": "onion"
+    },
+    {
+      "event": "powerArrive",
+      "recipe": "powerArrive"
+    },
+    {
+      "event": "powerLand",
+      "recipe": "powerLand"
+    },
+    {
+      "event": "powerBonk",
+      "recipe": "powerBonk"
+    },
+    {
+      "event": "win",
+      "recipe": "winStop"
+    },
+    {
+      "event": "confetti",
+      "recipe": "winConfetti"
+    },
+    {
+      "event": "winPop",
+      "minTier": 7,
+      "recipe": "winPopBig"
+    },
+    {
+      "event": "winPop",
+      "minTier": 4,
+      "recipe": "winPopMid"
+    },
+    {
+      "event": "winPop",
+      "recipe": "winPop"
+    },
+    { "event": "dropPay", "recipe": "dropPay" },
+    {
+      "event": "winStar",
+      "recipe": "winStar"
+    },
+    {
+      "event": "lose",
+      "recipe": "loseStop"
+    },
+    {
+      "event": "levelStart",
+      "recipe": "levelStart"
+    },
+    {
+      "event": "blockPoints",
+      "recipe": "blockPoints"
+    },
+    {
+      "event": "goalStep",
+      "recipe": "goalStep"
+    },
+    {
+      "event": "starGain",
+      "recipe": "starGain"
+    },
+    {
+      "event": "worldEnter",
+      "recipe": "worldEnter"
+    },
+    {
+      "event": "crateThud",
+      "recipe": "crateThud"
+    },
+    {
+      "event": "crateCrack",
+      "recipe": "crateCrack"
+    },
+    {
+      "event": "crateBreak",
+      "recipe": "crateBreak"
+    },
+    {
+      "event": "sandThud",
+      "recipe": "sandThud"
+    },
+    {
+      "event": "sandCrack",
+      "recipe": "sandCrack"
+    },
+    {
+      "event": "sandBreak",
+      "recipe": "sandBreak"
+    }
+  ],
+  "recipes": {
+    "firstTop": [
+      { "type": "flash", "alpha": 0.35, "life": 0.25, "color": "#ffe08a" },
+      { "type": "slowmo", "scale": 0.5, "hold": 0.12, "ease": 0.3 },
+      { "type": "shake", "amount": 0.14 },
+      {
+        "type": "ring",
+        "from": 0.6,
+        "to": 2.8,
+        "life": 0.55,
+        "width": 0.18,
+        "alpha": 1,
+        "color": "#ffd23f"
+      },
+      {
+        "type": "ring",
+        "at": 0.25,
+        "from": 0.6,
+        "to": 2.8,
+        "life": 0.55,
+        "width": 0.1,
+        "alpha": 0.8,
+        "color": "white"
+      },
+      {
+        "type": "burst",
+        "count": 50,
+        "speed": 7,
+        "life": 1.1,
+        "size": 0.12,
+        "gravity": 8,
+        "color": "#ffd23f"
+      },
+      { "type": "text", "text": "{name}", "size": 0.95, "rise": 0.5, "life": 1.6, "y": 2.4 },
+      {
+        "type": "text",
+        "at": 0.15,
+        "text": "+{points}",
+        "size": 0.6,
+        "rise": 0.6,
+        "life": 1.4,
+        "y": 1.2
+      },
+      { "type": "haptic", "pattern": "watermelon" },
+      { "type": "sound", "sound": "reward", "level": 0.7, "notes": [0, 7] }
+    ],
+    "boardClear": [
+      {
+        "type": "flash",
+        "alpha": 0.6,
+        "life": 0.35,
+        "color": "#fff6ea"
+      },
+      {
+        "type": "slowmo",
+        "scale": 0.4,
+        "hold": 0.15,
+        "ease": 0.3
+      },
+      {
+        "type": "zoom",
+        "amount": 0.06,
+        "life": 0.8
+      },
+      {
+        "type": "shake",
+        "amount": 0.22
+      },
+      {
+        "type": "ring",
+        "from": 0.4,
+        "to": 3.6,
+        "life": 0.6,
+        "width": 0.24,
+        "alpha": 1
+      },
+      {
+        "type": "ring",
+        "at": 0.2,
+        "from": 0.4,
+        "to": 4.6,
+        "life": 0.7,
+        "width": 0.12,
+        "alpha": 0.8,
+        "color": "white"
+      },
+      {
+        "type": "burst",
+        "count": 80,
+        "speed": 9,
+        "life": 1.2,
+        "size": 0.13,
+        "gravity": 9,
+        "color": "rainbow"
+      },
+      {
+        "type": "text",
+        "text": "{name}",
+        "size": 0.8,
+        "rise": 0.5,
+        "life": 1.4,
+        "y": 1.2
+      },
+      {
+        "type": "haptic",
+        "pattern": "boom"
+      },
+      {
+        "type": "sound",
+        "sound": "reward",
+        "level": 0.9,
+        "notes": [0, 4, 7]
+      }
+    ],
+    "boardMult": [
+      {
+        "type": "flash",
+        "alpha": 0.3,
+        "life": 0.25,
+        "color": "#fff6ea"
+      },
+      {
+        "type": "text",
+        "text": "{name}",
+        "size": 1.5,
+        "rise": 0.4,
+        "life": 1.3,
+        "y": 0.4
+      },
+      {
+        "type": "text",
+        "at": 0.1,
+        "text": "+{points}",
+        "size": 0.62,
+        "rise": 0.6,
+        "life": 1.3,
+        "y": -1.2
+      },
+      {
+        "type": "ring",
+        "from": 0.3,
+        "to": 2.6,
+        "life": 0.5,
+        "width": 0.16,
+        "alpha": 0.9,
+        "color": "white"
+      },
+      {
+        "type": "burst",
+        "count": 60,
+        "speed": 8,
+        "life": 1.3,
+        "size": 0.12,
+        "gravity": 10,
+        "color": "rainbow",
+        "up": true
+      },
+      {
+        "type": "haptic",
+        "pattern": "newBest"
+      },
+      {
+        "type": "sound",
+        "sound": "reward",
+        "level": 1,
+        "notes": [0, 4, 7, 12]
+      }
+    ],
+    "landHard": [
+      {
+        "type": "burst",
+        "count": 3,
+        "speed": 1.2,
+        "life": 0.3,
+        "size": 0.05,
+        "gravity": 3,
+        "color": "dust",
+        "up": true
+      }
+    ],
+    "mergeSmall": [
+      {
+        "type": "ring",
+        "from": 0.7,
+        "to": 1.6,
+        "life": 0.28,
+        "width": 0.07,
+        "alpha": 0.55
+      },
+      {
+        "type": "burst",
+        "count": 4,
+        "perTier": 1,
+        "speed": 2.6,
+        "life": 0.45,
+        "size": 0.07,
+        "gravity": 12,
+        "color": "fruit"
+      },
+      {
+        "type": "text",
+        "text": "{times}+{points}",
+        "slot": "merge",
+        "size": 0.36,
+        "rise": 0.9,
+        "life": 0.7
+      },
+      {
+        "type": "haptic",
+        "pattern": "tick"
+      }
+    ],
+    "mergeMid": [
+      {
+        "type": "ring",
+        "from": 0.7,
+        "to": 1.9,
+        "life": 0.34,
+        "width": 0.1,
+        "alpha": 0.7
+      },
+      {
+        "type": "burst",
+        "count": 8,
+        "perTier": 1,
+        "speed": 3.4,
+        "life": 0.55,
+        "size": 0.09,
+        "gravity": 13,
+        "color": "fruit"
+      },
+      {
+        "type": "zoom",
+        "amount": 0.018,
+        "life": 0.28
+      },
+      {
+        "type": "text",
+        "text": "{times}+{points}",
+        "slot": "merge",
+        "size": 0.44,
+        "rise": 1.1,
+        "life": 0.8
+      },
+      {
+        "type": "haptic",
+        "pattern": "soft"
+      }
+    ],
+    "mergeTop": [
+      {
+        "type": "flash",
+        "alpha": 0.22,
+        "life": 0.18,
+        "color": "#fff6ea"
+      },
+      {
+        "type": "ring",
+        "from": 0.6,
+        "to": 2.6,
+        "life": 0.45,
+        "width": 0.16,
+        "alpha": 0.9
+      },
+      {
+        "type": "ring",
+        "at": 0.08,
+        "from": 0.5,
+        "to": 1.8,
+        "life": 0.4,
+        "width": 0.08,
+        "alpha": 0.8,
+        "color": "white"
+      },
+      {
+        "type": "burst",
+        "count": 22,
+        "speed": 5,
+        "life": 0.7,
+        "size": 0.12,
+        "gravity": 12,
+        "color": "fruit"
+      },
+      {
+        "type": "slowmo",
+        "scale": 0.45,
+        "hold": 0.12,
+        "ease": 0.4
+      },
+      {
+        "type": "zoom",
+        "amount": 0.045,
+        "life": 0.5
+      },
+      {
+        "type": "shake",
+        "amount": 0,
+        "perTier": 0.012,
+        "perChain": 0.03
+      },
+      {
+        "type": "haptic",
+        "pattern": "strong"
+      },
+      {
+        "type": "text",
+        "text": "{name}!",
+        "slot": "name",
+        "size": 0.62,
+        "rise": 0.6,
+        "life": 1.1,
+        "y": 0.7
+      },
+      {
+        "type": "text",
+        "at": 0.2,
+        "text": "{times}+{points}",
+        "slot": "merge",
+        "size": 0.5,
+        "rise": 0.8,
+        "life": 0.9,
+        "y": -0.3
+      }
+    ],
+    "mergeWatermelon": [
+      {
+        "type": "flash",
+        "alpha": 0.5,
+        "life": 0.3,
+        "color": "#fff6ea"
+      },
+      {
+        "type": "slowmo",
+        "scale": 0.25,
+        "hold": 0.45,
+        "ease": 0.9
+      },
+      {
+        "type": "zoom",
+        "amount": 0.09,
+        "life": 1.2
+      },
+      {
+        "type": "ring",
+        "from": 0.5,
+        "to": 3.2,
+        "life": 0.6,
+        "width": 0.22,
+        "alpha": 1
+      },
+      {
+        "type": "burst",
+        "count": 36,
+        "speed": 6,
+        "life": 0.9,
+        "size": 0.14,
+        "gravity": 10,
+        "color": "fruit"
+      },
+      {
+        "type": "shake",
+        "amount": 0.2
+      },
+      {
+        "type": "haptic",
+        "pattern": "watermelon"
+      },
+      {
+        "type": "text",
+        "text": "{name}!",
+        "slot": "name",
+        "size": 0.8,
+        "rise": 0.5,
+        "life": 1.8,
+        "y": 1.0
+      },
+      {
+        "type": "ring",
+        "at": 0.3,
+        "from": 0.8,
+        "to": 3.8,
+        "life": 0.6,
+        "width": 0.14,
+        "alpha": 0.9,
+        "color": "white"
+      },
+      {
+        "type": "burst",
+        "at": 0.3,
+        "count": 30,
+        "speed": 7,
+        "life": 1.1,
+        "size": 0.11,
+        "gravity": 9,
+        "color": "rainbow"
+      },
+      {
+        "type": "ring",
+        "at": 0.65,
+        "from": 0.6,
+        "to": 2.8,
+        "life": 0.5,
+        "width": 0.12,
+        "alpha": 0.8
+      },
+      {
+        "type": "shake",
+        "at": 0.65,
+        "amount": 0.1
+      },
+      {
+        "type": "text",
+        "at": 0.65,
+        "text": "{times}+{points}",
+        "slot": "merge",
+        "size": 0.6,
+        "rise": 0.9,
+        "life": 1.2,
+        "y": -0.4
+      },
+      {
+        "type": "burst",
+        "at": 1,
+        "count": 40,
+        "speed": 8,
+        "life": 1.2,
+        "size": 0.1,
+        "gravity": 11,
+        "color": "rainbow",
+        "up": true
+      },
+      {
+        "type": "haptic",
+        "at": 1,
+        "pattern": "medium"
+      },
+      {
+        "type": "ring",
+        "at": 1.5,
+        "from": 1,
+        "to": 4.5,
+        "life": 0.7,
+        "width": 0.08,
+        "alpha": 0.5,
+        "color": "white"
+      }
+    ],
+    "comboEnd": [
+      {
+        "type": "burst",
+        "count": 18,
+        "speed": 4.5,
+        "life": 0.8,
+        "size": 0.09,
+        "gravity": 10,
+        "color": "rainbow",
+        "up": true
+      },
+      {
+        "type": "ring",
+        "from": 0.4,
+        "to": 2.4,
+        "life": 0.4,
+        "width": 0.1,
+        "alpha": 0.7,
+        "color": "white"
+      },
+      {
+        "type": "haptic",
+        "pattern": "combo"
+      },
+      {
+        "type": "sound",
+        "sound": "reward",
+        "level": 0.6,
+        "notes": [0, 4, 7]
+      }
+    ],
+    "gameOver": [
+      {
+        "type": "flash",
+        "alpha": 0.25,
+        "life": 1.2,
+        "color": "#241626"
+      },
+      {
+        "type": "slowmo",
+        "scale": 0.5,
+        "hold": 0.3,
+        "ease": 0.8
+      },
+      {
+        "type": "zoom",
+        "amount": -0.03,
+        "life": 1.4
+      },
+      {
+        "type": "shake",
+        "amount": 0.06
+      },
+      {
+        "type": "haptic",
+        "pattern": "soft"
+      }
+    ],
+    "newBest": [
+      {
+        "type": "burst",
+        "count": 50,
+        "speed": 7,
+        "life": 1.4,
+        "size": 0.12,
+        "gravity": 9,
+        "color": "rainbow",
+        "up": true
+      },
+      {
+        "type": "burst",
+        "at": 0.35,
+        "count": 40,
+        "speed": 6,
+        "life": 1.3,
+        "size": 0.1,
+        "gravity": 9,
+        "color": "rainbow",
+        "up": true
+      },
+      {
+        "type": "haptic",
+        "pattern": "newBest"
+      },
+      {
+        "type": "sound",
+        "sound": "reward",
+        "level": 0.8,
+        "notes": [0, 4, 7, 12]
+      }
+    ],
+    "powerArrive": [
+      {
+        "type": "sound",
+        "sound": "pea",
+        "level": 1,
+        "notes": [0, 7]
+      },
+      {
+        "type": "haptic",
+        "pattern": "tick"
+      }
+    ],
+    "powerLand": [
+      {
+        "type": "sound",
+        "sound": "reward",
+        "level": 0.45,
+        "notes": [0, 7, 12]
+      },
+      {
+        "type": "haptic",
+        "pattern": "soft"
+      }
+    ],
+    "powerBonk": [
+      {
+        "type": "sound",
+        "sound": "impact",
+        "level": 0.9,
+        "notes": []
+      },
+      {
+        "type": "haptic",
+        "pattern": "medium"
+      },
+      {
+        "at": 0.3,
+        "type": "sound",
+        "sound": "cabbage",
+        "level": 1,
+        "notes": []
+      }
+    ],
+    "pop": [
+      {
+        "type": "ring",
+        "from": 0.5,
+        "to": 1.3,
+        "life": 0.24,
+        "width": 0.07,
+        "alpha": 0.6
+      },
+      {
+        "type": "burst",
+        "count": 6,
+        "speed": 2.8,
+        "life": 0.4,
+        "size": 0.07,
+        "gravity": 10,
+        "color": "fruit"
+      },
+      {
+        "type": "haptic",
+        "pattern": "tick"
+      }
+    ],
+    "radish": [
+      {
+        "type": "flash",
+        "alpha": 0.55,
+        "life": 0.34,
+        "color": "#fff1a8"
+      },
+      {
+        "type": "ring",
+        "from": 0.05,
+        "to": 1.0,
+        "life": 0.5,
+        "width": 0.45,
+        "alpha": 0.95,
+        "color": "#ffb347"
+      },
+      {
+        "type": "ring",
+        "at": 0.04,
+        "from": 0.02,
+        "to": 0.8,
+        "life": 0.4,
+        "width": 0.22,
+        "alpha": 0.9,
+        "color": "white"
+      },
+      {
+        "type": "ring",
+        "at": 0.14,
+        "from": 0.05,
+        "to": 1.0,
+        "life": 0.75,
+        "width": 0.16,
+        "alpha": 0.6,
+        "color": "#ff7a1a"
+      },
+      {
+        "type": "burst",
+        "count": 70,
+        "speed": 12,
+        "life": 1.0,
+        "size": 0.16,
+        "gravity": 14,
+        "color": "rainbow"
+      },
+      {
+        "type": "burst",
+        "count": 44,
+        "speed": 9,
+        "life": 0.7,
+        "size": 0.12,
+        "gravity": 12,
+        "color": "#ff8a1f"
+      },
+      {
+        "type": "burst",
+        "count": 30,
+        "speed": 15,
+        "life": 0.45,
+        "size": 0.08,
+        "gravity": 6,
+        "color": "white"
+      },
+      {
+        "type": "burst",
+        "count": 22,
+        "speed": 6,
+        "life": 0.9,
+        "size": 0.2,
+        "gravity": 10,
+        "color": "#ffd23f"
+      },
+      {
+        "type": "shake",
+        "amount": 0.6,
+        "perTier": 0,
+        "perChain": 0
+      },
+      {
+        "type": "shake",
+        "at": 0.12,
+        "amount": 0.25,
+        "perTier": 0,
+        "perChain": 0
+      },
+      {
+        "type": "slowmo",
+        "scale": 0.3,
+        "hold": 0.16,
+        "ease": 0.5
+      },
+      {
+        "type": "zoom",
+        "amount": 0.06,
+        "life": 0.5
+      },
+      {
+        "type": "haptic",
+        "pattern": "boom"
+      },
+      {
+        "type": "sound",
+        "sound": "radish",
+        "level": 1,
+        "notes": []
+      }
+    ],
+    "cabbage": [
+      {
+        "type": "ring",
+        "from": 1.0,
+        "to": 0.15,
+        "life": 0.6,
+        "width": 0.12,
+        "alpha": 0.75,
+        "color": "#7a3a9e"
+      },
+      {
+        "type": "ring",
+        "at": 0.3,
+        "from": 1.0,
+        "to": 0.15,
+        "life": 0.6,
+        "width": 0.08,
+        "alpha": 0.6,
+        "color": "#ebc8fa"
+      },
+      {
+        "type": "ring",
+        "at": 0.6,
+        "from": 1.0,
+        "to": 0.15,
+        "life": 0.6,
+        "width": 0.08,
+        "alpha": 0.5,
+        "color": "#7a3a9e"
+      },
+      {
+        "type": "zoom",
+        "amount": -0.02,
+        "life": 0.8
+      },
+      {
+        "type": "haptic",
+        "pattern": "medium"
+      },
+      {
+        "type": "sound",
+        "sound": "cabbage",
+        "level": 1,
+        "notes": []
+      }
+    ],
+    "pea": [
+      {
+        "type": "ring",
+        "from": 0.6,
+        "to": 1.6,
+        "life": 0.22,
+        "width": 0.06,
+        "alpha": 0.7,
+        "color": "#5dbe3f"
+      },
+      {
+        "type": "burst",
+        "count": 5,
+        "speed": 2.6,
+        "life": 0.35,
+        "size": 0.06,
+        "gravity": 10,
+        "color": "#5dbe3f"
+      },
+      {
+        "type": "haptic",
+        "pattern": "tick"
+      },
+      {
+        "type": "sound",
+        "sound": "pea",
+        "level": 1,
+        "notes": []
+      }
+    ],
+    "tomato": [
+      {
+        "type": "ring",
+        "from": 0.2,
+        "to": 1.0,
+        "life": 0.5,
+        "width": 0.1,
+        "alpha": 0.6,
+        "color": "#ff7a93"
+      },
+      {
+        "type": "ring",
+        "at": 0.25,
+        "from": 0.2,
+        "to": 1.0,
+        "life": 0.5,
+        "width": 0.07,
+        "alpha": 0.45,
+        "color": "#ff7a93"
+      },
+      {
+        "type": "haptic",
+        "pattern": "soft"
+      },
+      {
+        "type": "sound",
+        "sound": "tomato",
+        "level": 1,
+        "notes": [0, 7]
+      }
+    ],
+    "potato": [
+      {
+        "type": "ring",
+        "from": 0.8,
+        "to": 2.0,
+        "life": 0.4,
+        "width": 0.1,
+        "alpha": 0.8,
+        "color": "#7fd36b"
+      },
+      {
+        "type": "burst",
+        "count": 10,
+        "speed": 3.2,
+        "life": 0.6,
+        "size": 0.08,
+        "gravity": 6,
+        "color": "#8bf06a",
+        "up": true
+      },
+      {
+        "type": "haptic",
+        "pattern": "soft"
+      },
+      {
+        "type": "sound",
+        "sound": "potato",
+        "level": 1,
+        "notes": [0, 4, 7]
+      }
+    ],
+    "onion": [
+      {
+        "type": "ring",
+        "from": 0.15,
+        "to": 1.0,
+        "life": 0.55,
+        "width": 0.1,
+        "alpha": 0.6,
+        "color": "#e4f08e"
+      },
+      {
+        "type": "ring",
+        "at": 0.12,
+        "from": 0.1,
+        "to": 1.0,
+        "life": 0.55,
+        "width": 0.06,
+        "alpha": 0.45,
+        "color": "#fff3a6"
+      },
+      {
+        "type": "haptic",
+        "pattern": "soft"
+      },
+      {
+        "type": "sound",
+        "sound": "onion",
+        "level": 1,
+        "notes": [0, 7, 12]
+      }
+    ],
+    "winStop": [
+      {
+        "type": "slowmo",
+        "scale": 0.25,
+        "hold": 0.18,
+        "ease": 0.25
+      },
+      {
+        "type": "flash",
+        "alpha": 0.35,
+        "life": 0.22,
+        "color": "#fff6ea"
+      },
+      {
+        "type": "zoom",
+        "amount": 0.03,
+        "life": 0.4
+      },
+      {
+        "type": "haptic",
+        "pattern": "medium"
+      },
+      {
+        "type": "sound",
+        "sound": "reward",
+        "level": 0.7,
+        "notes": [0, 7]
+      }
+    ],
+    "winConfetti": [
+      {
+        "type": "confetti",
+        "count": 110,
+        "life": 2.6,
+        "size": 0.17,
+        "gravity": 2.2,
+        "drift": 1.8
+      },
+      {
+        "type": "confetti",
+        "at": 0.35,
+        "count": 60,
+        "life": 2.3,
+        "size": 0.15,
+        "gravity": 2.6,
+        "drift": 1.6
+      }
+    ],
+    "winPop": [
+      {
+        "type": "ring",
+        "from": 0.6,
+        "to": 1.6,
+        "life": 0.26,
+        "width": 0.08,
+        "alpha": 0.75
+      },
+      {
+        "type": "burst",
+        "count": 7,
+        "perTier": 1,
+        "speed": 3.6,
+        "life": 0.5,
+        "size": 0.09,
+        "gravity": 10,
+        "color": "fruit"
+      },
+      {
+        "type": "sound",
+        "sound": "merge",
+        "level": 0.7,
+        "notes": [0],
+        "rise": 1
+      },
+      {
+        "type": "haptic",
+        "pattern": "tick"
+      }
+    ],
+    "winPopMid": [
+      {
+        "type": "ring",
+        "from": 0.6,
+        "to": 1.8,
+        "life": 0.32,
+        "width": 0.11,
+        "alpha": 0.85
+      },
+      {
+        "type": "burst",
+        "count": 14,
+        "perTier": 1,
+        "speed": 4.4,
+        "life": 0.6,
+        "size": 0.11,
+        "gravity": 10,
+        "color": "fruit"
+      },
+      {
+        "type": "zoom",
+        "amount": 0.012,
+        "life": 0.22
+      },
+      {
+        "type": "sound",
+        "sound": "merge",
+        "level": 0.85,
+        "notes": [0],
+        "rise": 1
+      },
+      {
+        "type": "haptic",
+        "pattern": "soft"
+      }
+    ],
+    "winPopBig": [
+      {
+        "type": "flash",
+        "alpha": 0.14,
+        "life": 0.16,
+        "color": "#fff6ea"
+      },
+      {
+        "type": "ring",
+        "from": 0.6,
+        "to": 2.1,
+        "life": 0.42,
+        "width": 0.17,
+        "alpha": 0.95
+      },
+      {
+        "type": "ring",
+        "at": 0.07,
+        "from": 0.5,
+        "to": 1.5,
+        "life": 0.36,
+        "width": 0.08,
+        "alpha": 0.8,
+        "color": "white"
+      },
+      {
+        "type": "burst",
+        "count": 24,
+        "perTier": 1,
+        "speed": 5.4,
+        "life": 0.7,
+        "size": 0.13,
+        "gravity": 10,
+        "color": "fruit"
+      },
+      {
+        "type": "zoom",
+        "amount": 0.028,
+        "life": 0.32
+      },
+      {
+        "type": "shake",
+        "amount": 0,
+        "perTier": 0.012,
+        "perChain": 0
+      },
+      {
+        "type": "sound",
+        "sound": "merge",
+        "level": 1,
+        "notes": [0],
+        "rise": 1
+      },
+      {
+        "type": "sound",
+        "sound": "impact",
+        "level": 0.8,
+        "notes": []
+      },
+      {
+        "type": "haptic",
+        "pattern": "strong"
+      }
+    ],
+    "dropPay": [
+      { "type": "sound", "sound": "merge", "level": 0.6, "notes": [0], "rise": 1 },
+      { "type": "haptic", "pattern": "tick" },
+      {
+        "type": "burst",
+        "count": 6,
+        "speed": 3.2,
+        "life": 0.45,
+        "size": 0.08,
+        "gravity": 8,
+        "color": "fruit"
+      }
+    ],
+    "winStar": [
+      {
+        "type": "sound",
+        "sound": "reward",
+        "level": 0.75,
+        "notes": [7, 12],
+        "rise": 4
+      },
+      {
+        "type": "haptic",
+        "pattern": "star"
+      }
+    ],
+    "loseStop": [
+      {
+        "type": "sound",
+        "sound": "gameOver",
+        "level": 0.8,
+        "notes": [7, 4, 0, -5]
+      },
+      {
+        "type": "slowmo",
+        "scale": 0.5,
+        "hold": 0.12,
+        "ease": 0.3
+      },
+      {
+        "type": "haptic",
+        "pattern": "soft"
+      }
+    ],
+    "levelStart": [
+      {
+        "type": "text",
+        "text": "{name}",
+        "size": 0.7,
+        "rise": 0.6,
+        "life": 0.9,
+        "color": "white",
+        "at": 0.22
+      }
+    ],
+    "goalStep": [
+      { "type": "sound", "at": 0.14, "sound": "reward", "level": 0.45, "notes": [12] },
+      { "type": "haptic", "at": 0.14, "pattern": "tick" }
+    ],
+    "starGain": [
+      { "type": "sound", "sound": "reward", "level": 0.6, "notes": [7, 12] },
+      { "type": "haptic", "pattern": "star" }
+    ],
+    "worldEnter": [
+      { "type": "sound", "sound": "reward", "level": 0.8, "notes": [0, 4, 7, 12] },
+      { "type": "haptic", "pattern": "newBest" }
+    ],
+    "blockPoints": [
+      {
+        "type": "text",
+        "at": 0.08,
+        "text": "+{points}",
+        "size": 0.5,
+        "rise": 1.1,
+        "life": 0.9,
+        "y": 0.2,
+        "color": "#ffd23f"
+      }
+    ],
+    "crateThud": [
+      {
+        "type": "burst",
+        "count": 3,
+        "speed": 1.6,
+        "life": 0.3,
+        "size": 0.06,
+        "gravity": 10,
+        "color": "#f0b873"
+      },
+      { "type": "haptic", "pattern": "soft" },
+      { "type": "sound", "sound": "crateCrack", "level": 0.4, "notes": [] }
+    ],
+    "crateCrack": [
+      {
+        "type": "burst",
+        "count": 6,
+        "speed": 3,
+        "life": 0.45,
+        "size": 0.09,
+        "gravity": 14,
+        "color": "#d9924a"
+      },
+      {
+        "type": "burst",
+        "count": 4,
+        "speed": 2.2,
+        "life": 0.4,
+        "size": 0.06,
+        "gravity": 14,
+        "color": "#f0b873"
+      },
+      {
+        "type": "shake",
+        "amount": 0.05
+      },
+      {
+        "type": "haptic",
+        "pattern": "soft"
+      },
+      {
+        "type": "sound",
+        "sound": "crateCrack",
+        "level": 1,
+        "notes": []
+      }
+    ],
+    "crateBreak": [
+      {
+        "type": "ring",
+        "from": 0.7,
+        "to": 1.9,
+        "life": 0.3,
+        "width": 0.12,
+        "alpha": 0.8,
+        "color": "white"
+      },
+      {
+        "type": "burst",
+        "count": 14,
+        "speed": 5,
+        "life": 0.7,
+        "size": 0.13,
+        "gravity": 14,
+        "color": "#d9924a"
+      },
+      {
+        "type": "burst",
+        "count": 8,
+        "speed": 4,
+        "life": 0.6,
+        "size": 0.08,
+        "gravity": 14,
+        "color": "#f0b873"
+      },
+      {
+        "type": "burst",
+        "count": 6,
+        "speed": 6,
+        "life": 0.5,
+        "size": 0.07,
+        "gravity": 12,
+        "color": "#a8652c"
+      },
+      {
+        "type": "shake",
+        "amount": 0.11
+      },
+      {
+        "type": "zoom",
+        "amount": 0.015,
+        "life": 0.25
+      },
+      {
+        "type": "haptic",
+        "pattern": "strong"
+      },
+      {
+        "type": "sound",
+        "sound": "crateBreak",
+        "level": 1,
+        "notes": []
+      }
+    ],
+    "sandThud": [
+      {
+        "type": "burst",
+        "count": 3,
+        "speed": 1.6,
+        "life": 0.3,
+        "size": 0.06,
+        "gravity": 10,
+        "color": "#ffe6a6"
+      },
+      { "type": "haptic", "pattern": "soft" },
+      { "type": "sound", "sound": "sandCrack", "level": 0.4, "notes": [] }
+    ],
+    "sandCrack": [
+      {
+        "type": "burst",
+        "count": 10,
+        "speed": 2.2,
+        "life": 0.45,
+        "size": 0.06,
+        "gravity": 12,
+        "color": "#f2c76b"
+      },
+      {
+        "type": "burst",
+        "count": 4,
+        "speed": 1.6,
+        "life": 0.4,
+        "size": 0.08,
+        "gravity": 12,
+        "color": "#d79e3f"
+      },
+      {
+        "type": "shake",
+        "amount": 0.04
+      },
+      {
+        "type": "haptic",
+        "pattern": "soft"
+      },
+      {
+        "type": "sound",
+        "sound": "sandCrack",
+        "level": 1,
+        "notes": []
+      }
+    ],
+    "sandBreak": [
+      {
+        "type": "ring",
+        "from": 0.7,
+        "to": 1.8,
+        "life": 0.32,
+        "width": 0.12,
+        "alpha": 0.7,
+        "color": "#ffe6a6"
+      },
+      {
+        "type": "burst",
+        "count": 18,
+        "speed": 3.8,
+        "life": 0.7,
+        "size": 0.08,
+        "gravity": 11,
+        "color": "#f2c76b"
+      },
+      {
+        "type": "burst",
+        "count": 8,
+        "speed": 3,
+        "life": 0.6,
+        "size": 0.12,
+        "gravity": 11,
+        "color": "#d79e3f"
+      },
+      {
+        "type": "burst",
+        "count": 6,
+        "speed": 5,
+        "life": 0.5,
+        "size": 0.06,
+        "gravity": 10,
+        "color": "#ffe6a6",
+        "up": true
+      },
+      {
+        "type": "shake",
+        "amount": 0.09
+      },
+      {
+        "type": "zoom",
+        "amount": 0.015,
+        "life": 0.25
+      },
+      {
+        "type": "haptic",
+        "pattern": "strong"
+      },
+      {
+        "type": "sound",
+        "sound": "sandBreak",
+        "level": 1,
+        "notes": []
+      }
+    ]
+  },
+  "finish": {
+    "skipLock": 1.2,
+    "win": {
+      "beat": 0.45,
+      "dropGap": 0.2,
+      "dropGapMin": 0.07,
+      "dropsBreath": 0.4,
+      "popGap": 0.33,
+      "popFaster": 0.84,
+      "popGapMin": 0.08,
+      "popLastGap": 0.28,
+      "maxPops": 32,
+      "numberHold": 0.26,
+      "numberFlight": 0.34,
+      "breath": 0.45,
+      "emptyCard": 0.8,
+      "cardRise": 0.32,
+      "count": 0.65,
+      "starFirst": 0.08,
+      "starGap": 0.26,
+      "settle": 0.28
+    },
+    "lose": {
+      "card": 0.55,
+      "settle": 0.2
+    }
+  }
+}

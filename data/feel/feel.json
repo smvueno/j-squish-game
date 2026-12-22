@@ -1,0 +1,60 @@
+{
+  "shake": {
+    "decayPerSecond": 8,
+    "max": 0.55,
+    "frequency": 42
+  },
+  "squish": {
+    "stiffness": 380,
+    "damping": 15,
+    "maxSquash": 0.4,
+    "bulge": 0.7,
+    "loadPerNeighbour": 0.018,
+    "maxLoad": 0.06,
+    "loadSmoothing": 6,
+    "squishedSeconds": 0.3,
+    "squishedAt": 0.08,
+    "dangerMargin": 1.1,
+    "mergeGap": 0.12,
+    "impactDead": 1.2,
+    "impactHalf": 4,
+    "massRef": 0.18,
+    "wobbleMassExp": 0.3,
+    "wobbleMassMin": 0.35,
+    "wobbleGrow": 0.8
+  },
+  "merge": {
+    "pullSeconds": 0.11,
+    "popFrom": 0.55,
+    "popStiffness": 260,
+    "popDamping": 10
+  },
+  "roller": {
+    "catchUpSeconds": 0.45
+  },
+  "throw": {
+    "gain": 0.8,
+    "windowMs": 100,
+    "minSpeed": 2.5,
+    "followStiffness": 320,
+    "followDamping": 14,
+    "verticalRatio": 0.5,
+    "nextFruitDelay": 0.28,
+    "nextFruitPopSeconds": 0.18
+  },
+  "trail": {
+    "minSpeed": 6,
+    "fullSpeed": 12,
+    "life": 0.2,
+    "sizeOfRadius": 0.45,
+    "maxSize": 0.12,
+    "alpha": 0.32,
+    "evenness": 0.8,
+    "capacity": 120
+  },
+  "sleep": {
+    "afterSeconds": 5,
+    "staggerSeconds": 4,
+    "moveEps": 0.02
+  }
+}

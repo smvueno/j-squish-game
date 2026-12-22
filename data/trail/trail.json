@@ -1,0 +1,30 @@
+{
+  "stepPx": 100,
+  "nodePx": 64,
+  "minNodePx": 44,
+  "roadPx": 12,
+  "depth": {
+    "far": 0.7,
+    "mid": 1,
+    "near": 1.28
+  },
+  "milestone": {
+    "every": 10,
+    "scale": 1.22
+  },
+  "boss": {
+    "scale": 1.6
+  },
+  "gate": {
+    "gapPx": 320,
+    "width": 176,
+    "height": 76
+  },
+  "column": {
+    "clearPx": 104
+  },
+  "scenery": {
+    "gapPx": 14,
+    "spacing": 54
+  }
+}

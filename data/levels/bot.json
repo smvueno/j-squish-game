@@ -1,0 +1,22 @@
+{
+  "maxSeconds": 480,
+  "candidates": 29,
+  "aimJitter": 0.06,
+  "throwDown": 3,
+  "smashSpeed": 20,
+  "weights": {
+    "merge": 100,
+    "mergeTier": 6,
+    "neighbourMerge": 35,
+    "coverSmaller": 22,
+    "onBigger": 4,
+    "height": 9,
+    "dangerMargin": 0.8,
+    "danger": 1000,
+    "smash": 60,
+    "smashGoal": 125,
+    "besideBlock": 30,
+    "noise": 6,
+    "target": 400
+  }
+}

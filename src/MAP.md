@@ -1,0 +1,21 @@
+Game code. Each folder is one module, used only through its index.ts.
+
+- rng/: seeded random numbers
+- content/: loads and validates data/ JSON
+- sim/: deterministic physics world and game rules
+- art/: fruit vector art, rasterised to textures at the device's pixel size
+- face/: squash and stretch spring, face per situation, merge pull and pop
+- feel/: screen shake, particle bursts, rolling score
+- render/: PixiJS drawing of snapshots
+- ui/: HUD and game-over dialog
+- storage/: high score in localStorage
+- goals/: level goals, lose conditions, stars
+- rules/: the rule box (level twists as plugins)
+- powerups/: power-ups: the seeded order they arrive in, three slots
+- levelgen/: level definitions from data tables; the verified set
+- level/: one level being played (sim, rules, goal, power-ups)
+- endless/: an endless run (sim, endless rules, power-ups), for the app and the bot
+- bot/: headless level player and level verify
+- progression/: next level and best results
+- app/: game loop, input and wiring; the entry point
+- vite-env.d.ts: Vite's types for CSS and JSON imports

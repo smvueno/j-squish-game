@@ -1,0 +1,12 @@
+node_modules
+dist/
+coverage/
+*.log
+.env*
+*.png
+*.jpg
+dist-site/
+dist-single/
+dist-single-work/
+# The link preview image of the landing page ships.
+!site/assets/og.jpg

@@ -1,0 +1,201 @@
+{
+  "version": 4,
+  "worldLength": 30,
+  "lastLevel": 60,
+  "paceSeconds": 1.5,
+  "length": {
+    "breakShare": 0.79,
+    "fullSeconds": 155,
+    "minBreak": 12,
+    "points": [
+      { "level": 1, "easy": 33, "hard": 36, "min": 25, "max": 48 },
+      { "level": 10, "easy": 40, "hard": 45, "min": 29, "max": 55 },
+      { "level": 17, "easy": 155, "hard": 190, "min": 115, "max": 240 },
+      { "level": 30, "easy": 160, "hard": 195, "min": 120, "max": 240 },
+      { "level": 60, "easy": 175, "hard": 215, "min": 120, "max": 260 }
+    ]
+  },
+  "powerups": ["radish", "potato", "tomato", "pea", "cabbage", "onion"],
+  "rush": {
+    "from": 0.5,
+    "worlds": [0.6, 0.85],
+    "setPieces": [23, 28, 47, 57],
+    "setPiece": 0.5
+  },
+  "intro": ["make", "score", "make", "score", "make", "score", "make", "score", "make", "score"],
+  "difficulty": {
+    "start": 0.1,
+    "end": 0.55,
+    "perWorld": 0.15,
+    "waves": {
+      "pattern": ["easy", "easy", "hard"],
+      "easy": -0.08,
+      "hard": 0.2
+    },
+    "boss": 0.3,
+    "milestones": {
+      "levels": [40, 50],
+      "offset": 0.25
+    }
+  },
+  "efficiency": 0.8,
+  "clearEfficiency": 1.2,
+  "scoreCurves": [
+    { "start": 1, "end": 2, "shape": 1 },
+    { "start": 1, "end": 2.5, "shape": 1.4 }
+  ],
+  "pointsPerValue": 5,
+  "spawnSkew": { "easy": 0.75, "hard": 1.0 },
+  "bands": [
+    {
+      "from": 1,
+      "spawnTiers": 3,
+      "goalTiers": [3, 5],
+      "goals": {
+        "make": 3,
+        "score": 1,
+        "survive": 0,
+        "clear": 0,
+        "break": 0
+      }
+    },
+    {
+      "from": 11,
+      "spawnTiers": 4,
+      "goalTiers": [4, 6],
+      "goals": {
+        "make": 3,
+        "score": 0.5,
+        "survive": 0,
+        "clear": 0,
+        "break": 1.5
+      }
+    },
+    {
+      "from": 21,
+      "spawnTiers": 4,
+      "goalTiers": [5, 6],
+      "goals": {
+        "make": 3,
+        "score": 0.5,
+        "survive": 0,
+        "clear": 0,
+        "break": 1.5
+      }
+    },
+    {
+      "from": 31,
+      "spawnTiers": 5,
+      "goalTiers": [6, 7],
+      "goals": {
+        "make": 2,
+        "score": 1,
+        "survive": 0,
+        "clear": 0,
+        "break": 1.5
+      }
+    },
+    {
+      "from": 41,
+      "spawnTiers": 5,
+      "goalTiers": [7, 8],
+      "goals": {
+        "make": 2,
+        "score": 1,
+        "survive": 0,
+        "clear": 0,
+        "break": 1.5
+      }
+    },
+    {
+      "from": 51,
+      "spawnTiers": 5,
+      "goalTiers": [8, 9],
+      "goals": {
+        "make": 2,
+        "score": 1,
+        "survive": 0,
+        "clear": 0,
+        "break": 1.5
+      }
+    },
+    {
+      "from": 60,
+      "spawnTiers": 6,
+      "goalTiers": [8, 9],
+      "bossTiers": [10, 10],
+      "goals": {
+        "make": 2,
+        "score": 1,
+        "survive": 0,
+        "clear": 0,
+        "break": 1.5
+      }
+    }
+  ],
+  "rules": [
+    {
+      "id": "trapped",
+      "from": 11,
+      "chance": 0.6,
+      "debutGoal": "break",
+      "always": 51,
+      "excludes": [],
+      "later": { "from": 31, "chance": 0.8 },
+      "boss": true,
+      "finale": { "start": 6, "layers": 2, "tier": 4, "cap": 8 }
+    },
+    {
+      "id": "narrow-jar",
+      "from": 17,
+      "chance": 0.5,
+      "excludes": [],
+      "later": { "from": 31, "chance": 0.5 }
+    },
+    {
+      "id": "timer",
+      "from": 26,
+      "chance": 0.35,
+      "excludes": [],
+      "later": { "from": 31, "chance": 0.6 }
+    }
+  ],
+  "maxRules": { "easy": 1, "hard": 2, "boss": 3 },
+  "targetGap": 0.5,
+  "verify": {
+    "runs": 6,
+    "minClearRate": 0.65,
+    "maxAttempts": 80,
+    "random": {
+      "runs": 10,
+      "min": [
+        { "level": 1, "x": 0.8 },
+        { "level": 10, "x": 0.8 },
+        { "level": 20, "x": 0.3 },
+        { "level": 30, "x": 0.1 },
+        { "level": 38, "x": 0.1 },
+        { "level": 39, "x": 0 }
+      ],
+      "max": [
+        { "level": 1, "x": 1 },
+        { "level": 10, "x": 1 },
+        { "level": 20, "x": 0.7 },
+        { "level": 30, "x": 0.4 },
+        { "level": 40, "x": 0.2 },
+        { "level": 60, "x": 0.1 }
+      ]
+    }
+  },
+  "limits": {
+    "drops": [
+      { "level": 1, "x": 1.7 },
+      { "level": 10, "x": 1.6 },
+      { "level": 15, "x": 1.35 },
+      { "level": 20, "x": 1.3 },
+      { "level": 30, "x": 1.3 },
+      { "level": 59, "x": 1.3 },
+      { "level": 60, "x": 1.5 }
+    ],
+    "time": 1.6
+  }
+}

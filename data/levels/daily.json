@@ -1,0 +1,1447 @@
+{
+  "generatorVersion": 102,
+  "tuningHash": "360221cb",
+  "defsHash": "66818b7f",
+  "levels": [
+    {
+      "number": 1,
+      "attempt": 0,
+      "stars": { "two": 2170, "three": 3590 },
+      "limits": { "maxDrops": 75, "maxSeconds": 130 },
+      "clearRate": 1,
+      "seconds": 81.6
+    },
+    {
+      "number": 2,
+      "attempt": 0,
+      "stars": { "two": 2440, "three": 3410 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 71.6
+    },
+    {
+      "number": 3,
+      "attempt": 5,
+      "stars": { "two": 2730, "three": 4560 },
+      "limits": { "maxDrops": 90, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 92.9
+    },
+    {
+      "number": 4,
+      "attempt": 0,
+      "stars": { "two": 1790, "three": 3520 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 63.9
+    },
+    {
+      "number": 5,
+      "attempt": 0,
+      "stars": { "two": 2100, "three": 3810 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 73.7
+    },
+    {
+      "number": 6,
+      "attempt": 0,
+      "stars": { "two": 2080, "three": 3140 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 70.1
+    },
+    {
+      "number": 7,
+      "attempt": 1,
+      "stars": { "two": 1990, "three": 3150 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 67.3
+    },
+    {
+      "number": 8,
+      "attempt": 0,
+      "stars": { "two": 2070, "three": 2950 },
+      "limits": { "maxDrops": 65, "maxSeconds": 115 },
+      "clearRate": 1,
+      "seconds": 71.7
+    },
+    {
+      "number": 9,
+      "attempt": 2,
+      "stars": { "two": 2610, "three": 3730 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 72
+    },
+    {
+      "number": 10,
+      "attempt": 0,
+      "stars": { "two": 2610, "three": 3570 },
+      "limits": { "maxDrops": 75, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 78.6
+    },
+    {
+      "number": 11,
+      "attempt": 0,
+      "stars": { "two": 2500, "three": 3730 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 72.4
+    },
+    {
+      "number": 12,
+      "attempt": 0,
+      "stars": { "two": 2460, "three": 3850 },
+      "limits": { "maxDrops": 75, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 79.5
+    },
+    {
+      "number": 13,
+      "attempt": 2,
+      "stars": { "two": 2150, "three": 3570 },
+      "limits": { "maxDrops": 75, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 81.2
+    },
+    {
+      "number": 14,
+      "attempt": 0,
+      "stars": { "two": 2050, "three": 2870 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 70.8
+    },
+    {
+      "number": 15,
+      "attempt": 1,
+      "stars": { "two": 2250, "three": 4440 },
+      "limits": { "maxDrops": 75, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 80.2
+    },
+    {
+      "number": 16,
+      "attempt": 0,
+      "stars": { "two": 1960, "three": 3340 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 65.8
+    },
+    {
+      "number": 17,
+      "attempt": 0,
+      "stars": { "two": 2470, "three": 3480 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 71.4
+    },
+    {
+      "number": 18,
+      "attempt": 1,
+      "stars": { "two": 2520, "three": 5210 },
+      "limits": { "maxDrops": 80, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 84.8
+    },
+    {
+      "number": 19,
+      "attempt": 0,
+      "stars": { "two": 1810, "three": 3240 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 64.3
+    },
+    {
+      "number": 20,
+      "attempt": 0,
+      "stars": { "two": 2700, "three": 4170 },
+      "limits": { "maxDrops": 90, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 96.9
+    },
+    {
+      "number": 21,
+      "attempt": 0,
+      "stars": { "two": 2070, "three": 3120 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 67.2
+    },
+    {
+      "number": 22,
+      "attempt": 0,
+      "stars": { "two": 2210, "three": 3500 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 70.8
+    },
+    {
+      "number": 23,
+      "attempt": 1,
+      "stars": { "two": 2150, "three": 3670 },
+      "limits": { "maxDrops": 75, "maxSeconds": 130 },
+      "clearRate": 1,
+      "seconds": 81.8
+    },
+    {
+      "number": 24,
+      "attempt": 0,
+      "stars": { "two": 2450, "three": 3490 },
+      "limits": { "maxDrops": 75, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 78.7
+    },
+    {
+      "number": 25,
+      "attempt": 0,
+      "stars": { "two": 2050, "three": 2950 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 64.1
+    },
+    {
+      "number": 26,
+      "attempt": 0,
+      "stars": { "two": 2160, "three": 3280 },
+      "limits": { "maxDrops": 60, "maxSeconds": 105 },
+      "clearRate": 1,
+      "seconds": 64.1
+    },
+    {
+      "number": 27,
+      "attempt": 1,
+      "stars": { "two": 2080, "three": 3270 },
+      "limits": { "maxDrops": 70, "maxSeconds": 120 },
+      "clearRate": 1,
+      "seconds": 76.3
+    },
+    {
+      "number": 28,
+      "attempt": 0,
+      "stars": { "two": 1980, "three": 3030 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 64.8
+    },
+    {
+      "number": 29,
+      "attempt": 0,
+      "stars": { "two": 2180, "three": 3190 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 0.83,
+      "seconds": 73.7
+    },
+    {
+      "number": 30,
+      "attempt": 0,
+      "stars": { "two": 2060, "three": 3360 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 73.4
+    },
+    {
+      "number": 31,
+      "attempt": 3,
+      "stars": { "two": 1940, "three": 3310 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 65.4
+    },
+    {
+      "number": 32,
+      "attempt": 1,
+      "stars": { "two": 2220, "three": 2980 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 61.8
+    },
+    {
+      "number": 33,
+      "attempt": 1,
+      "stars": { "two": 2420, "three": 3920 },
+      "limits": { "maxDrops": 80, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 84.1
+    },
+    {
+      "number": 34,
+      "attempt": 0,
+      "stars": { "two": 2860, "three": 5050 },
+      "limits": { "maxDrops": 90, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 92.8
+    },
+    {
+      "number": 35,
+      "attempt": 0,
+      "stars": { "two": 2570, "three": 4250 },
+      "limits": { "maxDrops": 85, "maxSeconds": 140 },
+      "clearRate": 1,
+      "seconds": 88.3
+    },
+    {
+      "number": 36,
+      "attempt": 0,
+      "stars": { "two": 2190, "three": 3140 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 63.3
+    },
+    {
+      "number": 37,
+      "attempt": 0,
+      "stars": { "two": 2110, "three": 3650 },
+      "limits": { "maxDrops": 70, "maxSeconds": 120 },
+      "clearRate": 1,
+      "seconds": 75.2
+    },
+    {
+      "number": 38,
+      "attempt": 0,
+      "stars": { "two": 2250, "three": 3320 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 64.8
+    },
+    {
+      "number": 39,
+      "attempt": 0,
+      "stars": { "two": 1960, "three": 2980 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 0.83,
+      "seconds": 70.5
+    },
+    {
+      "number": 40,
+      "attempt": 1,
+      "stars": { "two": 2150, "three": 3930 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 69.2
+    },
+    {
+      "number": 41,
+      "attempt": 0,
+      "stars": { "two": 2350, "three": 3210 },
+      "limits": { "maxDrops": 80, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 83.3
+    },
+    {
+      "number": 42,
+      "attempt": 2,
+      "stars": { "two": 1980, "three": 3470 },
+      "limits": { "maxDrops": 60, "maxSeconds": 105 },
+      "clearRate": 1,
+      "seconds": 65
+    },
+    {
+      "number": 43,
+      "attempt": 0,
+      "stars": { "two": 2170, "three": 3310 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 0.83,
+      "seconds": 70.8
+    },
+    {
+      "number": 44,
+      "attempt": 0,
+      "stars": { "two": 2290, "three": 3820 },
+      "limits": { "maxDrops": 80, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 86.3
+    },
+    {
+      "number": 45,
+      "attempt": 2,
+      "stars": { "two": 2370, "three": 3850 },
+      "limits": { "maxDrops": 80, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 85
+    },
+    {
+      "number": 46,
+      "attempt": 0,
+      "stars": { "two": 2370, "three": 3530 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 70.8
+    },
+    {
+      "number": 47,
+      "attempt": 4,
+      "stars": { "two": 2680, "three": 4760 },
+      "limits": { "maxDrops": 90, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 94.5
+    },
+    {
+      "number": 48,
+      "attempt": 0,
+      "stars": { "two": 1980, "three": 3300 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 61.6
+    },
+    {
+      "number": 49,
+      "attempt": 0,
+      "stars": { "two": 2590, "three": 3520 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 71.6
+    },
+    {
+      "number": 50,
+      "attempt": 0,
+      "stars": { "two": 2590, "three": 3880 },
+      "limits": { "maxDrops": 85, "maxSeconds": 145 },
+      "clearRate": 1,
+      "seconds": 90.8
+    },
+    {
+      "number": 51,
+      "attempt": 0,
+      "stars": { "two": 2510, "three": 4220 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 74.3
+    },
+    {
+      "number": 52,
+      "attempt": 0,
+      "stars": { "two": 2830, "three": 4110 },
+      "limits": { "maxDrops": 90, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 93.5
+    },
+    {
+      "number": 53,
+      "attempt": 0,
+      "stars": { "two": 2130, "three": 3160 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 71.1
+    },
+    {
+      "number": 54,
+      "attempt": 0,
+      "stars": { "two": 2110, "three": 3050 },
+      "limits": { "maxDrops": 75, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 81.9
+    },
+    {
+      "number": 55,
+      "attempt": 0,
+      "stars": { "two": 2720, "three": 3710 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 71.6
+    },
+    {
+      "number": 56,
+      "attempt": 0,
+      "stars": { "two": 2660, "three": 4180 },
+      "limits": { "maxDrops": 85, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 89.5
+    },
+    {
+      "number": 57,
+      "attempt": 0,
+      "stars": { "two": 1530, "three": 2340 },
+      "limits": { "maxDrops": 55, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 60.5
+    },
+    {
+      "number": 58,
+      "attempt": 0,
+      "stars": { "two": 2090, "three": 3070 },
+      "limits": { "maxDrops": 70, "maxSeconds": 115 },
+      "clearRate": 1,
+      "seconds": 72.7
+    },
+    {
+      "number": 59,
+      "attempt": 1,
+      "stars": { "two": 2160, "three": 3380 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 70.1
+    },
+    {
+      "number": 60,
+      "attempt": 0,
+      "stars": { "two": 2310, "three": 3300 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 70
+    },
+    {
+      "number": 61,
+      "attempt": 0,
+      "stars": { "two": 2130, "three": 2940 },
+      "limits": { "maxDrops": 70, "maxSeconds": 115 },
+      "clearRate": 1,
+      "seconds": 73.4
+    },
+    {
+      "number": 62,
+      "attempt": 0,
+      "stars": { "two": 2650, "three": 3590 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 72.3
+    },
+    {
+      "number": 63,
+      "attempt": 0,
+      "stars": { "two": 2330, "three": 4340 },
+      "limits": { "maxDrops": 80, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 85.7
+    },
+    {
+      "number": 64,
+      "attempt": 0,
+      "stars": { "two": 2440, "three": 3340 },
+      "limits": { "maxDrops": 70, "maxSeconds": 115 },
+      "clearRate": 1,
+      "seconds": 71.6
+    },
+    {
+      "number": 65,
+      "attempt": 0,
+      "stars": { "two": 2420, "three": 4340 },
+      "limits": { "maxDrops": 85, "maxSeconds": 145 },
+      "clearRate": 1,
+      "seconds": 91.6
+    },
+    {
+      "number": 66,
+      "attempt": 0,
+      "stars": { "two": 2870, "three": 4190 },
+      "limits": { "maxDrops": 75, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 79.1
+    },
+    {
+      "number": 67,
+      "attempt": 1,
+      "stars": { "two": 2170, "three": 3480 },
+      "limits": { "maxDrops": 75, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 81.9
+    },
+    {
+      "number": 68,
+      "attempt": 0,
+      "stars": { "two": 2280, "three": 3370 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 69.3
+    },
+    {
+      "number": 69,
+      "attempt": 0,
+      "stars": { "two": 1910, "three": 3070 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 70.5
+    },
+    {
+      "number": 70,
+      "attempt": 0,
+      "stars": { "two": 2180, "three": 3140 },
+      "limits": { "maxDrops": 70, "maxSeconds": 115 },
+      "clearRate": 1,
+      "seconds": 72
+    },
+    {
+      "number": 71,
+      "attempt": 0,
+      "stars": { "two": 1880, "three": 2760 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 69.1
+    },
+    {
+      "number": 72,
+      "attempt": 0,
+      "stars": { "two": 2690, "three": 4260 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 71.6
+    },
+    {
+      "number": 73,
+      "attempt": 0,
+      "stars": { "two": 2100, "three": 3130 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 75.7
+    },
+    {
+      "number": 74,
+      "attempt": 0,
+      "stars": { "two": 2180, "three": 3550 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 61.2
+    },
+    {
+      "number": 75,
+      "attempt": 1,
+      "stars": { "two": 2390, "three": 3400 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 71.3
+    },
+    {
+      "number": 76,
+      "attempt": 1,
+      "stars": { "two": 1900, "three": 3660 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 68.2
+    },
+    {
+      "number": 77,
+      "attempt": 0,
+      "stars": { "two": 2780, "three": 4120 },
+      "limits": { "maxDrops": 90, "maxSeconds": 155 },
+      "clearRate": 1,
+      "seconds": 95.6
+    },
+    {
+      "number": 78,
+      "attempt": 0,
+      "stars": { "two": 2110, "three": 4920 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 62.9
+    },
+    {
+      "number": 79,
+      "attempt": 0,
+      "stars": { "two": 2020, "three": 2830 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 74.1
+    },
+    {
+      "number": 80,
+      "attempt": 2,
+      "stars": { "two": 2280, "three": 3290 },
+      "limits": { "maxDrops": 75, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 81.2
+    },
+    {
+      "number": 81,
+      "attempt": 2,
+      "stars": { "two": 2730, "three": 3850 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 72.1
+    },
+    {
+      "number": 82,
+      "attempt": 0,
+      "stars": { "two": 2870, "three": 3970 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 72.3
+    },
+    {
+      "number": 83,
+      "attempt": 0,
+      "stars": { "two": 2230, "three": 3230 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 71.1
+    },
+    {
+      "number": 84,
+      "attempt": 0,
+      "stars": { "two": 2050, "three": 3280 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 62.3
+    },
+    {
+      "number": 85,
+      "attempt": 2,
+      "stars": { "two": 2590, "three": 3940 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 72.3
+    },
+    {
+      "number": 86,
+      "attempt": 1,
+      "stars": { "two": 2450, "three": 3590 },
+      "limits": { "maxDrops": 80, "maxSeconds": 135 },
+      "clearRate": 1,
+      "seconds": 83.3
+    },
+    {
+      "number": 87,
+      "attempt": 0,
+      "stars": { "two": 2390, "three": 3450 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 70.1
+    },
+    {
+      "number": 88,
+      "attempt": 0,
+      "stars": { "two": 2200, "three": 3730 },
+      "limits": { "maxDrops": 70, "maxSeconds": 120 },
+      "clearRate": 1,
+      "seconds": 74.6
+    },
+    {
+      "number": 89,
+      "attempt": 0,
+      "stars": { "two": 2230, "three": 3840 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 73.5
+    },
+    {
+      "number": 90,
+      "attempt": 0,
+      "stars": { "two": 1670, "three": 2680 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 66.3
+    },
+    {
+      "number": 91,
+      "attempt": 0,
+      "stars": { "two": 2140, "three": 3100 },
+      "limits": { "maxDrops": 55, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 58.8
+    },
+    {
+      "number": 92,
+      "attempt": 0,
+      "stars": { "two": 1960, "three": 2710 },
+      "limits": { "maxDrops": 65, "maxSeconds": 110 },
+      "clearRate": 1,
+      "seconds": 69.7
+    },
+    {
+      "number": 93,
+      "attempt": 0,
+      "stars": { "two": 2230, "three": 3240 },
+      "limits": { "maxDrops": 55, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 58.8
+    },
+    {
+      "number": 94,
+      "attempt": 1,
+      "stars": { "two": 2270, "three": 3320 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 62.6
+    },
+    {
+      "number": 95,
+      "attempt": 0,
+      "stars": { "two": 2470, "three": 4450 },
+      "limits": { "maxDrops": 85, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 90.1
+    },
+    {
+      "number": 96,
+      "attempt": 0,
+      "stars": { "two": 2240, "three": 3300 },
+      "limits": { "maxDrops": 65, "maxSeconds": 115 },
+      "clearRate": 1,
+      "seconds": 70.4
+    },
+    {
+      "number": 97,
+      "attempt": 0,
+      "stars": { "two": 2160, "three": 3000 },
+      "limits": { "maxDrops": 55, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 58.8
+    },
+    {
+      "number": 98,
+      "attempt": 1,
+      "stars": { "two": 1850, "three": 3070 },
+      "limits": { "maxDrops": 55, "maxSeconds": 95 },
+      "clearRate": 1,
+      "seconds": 60.5
+    },
+    {
+      "number": 99,
+      "attempt": 0,
+      "stars": { "two": 2070, "three": 2790 },
+      "limits": { "maxDrops": 55, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 58.8
+    },
+    {
+      "number": 100,
+      "attempt": 3,
+      "stars": { "two": 1790, "three": 3310 },
+      "limits": { "maxDrops": 60, "maxSeconds": 100 },
+      "clearRate": 1,
+      "seconds": 63.5
+    },
+    {
+      "number": 101,
+      "attempt": 0,
+      "stars": { "two": 1840, "three": 2640 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 69.8
+    },
+    {
+      "number": 102,
+      "attempt": 0,
+      "stars": { "two": 1890, "three": 2740 },
+      "limits": { "maxDrops": 65, "maxSeconds": 110 },
+      "clearRate": 1,
+      "seconds": 69.7
+    },
+    {
+      "number": 103,
+      "attempt": 0,
+      "stars": { "two": 2040, "three": 3280 },
+      "limits": { "maxDrops": 55, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 59.2
+    },
+    {
+      "number": 104,
+      "attempt": 0,
+      "stars": { "two": 2690, "three": 4090 },
+      "limits": { "maxDrops": 85, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 88.4
+    },
+    {
+      "number": 105,
+      "attempt": 0,
+      "stars": { "two": 2390, "three": 3700 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 61.1
+    },
+    {
+      "number": 106,
+      "attempt": 0,
+      "stars": { "two": 2310, "three": 3600 },
+      "limits": { "maxDrops": 75, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 80.9
+    },
+    {
+      "number": 107,
+      "attempt": 0,
+      "stars": { "two": 2600, "three": 4120 },
+      "limits": { "maxDrops": 90, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 95.8
+    },
+    {
+      "number": 108,
+      "attempt": 1,
+      "stars": { "two": 2760, "three": 4350 },
+      "limits": { "maxDrops": 85, "maxSeconds": 140 },
+      "clearRate": 1,
+      "seconds": 87.5
+    },
+    {
+      "number": 109,
+      "attempt": 0,
+      "stars": { "two": 2250, "three": 3150 },
+      "limits": { "maxDrops": 75, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 82.1
+    },
+    {
+      "number": 110,
+      "attempt": 1,
+      "stars": { "two": 1970, "three": 2930 },
+      "limits": { "maxDrops": 55, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 60.8
+    },
+    {
+      "number": 111,
+      "attempt": 2,
+      "stars": { "two": 2510, "three": 4380 },
+      "limits": { "maxDrops": 80, "maxSeconds": 130 },
+      "clearRate": 1,
+      "seconds": 82.8
+    },
+    {
+      "number": 112,
+      "attempt": 0,
+      "stars": { "two": 2570, "three": 3660 },
+      "limits": { "maxDrops": 85, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 92.5
+    },
+    {
+      "number": 113,
+      "attempt": 3,
+      "stars": { "two": 2350, "three": 4400 },
+      "limits": { "maxDrops": 80, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 86.8
+    },
+    {
+      "number": 114,
+      "attempt": 0,
+      "stars": { "two": 2250, "three": 3460 },
+      "limits": { "maxDrops": 55, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 55.1
+    },
+    {
+      "number": 115,
+      "attempt": 0,
+      "stars": { "two": 1940, "three": 2760 },
+      "limits": { "maxDrops": 50, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 52.8
+    },
+    {
+      "number": 116,
+      "attempt": 0,
+      "stars": { "two": 2640, "three": 4350 },
+      "limits": { "maxDrops": 85, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 89.9
+    },
+    {
+      "number": 117,
+      "attempt": 1,
+      "stars": { "two": 2210, "three": 3150 },
+      "limits": { "maxDrops": 55, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 58.9
+    },
+    {
+      "number": 118,
+      "attempt": 0,
+      "stars": { "two": 2080, "three": 2980 },
+      "limits": { "maxDrops": 55, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 58.8
+    },
+    {
+      "number": 119,
+      "attempt": 0,
+      "stars": { "two": 2280, "three": 3580 },
+      "limits": { "maxDrops": 80, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 87.3
+    },
+    {
+      "number": 120,
+      "attempt": 1,
+      "stars": { "two": 2020, "three": 3320 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 71
+    },
+    {
+      "number": 121,
+      "attempt": 0,
+      "stars": { "two": 1990, "three": 2930 },
+      "limits": { "maxDrops": 55, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 58.8
+    },
+    {
+      "number": 122,
+      "attempt": 3,
+      "stars": { "two": 2240, "three": 3310 },
+      "limits": { "maxDrops": 55, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 58.8
+    },
+    {
+      "number": 123,
+      "attempt": 3,
+      "stars": { "two": 2060, "three": 2850 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 76.2
+    },
+    {
+      "number": 124,
+      "attempt": 1,
+      "stars": { "two": 2080, "three": 2980 },
+      "limits": { "maxDrops": 55, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 58.8
+    },
+    {
+      "number": 125,
+      "attempt": 0,
+      "stars": { "two": 2270, "three": 3340 },
+      "limits": { "maxDrops": 55, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 60.3
+    },
+    {
+      "number": 126,
+      "attempt": 0,
+      "stars": { "two": 2450, "three": 3830 },
+      "limits": { "maxDrops": 80, "maxSeconds": 130 },
+      "clearRate": 1,
+      "seconds": 81.8
+    },
+    {
+      "number": 127,
+      "attempt": 0,
+      "stars": { "two": 2220, "three": 3620 },
+      "limits": { "maxDrops": 75, "maxSeconds": 130 },
+      "clearRate": 1,
+      "seconds": 80.4
+    },
+    {
+      "number": 128,
+      "attempt": 0,
+      "stars": { "two": 2450, "three": 3650 },
+      "limits": { "maxDrops": 75, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 78.8
+    },
+    {
+      "number": 129,
+      "attempt": 0,
+      "stars": { "two": 2010, "three": 3100 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 66.8
+    },
+    {
+      "number": 130,
+      "attempt": 1,
+      "stars": { "two": 2020, "three": 2850 },
+      "limits": { "maxDrops": 55, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 59.8
+    },
+    {
+      "number": 131,
+      "attempt": 0,
+      "stars": { "two": 1850, "three": 2950 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 70.1
+    },
+    {
+      "number": 132,
+      "attempt": 0,
+      "stars": { "two": 2650, "three": 4040 },
+      "limits": { "maxDrops": 80, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 82.5
+    },
+    {
+      "number": 133,
+      "attempt": 0,
+      "stars": { "two": 2080, "three": 3230 },
+      "limits": { "maxDrops": 55, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 60.3
+    },
+    {
+      "number": 134,
+      "attempt": 2,
+      "stars": { "two": 2830, "three": 5430 },
+      "limits": { "maxDrops": 100, "maxSeconds": 175 },
+      "clearRate": 1,
+      "seconds": 108.6
+    },
+    {
+      "number": 135,
+      "attempt": 1,
+      "stars": { "two": 2350, "three": 3390 },
+      "limits": { "maxDrops": 80, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 84.8
+    },
+    {
+      "number": 136,
+      "attempt": 1,
+      "stars": { "two": 2220, "three": 3300 },
+      "limits": { "maxDrops": 55, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 59.6
+    },
+    {
+      "number": 137,
+      "attempt": 0,
+      "stars": { "two": 2520, "three": 4660 },
+      "limits": { "maxDrops": 85, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 90.3
+    },
+    {
+      "number": 138,
+      "attempt": 0,
+      "stars": { "two": 2390, "three": 3440 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 64.9
+    },
+    {
+      "number": 139,
+      "attempt": 0,
+      "stars": { "two": 2450, "three": 3810 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 61.1
+    },
+    {
+      "number": 140,
+      "attempt": 0,
+      "stars": { "two": 2180, "three": 3170 },
+      "limits": { "maxDrops": 55, "maxSeconds": 95 },
+      "clearRate": 1,
+      "seconds": 58.8
+    },
+    {
+      "number": 141,
+      "attempt": 0,
+      "stars": { "two": 2020, "three": 2950 },
+      "limits": { "maxDrops": 55, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 60.3
+    },
+    {
+      "number": 142,
+      "attempt": 1,
+      "stars": { "two": 3220, "three": 4850 },
+      "limits": { "maxDrops": 100, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 103.7
+    },
+    {
+      "number": 143,
+      "attempt": 0,
+      "stars": { "two": 2070, "three": 4000 },
+      "limits": { "maxDrops": 70, "maxSeconds": 120 },
+      "clearRate": 1,
+      "seconds": 75.8
+    },
+    {
+      "number": 144,
+      "attempt": 2,
+      "stars": { "two": 2180, "three": 3280 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 76.6
+    },
+    {
+      "number": 145,
+      "attempt": 0,
+      "stars": { "two": 2360, "three": 3390 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 65.8
+    },
+    {
+      "number": 146,
+      "attempt": 1,
+      "stars": { "two": 2450, "three": 4270 },
+      "limits": { "maxDrops": 80, "maxSeconds": 140 },
+      "clearRate": 1,
+      "seconds": 86.3
+    },
+    {
+      "number": 147,
+      "attempt": 0,
+      "stars": { "two": 2220, "three": 3090 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 73.2
+    },
+    {
+      "number": 148,
+      "attempt": 0,
+      "stars": { "two": 2260, "three": 3160 },
+      "limits": { "maxDrops": 60, "maxSeconds": 105 },
+      "clearRate": 1,
+      "seconds": 64.8
+    },
+    {
+      "number": 149,
+      "attempt": 1,
+      "stars": { "two": 1850, "three": 3150 },
+      "limits": { "maxDrops": 65, "maxSeconds": 115 },
+      "clearRate": 1,
+      "seconds": 70.9
+    },
+    {
+      "number": 150,
+      "attempt": 0,
+      "stars": { "two": 2550, "three": 3570 },
+      "limits": { "maxDrops": 85, "maxSeconds": 145 },
+      "clearRate": 1,
+      "seconds": 91.5
+    },
+    {
+      "number": 151,
+      "attempt": 3,
+      "stars": { "two": 2460, "three": 3440 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 65.6
+    },
+    {
+      "number": 152,
+      "attempt": 0,
+      "stars": { "two": 2610, "three": 3900 },
+      "limits": { "maxDrops": 85, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 89
+    },
+    {
+      "number": 153,
+      "attempt": 0,
+      "stars": { "two": 2530, "three": 3800 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 66.3
+    },
+    {
+      "number": 154,
+      "attempt": 0,
+      "stars": { "two": 2290, "three": 3350 },
+      "limits": { "maxDrops": 75, "maxSeconds": 130 },
+      "clearRate": 1,
+      "seconds": 81.8
+    },
+    {
+      "number": 155,
+      "attempt": 0,
+      "stars": { "two": 2500, "three": 3800 },
+      "limits": { "maxDrops": 80, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 83.6
+    },
+    {
+      "number": 156,
+      "attempt": 1,
+      "stars": { "two": 2380, "three": 3360 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 64.8
+    },
+    {
+      "number": 157,
+      "attempt": 2,
+      "stars": { "two": 2270, "three": 3420 },
+      "limits": { "maxDrops": 70, "maxSeconds": 115 },
+      "clearRate": 1,
+      "seconds": 72
+    },
+    {
+      "number": 158,
+      "attempt": 1,
+      "stars": { "two": 2110, "three": 3000 },
+      "limits": { "maxDrops": 65, "maxSeconds": 110 },
+      "clearRate": 1,
+      "seconds": 68.3
+    },
+    {
+      "number": 159,
+      "attempt": 0,
+      "stars": { "two": 2250, "three": 3410 },
+      "limits": { "maxDrops": 55, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 60.3
+    },
+    {
+      "number": 160,
+      "attempt": 0,
+      "stars": { "two": 2860, "three": 4790 },
+      "limits": { "maxDrops": 95, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 101.3
+    },
+    {
+      "number": 161,
+      "attempt": 0,
+      "stars": { "two": 2000, "three": 2820 },
+      "limits": { "maxDrops": 55, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 60.3
+    },
+    {
+      "number": 162,
+      "attempt": 0,
+      "stars": { "two": 2590, "three": 3990 },
+      "limits": { "maxDrops": 85, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 88.9
+    },
+    {
+      "number": 163,
+      "attempt": 3,
+      "stars": { "two": 2040, "three": 3280 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 74.3
+    },
+    {
+      "number": 164,
+      "attempt": 0,
+      "stars": { "two": 2140, "three": 3030 },
+      "limits": { "maxDrops": 55, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 60.3
+    },
+    {
+      "number": 165,
+      "attempt": 0,
+      "stars": { "two": 2050, "three": 3540 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 76.9
+    },
+    {
+      "number": 166,
+      "attempt": 0,
+      "stars": { "two": 2700, "three": 4740 },
+      "limits": { "maxDrops": 85, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 89.5
+    },
+    {
+      "number": 167,
+      "attempt": 2,
+      "stars": { "two": 2150, "three": 3380 },
+      "limits": { "maxDrops": 75, "maxSeconds": 130 },
+      "clearRate": 1,
+      "seconds": 81.9
+    },
+    {
+      "number": 168,
+      "attempt": 0,
+      "stars": { "two": 2410, "three": 3520 },
+      "limits": { "maxDrops": 75, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 76.5
+    },
+    {
+      "number": 169,
+      "attempt": 0,
+      "stars": { "two": 2270, "three": 3160 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 71.7
+    },
+    {
+      "number": 170,
+      "attempt": 1,
+      "stars": { "two": 2340, "three": 3710 },
+      "limits": { "maxDrops": 75, "maxSeconds": 130 },
+      "clearRate": 1,
+      "seconds": 80.2
+    },
+    {
+      "number": 171,
+      "attempt": 0,
+      "stars": { "two": 2370, "three": 4250 },
+      "limits": { "maxDrops": 85, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 91.7
+    },
+    {
+      "number": 172,
+      "attempt": 0,
+      "stars": { "two": 2650, "three": 4470 },
+      "limits": { "maxDrops": 85, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 88.8
+    },
+    {
+      "number": 173,
+      "attempt": 0,
+      "stars": { "two": 2150, "three": 3570 },
+      "limits": { "maxDrops": 70, "maxSeconds": 120 },
+      "clearRate": 1,
+      "seconds": 74.2
+    },
+    {
+      "number": 174,
+      "attempt": 0,
+      "stars": { "two": 2360, "three": 4090 },
+      "limits": { "maxDrops": 85, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 92.6
+    },
+    {
+      "number": 175,
+      "attempt": 0,
+      "stars": { "two": 2670, "three": 3900 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 67.1
+    },
+    {
+      "number": 176,
+      "attempt": 0,
+      "stars": { "two": 2170, "three": 3110 },
+      "limits": { "maxDrops": 70, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 74.2
+    },
+    {
+      "number": 177,
+      "attempt": 0,
+      "stars": { "two": 2670, "three": 3810 },
+      "limits": { "maxDrops": 65, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 66.3
+    },
+    {
+      "number": 178,
+      "attempt": 0,
+      "stars": { "two": 2210, "three": 3140 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 65.3
+    },
+    {
+      "number": 179,
+      "attempt": 2,
+      "stars": { "two": 2350, "three": 3590 },
+      "limits": { "maxDrops": 60, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 65.6
+    },
+    {
+      "number": 180,
+      "attempt": 0,
+      "stars": { "two": 2750, "three": 4330 },
+      "limits": { "maxDrops": 85, "maxSeconds": null },
+      "clearRate": 1,
+      "seconds": 88.2
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "note": "Endless mode only; levels never read this. jarWidth: the jar's inner width. first: the reward for the first watermelon since the start or the last board clear (points before multipliers, and how many of the smallest fruit kinds pop). spawn: the held fruit's chances, smallest first, after 0, 1, 2... board clears (the last list stays). waiting: the same while a watermelon waits for its partner. Check a change with: npm run endless:stats",
+  "jarWidth": 6.2,
+  "first": { "points": 500, "popTiers": 4 },
+  "spawn": [
+    [2, 2, 2, 2.8, 3.6],
+    [2, 2, 2, 3, 4],
+    [1, 2, 2, 3, 4]
+  ],
+  "waiting": [3, 3, 2, 2, 2]
+}
