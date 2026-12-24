@@ -1,7 +1,7 @@
 // Generated at build time. Do not edit.
 const PREFIX = 'j-squish-beta-';
-const CACHE = PREFIX + "6a082f9888";
-const FILES = [["assets/browserAll-CWFvP0A3.js","b2dec244e89b5611"],["assets/CanvasRenderer-CpEXhfOy.js","3ba78dea739e133c"],["assets/index-0QUOjmlT.css","57cb1b711b373b45"],["assets/index-C4cjGvPo.js","b5d601be9065d962"],["assets/init-CCCtg9GG.js","060d6af840843f5d"],["assets/WebGPURenderer-De0YuBUV.js","fc2c7adcabd83592"],["assets/webworkerAll-Wmv54NEp.js","a47d4dd15a148c88"],["icons/apple-touch-icon.png","0bcd9501b8b86b46"],["icons/icon-192.png","1269905e8ceb90c9"],["icons/icon-512.png","4816d32815b71fe9"],["icons/icon-maskable-512.png","5888af754048effd"],["icons/icon.svg","afce75512653414c"],["index.html","8e4765def74e29c2"],["manifest.webmanifest","d5fb65f5f78f96e3"],["version.json","2baaec71c8c8ceea"]];
+const CACHE = PREFIX + "47d23f1ea7";
+const FILES = [["assets/browserAll-fa3AQt59.js","b8333f30daa56b6c"],["assets/CanvasRenderer-Bhs2n2wE.js","6c40695454d64256"],["assets/index-DeJcLrXw.js","fc70f1df3dc696aa"],["assets/index-Z6orLYlz.css","f75c49bc767c7bda"],["assets/init-B0J9XiPh.js","83cc036c9708fffe"],["assets/WebGPURenderer-CO3WG5Db.js","675ac3deac898153"],["assets/webworkerAll-DQC1gwZI.js","fd4202ab0320e2e7"],["icons/apple-touch-icon.png","0bcd9501b8b86b46"],["icons/icon-192.png","1269905e8ceb90c9"],["icons/icon-512.png","4816d32815b71fe9"],["icons/icon-maskable-512.png","5888af754048effd"],["icons/icon.svg","afce75512653414c"],["index.html","5615bbc55cf104ad"],["manifest.webmanifest","d5fb65f5f78f96e3"],["version.json","dec4b781a2e0a618"]];
 const BASE = self.registration.scope;
 const url = (file) => new URL(file, BASE).href;
 
